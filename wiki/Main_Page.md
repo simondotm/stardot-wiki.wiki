@@ -4,27 +4,17 @@ permalink: wiki/Main_Page/
 layout: wiki
 ---
 
-<big>**Welcome to RetroSoftware.co.uk**</big>
+<big>**MediaWiki has been successfully installed.**</big>
 
-BBC Micro/Electron Software Label and home of 8-bit Acorn development
----------------------------------------------------------------------
+Consult the [User's Guide](http://meta.wikimedia.org/wiki/Help:Contents)
+for information on using the wiki software.
 
-**Retro Software** is a community dedicated to creating new releases for
-"retro" computing platforms, with a particular emphasis on the 8-bit
-*Acorn* micros - the *Acorn Atom*, the *BBC Microcomputer* range and the
-*Acorn Electron*.
+Getting started
+---------------
 
-This community provides information on our current projects in
-development, a forum to ask questions and discuss development for
-related machines, as well as new tools for modern and retro systems
-intended to ease development for such classic machines.
+-   [Configuration settings
+    list](http://www.mediawiki.org/wiki/Manual:Configuration_settings)
+-   [MediaWiki FAQ](http://www.mediawiki.org/wiki/Manual:FAQ)
+-   [MediaWiki release mailing
+    list](http://lists.wikimedia.org/mailman/listinfo/mediawiki-announce)
 
-Eventually, we hope **Retro Software** will also grow into a software
-label and enable the release of some of our new projects professionally,
-on disk and/or tape, complete with inlays and labels.
-
-  
-  
-{{\#ev:youtube|Mexfyc6qZ1w}}  
-**The Two Towers (latest preview)**  
-*Posted: Tue Jan 01, 2008 11:46 pm*
