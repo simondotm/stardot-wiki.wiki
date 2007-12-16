@@ -9,8 +9,8 @@ layout: wiki
 Consult the [User's Guide](http://meta.wikimedia.org/wiki/Help:Contents)
 for information on using the wiki software.
 
-Getting started
----------------
+Welcome to RetroSoftware.co.uk
+------------------------------
 
 -   [Configuration settings
     list](http://www.mediawiki.org/wiki/Manual:Configuration_settings)
