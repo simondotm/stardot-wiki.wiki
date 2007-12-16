@@ -4,17 +4,10 @@ permalink: wiki/Main_Page/
 layout: wiki
 ---
 
-<big>**MediaWiki has been successfully installed.**</big>
+<big>**Welcome to RetroSoftware.co.uk**</big>
 
-Consult the [User's Guide](http://meta.wikimedia.org/wiki/Help:Contents)
-for information on using the wiki software.
+BBC Micro/Electron Software Label and home of 8-bit Acorn development
+---------------------------------------------------------------------
 
-Welcome to RetroSoftware.co.uk
-------------------------------
-
--   [Configuration settings
-    list](http://www.mediawiki.org/wiki/Manual:Configuration_settings)
--   [MediaWiki FAQ](http://www.mediawiki.org/wiki/Manual:FAQ)
--   [MediaWiki release mailing
-    list](http://lists.wikimedia.org/mailman/listinfo/mediawiki-announce)
+-   [Check out the forum](http://www.retrosoftware.co.uk/forum/)
 
