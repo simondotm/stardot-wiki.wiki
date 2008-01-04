@@ -10,18 +10,12 @@ Retro Software Frequently Asked Questions (FAQ)
   
   
 
-1. One question. The platform is nearly 25 years old. Why?!
------------------------------------------------------------
-
-=
+### 1. One question. The platform is nearly 25 years old. Why?!
 
 Acorn's OS 1.2 still boots faster than any major commercial operating
 system available today. :)
 
-2. I've logged in, why can't I edit the wiki/forum?
----------------------------------------------------
-
-=
+### 2. I've logged in, why can't I edit the wiki/forum?
 
 This site is an amalgamation of MediaWiki and phpbb3. There is only one
 set of accounts - those for the forums. However, the integration is not
