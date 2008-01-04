@@ -2,4 +2,8 @@
 
 == BBC Micro/Electron Software Label and home of 8-bit Acorn development ==
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+'''Retro Software''' is a community dedicated to creating new releases for "retro" computing platforms, with a particular emphasis on the 8-bit ''Acorn'' micros - the ''Acorn Atom'', the ''BBC Microcomputer'' range and the ''Acorn Electron''.
+
+This community provides information on our current projects in development, a forum to ask questions and discuss development for related machines, as well as new tools for modern operating systems intended to ease development for such retro machines.
+
+Eventually, we hope '''Retro Software''' will also grow into a software label and enable the release of some of our new projects professionally, on disk and/or tape, complete with inlays and labels.
