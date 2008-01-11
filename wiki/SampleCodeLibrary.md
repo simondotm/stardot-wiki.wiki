@@ -38,8 +38,8 @@ mollit anim id est laborum.
 [Sample Graphic Routine
 Example](/wiki/Sample_Graphic_Routine_Example "wikilink") by A.N. Fibber
 
-[How to do the smooth vertical
-scrolling](/wiki/How_to_do_the_smooth_vertical_scrolling "wikilink") by Rich
+[Line by line vertical scrolling on the
+Beeb](/wiki/How_to_do_the_smooth_vertical_scrolling "wikilink") by Rich
 Talbot-Watkins
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
