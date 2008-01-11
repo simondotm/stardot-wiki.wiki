@@ -4,6 +4,9 @@ permalink: wiki/How_to_do_the_smooth_vertical_scrolling/
 layout: wiki
 ---
 
+*[Sample Code Library](/wiki/SampleCodeLibrary "wikilink") &gt; Line by line
+vertical scrolling on the Beeb*
+
 Line by line vertical scrolling on the Beeb
 ===========================================
 
