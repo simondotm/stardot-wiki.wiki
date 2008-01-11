@@ -74,11 +74,11 @@ The trick now is to restore normal conditions again.  We have 23 more rows left 
 
 *  We set R6 to 16 to ensure that we only plot 16 rows.
 
-*  We set R7 such that VSync is generated at the *same point relative to the end of the CRTC cycle as a normal MODE 2 refresh*.  As we remembered earlier (you remember?), we had 5 rows left following a VSync.  So, if we set R7 to (23-5)=18, we get the VSync in the same place.
+*  We set R7 such that VSync is generated at the ''same point relative to the end of the CRTC cycle as a normal MODE 2 refresh''.  As we remembered earlier (you remember?), we had 5 rows left following a VSync.  So, if we set R7 to (23-5)=18, we get the VSync in the same place.
 
 And that's pretty much it!  The VSync generated then takes us back to the beginning of this loop, upon which we do the same thing all over again.
 
 == Using vertical rupture to produce smooth scrolling ==
-
+''to be written...''
 ----
 [[User:Richtw|Richtw]] 15:40, 11 January 2008 (UTC)

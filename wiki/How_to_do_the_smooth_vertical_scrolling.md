@@ -158,8 +158,8 @@ rows left in the PAL refresh to make up. So:
 
 <!-- -->
 
--   We set R7 such that VSync is generated at the \*same point relative
-    to the end of the CRTC cycle as a normal MODE 2 refresh\*. As we
+-   We set R7 such that VSync is generated at the *same point relative
+    to the end of the CRTC cycle as a normal MODE 2 refresh*. As we
     remembered earlier (you remember?), we had 5 rows left following
     a VSync. So, if we set R7 to (23-5)=18, we get the VSync in the
     same place.
@@ -169,6 +169,8 @@ beginning of this loop, upon which we do the same thing all over again.
 
 Using vertical rupture to produce smooth scrolling
 --------------------------------------------------
+
+*to be written...*
 
 ------------------------------------------------------------------------
 
