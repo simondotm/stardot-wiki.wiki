@@ -64,7 +64,7 @@ Here's how we would do this:
     left of the CRTC cycle - **remember this!** It is important
     later on....
 
-Then, we would interrupt rupture as follows:
+Then, we would implement rupture as follows:
 
 -   Wait for VSync interrupt!
 
