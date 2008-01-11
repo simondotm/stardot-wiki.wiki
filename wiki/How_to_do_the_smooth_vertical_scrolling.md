@@ -83,9 +83,9 @@ Then, we would interrupt rupture as follows:
 -   Now we must wait until the new CRTC cycle has started. We already
     know this to take 5 character rows (remember?!).
 
-`       5 character rows`  
-`        =  40 (5*8) scanlines`  
-`        =  2560 (40*64) 1MHz clock ticks`
+> 5 character rows  
+> = 40 (5\*8) scanlines  
+> = 2560 (40\*64) 1MHz clock ticks
 
 -   So we wait for AT LEAST 2560 clock ticks... to cater for differing
     tolerances in clock speeds and CRTCs, we wait for a while longer
@@ -139,9 +139,9 @@ Now here's the more cunning bit:
 -   Now we need to wait for the new CRTC cycle to begin - this will of
     course be in 16 character rows time from the last cycle:
 
-`       16 character rows`  
-`        = 128 (16*8) scanlines`  
-`        = 8192 (128*64) 1MHz clock ticks`
+> 16 character rows  
+> = 128 (16\*8) scanlines  
+> = 8192 (128\*64) 1MHz clock ticks
 
 -   At this point, the TV will be starting to rasterise the physical
     bottom half of the screen, and the CRTC will be sending screen data
@@ -169,3 +169,7 @@ beginning of this loop, upon which we do the same thing all over again.
 
 Using vertical rupture to produce smooth scrolling
 --------------------------------------------------
+
+------------------------------------------------------------------------
+
+[Richtw](/wiki/User%3ARichtw "wikilink") 15:40, 11 January 2008 (UTC)
