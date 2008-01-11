@@ -31,7 +31,7 @@ Here's how we would do this:
 * This means that from the point of VSync we have 5 character rows left of the CRTC cycle - '''remember this!'''  It is important later on....
 
 
-Then, we would interrupt rupture as follows:
+Then, we would implement rupture as follows:
 
 * Wait for VSync interrupt!
 
@@ -88,7 +88,6 @@ The trick now is to restore normal conditions again.  We have 23 more rows left 
 
 
 And that's pretty much it!  The VSync generated then takes us back to the beginning of this loop, upon which we do the same thing all over again.
-
 
 == Using vertical rupture to produce smooth scrolling ==
 
