@@ -36,8 +36,9 @@ mollit anim id est laborum.
 ### Graphic Routines
 
 [Sample Graphic Routine
-Example](/wiki/Sample_Graphic_Routine_Example "wikilink") by A.N. Fibber [How
-to do the smooth vertical
+Example](/wiki/Sample_Graphic_Routine_Example "wikilink") by A.N. Fibber
+
+[How to do the smooth vertical
 scrolling](/wiki/How_to_do_the_smooth_vertical_scrolling "wikilink") by Rich
 Talbot-Watkins
 
