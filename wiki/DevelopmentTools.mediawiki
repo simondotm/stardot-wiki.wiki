@@ -20,4 +20,8 @@ A utility to convert sound samples for playback on a BBC Micro.<br>
 
 === [[BBC Sprite Designer]] by Francis Loch ===
 ''Target Operating Systems:'' '''Windows''', possibly '''Mac OS X''' in the future<br>
-A tool to create and edit animated and non-animated sprites, including import image function.
+A tool to create and edit animated and non-animated sprites, including import image (BMP, JPG, PNG, etc.) function.  Features include:
+
+* Set size and mode of sprite
+* Very basic drawing facilities which allows you to paint pixels
+* Add/delete frames (for animated sprites)
