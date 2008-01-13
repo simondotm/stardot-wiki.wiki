@@ -60,6 +60,11 @@ Here are the features so far:
     an example in the documentation).
 -   Warns if there is no SAVE command in the source code.
 
+[BeebASM-v0.01.zip](/wiki/Media:BeebASM-v0.01.zip "wikilink")  
+[BeebASM-v0.02.zip](/wiki/Media:BeebASM-v0.01.zip "wikilink")  
+[BeebASM-v0.04.zip](/wiki/Media:BeebASM-v0.01.zip "wikilink")  
+[BeebASM-v0.05.zip](/wiki/Media:BeebASM-v0.01.zip "wikilink")
+
 Any bug reports, feature requests or anything, just give me a shout
 [here](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17) or via
 [email](http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=57).
