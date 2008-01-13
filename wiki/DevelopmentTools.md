@@ -9,7 +9,7 @@ Development Tools
 
 ### [SWIFT](/wiki/SWIFT "wikilink") Integrated Development Environment by Steve O'Leary
 
-*Target Operating Systems:* **Windows**  
+*Target Systems:* **Windows**  
 SWIFT is an IDE, with built-in code editor, designed to aid development
 of software for 8-bit Acorn microcomputers. Projects can make use of
 multiple third party cross assemblers such as the free Python assembler,
@@ -21,7 +21,7 @@ a DFS disk image.
 
 ### [BeebAsm](/wiki/BeebAsm "wikilink") by Rich Talbot-Watkins
 
-*Target Operating Systems:* **Windows**  
+*Target Systems:* **Windows**  
 BeebAsm is a portable 6502 assembler designed specially for developing
 assembler programs for the BBC Micro. It uses syntax reminiscent of BBC
 BASIC's built-in assembler, and is able to output its object code
@@ -31,15 +31,14 @@ BeebAsm](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17)
 
 ### [Beacon (BEeb Audio CONverter)](/wiki/Beacon_(BEeb_Audio_CONverter) "wikilink") - WAV2BBC tool by Francis Loch
 
-*Target Operating Systems:* **Windows**  
+*Target Systems:* **Windows**  
 A utility to convert sound samples for playback on a BBC Micro.  
 [Discuss
 Beacon](http://www.retrosoftware.co.uk/forum/viewforum.php?f=24)
 
 ### [BBC Sprite Designer](/wiki/BBC_Sprite_Designer "wikilink") by Francis Loch
 
-*Target Operating Systems:* **Windows**, possibly **Mac OS X** in the
-future  
+*Target Systems:* **Windows**, possibly **Mac OS X** in the future  
 A tool to create and edit animated and non-animated sprites, including
 import image (BMP, JPG, PNG, etc.) function. Features include:
 
