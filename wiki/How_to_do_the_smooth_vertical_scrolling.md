@@ -170,6 +170,11 @@ rows left in the PAL refresh to make up. So:
 And that's pretty much it! The VSync generated then takes us back to the
 beginning of this loop, upon which we do the same thing all over again.
 
+![](Rupture1.png "Rupture1.png")
+
+*To do:* how can I upload a small .ssd file to the wiki with this demo
+on it?
+
 Using vertical rupture to produce smooth scrolling
 --------------------------------------------------
 
