@@ -28,4 +28,11 @@ Here are the features so far:
 * added MAPCHAR command to allow strings to be assembled using non-ASCII codes (this is maybe more useful than it sounds; there's an example in the documentation).
 * Warns if there is no SAVE command in the source code. 
 
+
+[[Media:BeebASM-v0.01.zip|BeebASM-v0.01.zip]]<br>
+[[Media:BeebASM-v0.01.zip|BeebASM-v0.02.zip]]<br>
+[[Media:BeebASM-v0.01.zip|BeebASM-v0.04.zip]]<br>
+[[Media:BeebASM-v0.01.zip|BeebASM-v0.05.zip]]
+
+
 Any bug reports, feature requests or anything, just give me a shout [http://www.retrosoftware.co.uk/forum/viewforum.php?f=17 here] or via [http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=57 email].
