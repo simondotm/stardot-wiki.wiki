@@ -37,6 +37,19 @@ replaced with the forum search function, when you browse to the forums.
 To search the whole site, you will need to run your search with both
 search functions.
 
+### How can I upload a non-picture file such as a disk image to the wiki?
+
+In the interests of encouraging people to keep the size of their
+uploaded files to a minimum, we've restricted the uploads to images and
+Zip archives. You should zip the disk image etc. before uploading it. If
+you have a valid reason for wanting to upload an uncompressed file, then
+raise it with the site administrators via the [Retro Software
+Feedback](http://www.retrosoftware.co.uk/forum/viewforum.php?f=3) forum.
+
+### Why can't I upload my file to the wiki?
+
+The maximum size of files that can be uploaded is 2 MB.
+
   
   
 
