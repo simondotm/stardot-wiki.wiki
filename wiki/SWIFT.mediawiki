@@ -30,39 +30,13 @@ As many code and hex windows open as you wish
 
 
 ===Download===
-{| border="1" width="100%"
-!width="20%"|Date:
-|1-Feb-2008
-|-
-!Filename:
-|[[Media:Swift-V2.zip|Swift-V2.zip]]
-|-
-! Filesize:
-|610kb
-|-
-!Release Notes:
-|Changes:
-* Project Manager control window
-** All files in project viewable and accessible from floating Project Manager window
-** New files can be added/linked to/copied and added via the Project Manager
-** All labels in source files are listed in Project Manager
-*** After succesful assembly labels will have address values
-*** Double clicking labels takes you to that label in the source file
-*  Print function for source code windows.
-* Support for BeebASM 0.6
-* Open Project item removed 
-* Default editor colours changed for colours that show up well on a colour printer
-* Bugs fixed from previous version that prevented new items being added to new projects
-  
-|}
-
 
 {| border="1" width="100%"
 !width="20%"|Date:
 |1-Jan-2008
 |-
 !Filename:
-|[[Media:Swift-v1.1.zip|Swift-v1.1.zip]]
+|Swift-v1.1.zip
 |-
 ! Filesize:
 |544kb
@@ -92,7 +66,7 @@ As many code and hex windows open as you wish
 |15-Dec-2007
 |-
 !Filename:
-|[[Media:Swift-v1.0.zip|Swift-v1.0.zip]]
+|Swift-v1.0.zip
 |-
 !Filesize:
 |470kb
@@ -105,6 +79,7 @@ As many code and hex windows open as you wish
 
 
 ----
+
 
 ===Additional Software===
 
@@ -131,26 +106,26 @@ Several tutorial videos are available to guide you through the Swift set up and 
 
 It is recommended that you download the P65 assembler documentation from http://hkn.berkeley.edu/~mcmartin/P65 as the videos are not really a tutorial in P65 6502 assembler; rather a tutorial in the use of Swift (although some areas of P65 are highlighted).
 
-* '''[http://www.stairwaytohell.com/swift/vids/FirstRun.zip FirstRun]  (3.5mb zipped)'''
+* '''FirstRun  (3.5mb zipped)'''
 *:How to set up Swift when you run it for the very first time
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial1.zip Tutorial 1]  (10mb zipped)'''
+* '''Tutorial 1  (10mb zipped)'''
 *:Creating a new project.
 *:Assembling
 *:Running and auto booting your code in BeebEm
 *:Changing "General Settings" - text editor colours and fonts
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial2.zip Tutorial 2]  (16mb zipped)'''
+* '''Tutorial 2  (16mb zipped)'''
 *:Copying existings files into your project
 *:Searching files
 *:Aliases
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial3.zip Tutorial 3]  (15mb zipped)'''
+* '''Tutorial 3  (15mb zipped)'''
 *:Error Throwback
 *:Writing more modular code, the "require" pragma statement.
 *:Label clashes
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial4.zip Tutorial 4]  (25mb zipped)'''
+* '''Tutorial 4  (25mb zipped)'''
 *:More on writing modular code using extra Swift facilities
 *:Curing variable name clashes
 *:The Swift "merge" facility
@@ -160,11 +135,11 @@ It is recommended that you download the P65 assembler documentation from http://
 *:Creating user defined Boot files
 *:Setting code limits
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial5.zip Tutorial 5]  (21mb zipped)'''
+* '''Tutorial 5  (21mb zipped)'''
 *:Macros
 *:Limitations of the Swift "Merge" facility
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial6.zip Tutorial 6]  (22mb zipped)'''
+* '''Tutorial 6  (22mb zipped)'''
 *:Including Binary (raw data) files in a project
 *:Indeting code
 

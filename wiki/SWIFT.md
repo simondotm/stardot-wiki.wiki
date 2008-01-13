@@ -69,57 +69,13 @@ As many code and hex windows open as you wish
 <thead>
 <tr class="header">
 <th><p>Date:</p></th>
-<th><p>1-Feb-2008</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-V2.zip" title="wikilink">Swift-V2.zip</a></p></td>
-</tr>
-<tr class="even">
-<td><p>Filesize:</p></td>
-<td><p>610kb</p></td>
-</tr>
-<tr class="odd">
-<td><p>Release Notes:</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>Project Manager control window
-<ul>
-<li>All files in project viewable and accessible from floating Project Manager window</li>
-<li>New files can be added/linked to/copied and added via the Project Manager</li>
-<li>All labels in source files are listed in Project Manager
-<ul>
-<li>After succesful assembly labels will have address values</li>
-<li>Double clicking labels takes you to that label in the source file</li>
-</ul></li>
-</ul></li>
-<li>Print function for source code windows.</li>
-<li>Support for BeebASM 0.6</li>
-<li>Open Project item removed</li>
-<li>Default editor colours changed for colours that show up well on a colour printer</li>
-<li>Bugs fixed from previous version that prevented new items being added to new projects</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
-
-<table style="width:10%;">
-<colgroup>
-<col width="2%" />
-<col width="8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Date:</p></th>
 <th><p>1-Jan-2008</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v1.1.zip" title="wikilink">Swift-v1.1.zip</a></p></td>
+<td><p>Swift-v1.1.zip</p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>
@@ -165,7 +121,7 @@ As many code and hex windows open as you wish
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v1.0.zip" title="wikilink">Swift-v1.0.zip</a></p></td>
+<td><p>Swift-v1.0.zip</p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>
@@ -222,16 +178,13 @@ It is recommended that you download the P65 assembler documentation from
 tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 (although some areas of P65 are highlighted).
 
--   **[FirstRun](http://www.stairwaytohell.com/swift/vids/FirstRun.zip)
-    (3.5mb zipped)**
+-   **FirstRun (3.5mb zipped)**
       
     How to set up Swift when you run it for the very first time
 
 <!-- -->
 
--   **[Tutorial
-    1](http://www.stairwaytohell.com/swift/vids/Tutorial1.zip)
-    (10mb zipped)**
+-   **Tutorial 1 (10mb zipped)**
       
     Creating a new project.
 
@@ -243,9 +196,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    2](http://www.stairwaytohell.com/swift/vids/Tutorial2.zip)
-    (16mb zipped)**
+-   **Tutorial 2 (16mb zipped)**
       
     Copying existings files into your project
 
@@ -255,9 +206,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    3](http://www.stairwaytohell.com/swift/vids/Tutorial3.zip)
-    (15mb zipped)**
+-   **Tutorial 3 (15mb zipped)**
       
     Error Throwback
 
@@ -267,9 +216,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    4](http://www.stairwaytohell.com/swift/vids/Tutorial4.zip)
-    (25mb zipped)**
+-   **Tutorial 4 (25mb zipped)**
       
     More on writing modular code using extra Swift facilities
 
@@ -289,9 +236,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    5](http://www.stairwaytohell.com/swift/vids/Tutorial5.zip)
-    (21mb zipped)**
+-   **Tutorial 5 (21mb zipped)**
       
     Macros
 
@@ -299,9 +244,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    6](http://www.stairwaytohell.com/swift/vids/Tutorial6.zip)
-    (22mb zipped)**
+-   **Tutorial 6 (22mb zipped)**
       
     Including Binary (raw data) files in a project
 
