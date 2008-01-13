@@ -41,4 +41,9 @@ Beacon](http://www.retrosoftware.co.uk/forum/viewforum.php?f=24)
 *Target Operating Systems:* **Windows**, possibly **Mac OS X** in the
 future  
 A tool to create and edit animated and non-animated sprites, including
-import image function.
+import image (BMP, JPG, PNG, etc.) function. Features include:
+
+-   Set size and mode of sprite
+-   Very basic drawing facilities which allows you to paint pixels
+-   Add/delete frames (for animated sprites)
+
