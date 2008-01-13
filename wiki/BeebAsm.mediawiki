@@ -30,9 +30,9 @@ Here are the features so far:
 
 
 [[Media:BeebASM-v0.01.zip|BeebASM-v0.01.zip]]<br>
-[[Media:BeebASM-v0.01.zip|BeebASM-v0.02.zip]]<br>
-[[Media:BeebASM-v0.01.zip|BeebASM-v0.04.zip]]<br>
-[[Media:BeebASM-v0.01.zip|BeebASM-v0.05.zip]]
+[[Media:BeebASM-v0.02.zip|BeebASM-v0.02.zip]]<br>
+[[Media:BeebASM-v0.04.zip|BeebASM-v0.04.zip]]<br>
+[[Media:BeebASM-v0.05.zip|BeebASM-v0.05.zip]]
 
 
 Any bug reports, feature requests or anything, just give me a shout [http://www.retrosoftware.co.uk/forum/viewforum.php?f=17 here] or via [http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=57 email].
