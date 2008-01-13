@@ -47,3 +47,5 @@ import image (BMP, JPG, PNG, etc.) function. Features include:
 -   Very basic drawing facilities which allows you to paint pixels
 -   Add/delete frames (for animated sprites)
 
+[Discuss BBC Sprite
+Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)

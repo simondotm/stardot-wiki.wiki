@@ -25,3 +25,4 @@ A tool to create and edit animated and non-animated sprites, including import im
 * Set size and mode of sprite
 * Very basic drawing facilities which allows you to paint pixels
 * Add/delete frames (for animated sprites)
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
