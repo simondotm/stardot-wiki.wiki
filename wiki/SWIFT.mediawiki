@@ -36,7 +36,7 @@ As many code and hex windows open as you wish
 |1-Jan-2008
 |-
 !Filename:
-|Swift-v1.1.zip
+|[[Media:Swift-v1.1.zip|Swift-v1.1.zip]]
 |-
 ! Filesize:
 |544kb
@@ -66,7 +66,7 @@ As many code and hex windows open as you wish
 |15-Dec-2007
 |-
 !Filename:
-|Swift-v1.0.zip
+|[[Media:Swift-v1.0.zip|Swift-v1.0.zip]]
 |-
 !Filesize:
 |470kb

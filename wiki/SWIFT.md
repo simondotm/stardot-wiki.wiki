@@ -75,7 +75,7 @@ As many code and hex windows open as you wish
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p>Swift-v1.1.zip</p></td>
+<td><p><a href="Media:Swift-v1.1.zip" title="wikilink">Swift-v1.1.zip</a></p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>
@@ -121,7 +121,7 @@ As many code and hex windows open as you wish
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p>Swift-v1.0.zip</p></td>
+<td><p><a href="Media:Swift-v1.0.zip" title="wikilink">Swift-v1.0.zip</a></p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>
