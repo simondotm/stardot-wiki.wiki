@@ -178,13 +178,16 @@ It is recommended that you download the P65 assembler documentation from
 tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 (although some areas of P65 are highlighted).
 
--   **FirstRun (3.5mb zipped)**
+-   **[FirstRun](http://www.stairwaytohell.com/swift/vids/FirstRun.zip)
+    (3.5mb zipped)**
       
     How to set up Swift when you run it for the very first time
 
 <!-- -->
 
--   **Tutorial 1 (10mb zipped)**
+-   **[Tutorial
+    1](http://www.stairwaytohell.com/swift/vids/Tutorial1.zip)
+    (10mb zipped)**
       
     Creating a new project.
 
@@ -196,7 +199,9 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **Tutorial 2 (16mb zipped)**
+-   **[Tutorial
+    2](http://www.stairwaytohell.com/swift/vids/Tutorial2.zip)
+    (16mb zipped)**
       
     Copying existings files into your project
 
@@ -206,7 +211,9 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **Tutorial 3 (15mb zipped)**
+-   **[Tutorial
+    3](http://www.stairwaytohell.com/swift/vids/Tutorial3.zip)
+    (15mb zipped)**
       
     Error Throwback
 
@@ -216,7 +223,9 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **Tutorial 4 (25mb zipped)**
+-   **[Tutorial
+    4](http://www.stairwaytohell.com/swift/vids/Tutorial4.zip)
+    (25mb zipped)**
       
     More on writing modular code using extra Swift facilities
 
@@ -236,7 +245,9 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **Tutorial 5 (21mb zipped)**
+-   **[Tutorial
+    5](http://www.stairwaytohell.com/swift/vids/Tutorial5.zip)
+    (21mb zipped)**
       
     Macros
 
@@ -244,7 +255,9 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **Tutorial 6 (22mb zipped)**
+-   **[Tutorial
+    6](http://www.stairwaytohell.com/swift/vids/Tutorial6.zip)
+    (22mb zipped)**
       
     Including Binary (raw data) files in a project
 

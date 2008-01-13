@@ -106,26 +106,26 @@ Several tutorial videos are available to guide you through the Swift set up and 
 
 It is recommended that you download the P65 assembler documentation from http://hkn.berkeley.edu/~mcmartin/P65 as the videos are not really a tutorial in P65 6502 assembler; rather a tutorial in the use of Swift (although some areas of P65 are highlighted).
 
-* '''FirstRun  (3.5mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/FirstRun.zip FirstRun]  (3.5mb zipped)'''
 *:How to set up Swift when you run it for the very first time
 
-* '''Tutorial 1  (10mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial1.zip Tutorial 1]  (10mb zipped)'''
 *:Creating a new project.
 *:Assembling
 *:Running and auto booting your code in BeebEm
 *:Changing "General Settings" - text editor colours and fonts
 
-* '''Tutorial 2  (16mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial2.zip Tutorial 2]  (16mb zipped)'''
 *:Copying existings files into your project
 *:Searching files
 *:Aliases
 
-* '''Tutorial 3  (15mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial3.zip Tutorial 3]  (15mb zipped)'''
 *:Error Throwback
 *:Writing more modular code, the "require" pragma statement.
 *:Label clashes
 
-* '''Tutorial 4  (25mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial4.zip Tutorial 4]  (25mb zipped)'''
 *:More on writing modular code using extra Swift facilities
 *:Curing variable name clashes
 *:The Swift "merge" facility
@@ -135,11 +135,11 @@ It is recommended that you download the P65 assembler documentation from http://
 *:Creating user defined Boot files
 *:Setting code limits
 
-* '''Tutorial 5  (21mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial5.zip Tutorial 5]  (21mb zipped)'''
 *:Macros
 *:Limitations of the Swift "Merge" facility
 
-* '''Tutorial 6  (22mb zipped)'''
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial6.zip Tutorial 6]  (22mb zipped)'''
 *:Including Binary (raw data) files in a project
 *:Indeting code
 
