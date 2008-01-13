@@ -9,10 +9,10 @@ BeebAsm
 
 ### Introduction
 
-BeebAsm is a portable 6502 assembler designed specially for developing
-assembler programs for the BBC Micro. It uses syntax reminiscent of BBC
-BASIC's built-in assembler, and is able to output its object code
-directly into emulator-ready DFS disc images.
+BeebAsm is a portable 6502 assembler by Rich Talbot-Watkins designed
+specially for developing assembler programs for the BBC Micro. It uses
+syntax reminiscent of BBC BASIC's built-in assembler, and is able to
+output its object code directly into emulator-ready DFS disc images.
 
 "It started life when I was looking for an assembler to plug into Swift,
 and after trying a few (of which P65 and xa seemed to be the best), none
