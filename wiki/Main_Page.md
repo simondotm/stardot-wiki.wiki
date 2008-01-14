@@ -16,8 +16,8 @@ BBC Micro/Electron Software Label and home of 8-bit Acorn development
 
 This community provides information on our current projects in
 development, a forum to ask questions and discuss development for
-related machines, as well as new tools for modern operating systems
-intended to ease development for such retro machines.
+related machines, as well as new tools for modern and retro systems
+intended to ease development for such classic machines.
 
 Eventually, we hope **Retro Software** will also grow into a software
 label and enable the release of some of our new projects professionally,
