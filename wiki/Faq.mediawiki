@@ -28,5 +28,18 @@ In the interests of encouraging people to keep the size of their uploaded files 
 
 The maximum size of files that can be uploaded is 2 MB.
 
+
+===Can I embed a flash-based video from one of the popular video sharing services, into a page?===
+
+You can embed videos into any page with either of the following source snippets:
+
+* <code><nowiki>{{#ev:service|id}}</nowiki></code> -or-
+* <code><nowiki>{{#ev:service|id|width}}</nowiki></code>
+
+Where:
+* <code>service</code> is the name of a video sharing service - <code>dailymotion</code>, <code>funnyordie</code>, <code>googlevideo</code>, <code>sevenload</code>, <code>revver</code> or <code>youtube</code>.
+* <code>id</code> is the id of the video to include
+* <code>width</code> (optional) is the width in pixels of the viewing area (height will be determined automatically)
+
 <br>
 <br>

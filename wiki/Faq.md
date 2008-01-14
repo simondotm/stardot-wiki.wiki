@@ -50,6 +50,22 @@ Feedback](http://www.retrosoftware.co.uk/forum/viewforum.php?f=3) forum.
 
 The maximum size of files that can be uploaded is 2 MB.
 
+### Can I embed a flash-based video from one of the popular video sharing services, into a page?
+
+You can embed videos into any page with either of the following source
+snippets:
+
+-   `{{#ev:service|id}}` -or-
+-   `{{#ev:service|id|width}}`
+
+Where:
+
+-   `service` is the name of a video sharing service - `dailymotion`,
+    `funnyordie`, `googlevideo`, `sevenload`, `revver` or `youtube`.
+-   `id` is the id of the video to include
+-   `width` (optional) is the width in pixels of the viewing area
+    (height will be determined automatically)
+
   
   
 
