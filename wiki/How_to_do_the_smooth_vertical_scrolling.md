@@ -142,6 +142,9 @@ Now here's the more cunning bit:
 -   Now we need to wait for the new CRTC cycle to begin - this will of
     course be in 16 character rows time from the last cycle:
 
+![Output from this [disc
+image](/wiki/Media:Rupture1.zip "wikilink")](Rupture1.png "Output from this disc image")
+
 > 16 character rows  
 > = 128 (16\*8) scanlines  
 > = 8192 (128\*64) 1MHz clock ticks
@@ -169,11 +172,6 @@ rows left in the PAL refresh to make up. So:
 
 And that's pretty much it! The VSync generated then takes us back to the
 beginning of this loop, upon which we do the same thing all over again.
-
-![](Rupture1.png "Rupture1.png")
-
-*To do:* how can I upload a small .ssd file to the wiki with this demo
-on it?
 
 Using vertical rupture to produce smooth scrolling
 --------------------------------------------------
