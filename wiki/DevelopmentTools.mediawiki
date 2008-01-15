@@ -26,3 +26,9 @@ A tool to create and edit animated and non-animated sprites, including import im
 * Very basic drawing facilities which allows you to paint pixels
 * Add/delete frames (for animated sprites)
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
+
+
+=== [[BBC Micro Image Converter]] by Francis Loch ===
+''Target Systems:'' '''Windows''', '''Mac''', '''Linux'''<br>
+A tool being developed to incorporate the conversion of BBC micro Mode 7 screen modes to BMP, etc. Eventually, the tool will support converting images the other way round, to the BBC micro.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
