@@ -12,10 +12,10 @@ BeebAsm is a portable 6502 assembler designed specially for developing assembler
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=17 Discuss BeebAsm]
 
 
-=== [[Beacon (BEeb Audio CONverter)]] - WAV2BBC tool by Francis Loch ===
-''Target Systems:'' '''Windows'''<br>
-A utility to convert sound samples for playback on a BBC Micro.<br>
-[http://www.retrosoftware.co.uk/forum/viewforum.php?f=24 Discuss Beacon]
+=== [[BBC Micro Image Converter]] by Francis Loch ===
+''Target Systems:'' '''Windows''', '''Mac OS X''', '''Linux''' and possibly '''Amiga''' in the future if anyone is interested<br>
+Originally known as ''Image2BBC'', this tool performs the conversion of BBC micro screen modes to BMP, etc. and vice versa, converting modern images into a BBC micro-compatible format.  It will also include teletext converter functionality in the future.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
 
 
 === [[BBC Sprite Designer]] by Francis Loch ===
@@ -28,7 +28,7 @@ A tool to create and edit animated and non-animated sprites, including import im
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
 
 
-=== [[BBC Micro Image Converter]] by Francis Loch ===
-''Target Systems:'' '''Windows''', '''Mac OS X''', '''Linux''' and possibly '''Amiga''' in the future if anyone is interested<br>
-Originally known as ''Image2BBC'', this tool performs the conversion of BBC micro screen modes to BMP, etc. and vice versa, converting modern images into a BBC micro-compatible format.  It will also include teletext converter functionality in the future.<br>
-[http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
+=== [[Beacon (BEeb Audio CONverter)]] - WAV2BBC tool by Francis Loch ===
+''Target Systems:'' '''Windows'''<br>
+A utility to convert sound samples for playback on a BBC Micro.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=24 Discuss Beacon]
