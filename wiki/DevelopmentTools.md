@@ -29,12 +29,16 @@ directly into emulator-ready DFS disc images.
 [Discuss
 BeebAsm](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17)
 
-### [Beacon (BEeb Audio CONverter)](/wiki/Beacon_(BEeb_Audio_CONverter) "wikilink") - WAV2BBC tool by Francis Loch
+### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis Loch
 
-*Target Systems:* **Windows**  
-A utility to convert sound samples for playback on a BBC Micro.  
-[Discuss
-Beacon](http://www.retrosoftware.co.uk/forum/viewforum.php?f=24)
+*Target Systems:* **Windows**, **Mac OS X**, **Linux** and possibly
+**Amiga** in the future if anyone is interested  
+Originally known as *Image2BBC*, this tool performs the conversion of
+BBC micro screen modes to BMP, etc. and vice versa, converting modern
+images into a BBC micro-compatible format. It will also include teletext
+converter functionality in the future.  
+[Discuss BBC Micro Image
+Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
 ### [BBC Sprite Designer](/wiki/BBC_Sprite_Designer "wikilink") by Francis Loch
 
@@ -49,13 +53,9 @@ import image (BMP, JPG, PNG, etc.) function. Features include:
 [Discuss BBC Sprite
 Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
 
-### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis Loch
+### [Beacon (BEeb Audio CONverter)](/wiki/Beacon_(BEeb_Audio_CONverter) "wikilink") - WAV2BBC tool by Francis Loch
 
-*Target Systems:* **Windows**, **Mac OS X**, **Linux** and possibly
-**Amiga** in the future if anyone is interested  
-Originally known as *Image2BBC*, this tool performs the conversion of
-BBC micro screen modes to BMP, etc. and vice versa, converting modern
-images into a BBC micro-compatible format. It will also include teletext
-converter functionality in the future.  
-[Discuss BBC Micro Image
-Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
+*Target Systems:* **Windows**  
+A utility to convert sound samples for playback on a BBC Micro.  
+[Discuss
+Beacon](http://www.retrosoftware.co.uk/forum/viewforum.php?f=24)
