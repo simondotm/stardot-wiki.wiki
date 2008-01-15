@@ -23,6 +23,8 @@ for improvement or bug reports that anyone may have.
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
+![](Bbcimagecon020.png "Bbcimagecon020.png")
+
 Image2BBC Electron User Group Review of early Alpha release:
 <http://www.acornelectron.co.uk/eug/revs/dreamland/r-imag.html>
 

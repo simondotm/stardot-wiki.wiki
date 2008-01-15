@@ -11,6 +11,9 @@ This program is still a work in progress so you should use entirely at your own 
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
 
 
+[[Image:Bbcimagecon020.png]]
+
+
 Image2BBC Electron User Group Review of early Alpha release:
 http://www.acornelectron.co.uk/eug/revs/dreamland/r-imag.html
 
