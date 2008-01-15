@@ -55,7 +55,7 @@ Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
 the future if anyone is interested  
 Originally known as *Image2BBC*, this tool performs the conversion of
 BBC micro screen modes to BMP, etc. and vice versa, converting modern
-images into a BBC micro-compatible format. It also includes teletext
-converter functionality.  
+images into a BBC micro-compatible format. It will also include teletext
+converter functionality in the future.  
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
