@@ -30,5 +30,5 @@ A tool to create and edit animated and non-animated sprites, including import im
 
 === [[BBC Micro Image Converter]] by Francis Loch ===
 ''Target Systems:'' '''Windows''', '''Mac''', '''Linux''', possibly '''Amiga''' in the future if anyone is interested<br>
-A tool, incorporating the functionality from what was the ''Image2BBC'' utility, to perform the conversion of BBC micro screen modes to BMP, etc. and vice versa, converting modern images into a BBC micro-compatible format.  Includes teletext converter functionality.<br>
+Originally known as ''Image2BBC'', this tool performs the conversion of BBC micro screen modes to BMP, etc. and vice versa, converting modern images into a BBC micro-compatible format.  It also includes teletext converter functionality.<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
