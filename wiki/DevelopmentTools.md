@@ -48,3 +48,12 @@ import image (BMP, JPG, PNG, etc.) function. Features include:
 
 [Discuss BBC Sprite
 Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
+
+### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis Loch
+
+*Target Systems:* **Windows**, **Mac**, **Linux**  
+A tool being developed to incorporate the conversion of BBC micro Mode 7
+screen modes to BMP, etc. Eventually, the tool will support converting
+images the other way round, to the BBC micro.  
+[Discuss BBC Micro Image
+Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
