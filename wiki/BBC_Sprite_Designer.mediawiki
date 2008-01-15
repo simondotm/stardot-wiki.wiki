@@ -13,7 +13,7 @@ This program is still a work in progress so you should use entirely at your own 
 
 ===Downloads===
 
-'''''BBC Micro Image Converter for Windows'''''<br>
+''''' BBC Sprite Designer'''''<br>
 Not released yet.<br>
 <nowiki>http://www.dfstudios.co.uk/???</nowiki>
 
