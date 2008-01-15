@@ -22,7 +22,7 @@ Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
 
 ### Downloads
 
-***BBC Micro Image Converter for Windows***  
+**'' BBC Sprite Designer**''  
 Not released yet.  
 http://www.dfstudios.co.uk/???
 
