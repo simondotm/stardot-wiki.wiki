@@ -52,8 +52,9 @@ Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
 ### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis Loch
 
 *Target Systems:* **Windows**, **Mac**, **Linux**  
-A tool being developed to incorporate the conversion of BBC micro Mode 7
-screen modes to BMP, etc. Eventually, the tool will support converting
-images the other way round, to the BBC micro.  
+A tool, incorporating the functionality from what was the *Image2BBC*
+utility, to perform the conversion of BBC micro screen modes to BMP,
+etc. and vice versa, converting modern images into a BBC
+micro-compatible format. Includes teletext converter functionality.  
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
