@@ -40,7 +40,7 @@ converter functionality in the future.
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
-### [BBC Sprite Designer](/wiki/BBC_Sprite_Designer "wikilink") by Francis Loch
+### [BBC Sprite Designer](/wiki/BBC_Sprite_Designer "wikilink") by Francis G. Loch
 
 *Target Systems:* **Windows**, possibly **Mac OS X** in the future  
 A tool to create and edit animated and non-animated sprites, including
