@@ -29,7 +29,7 @@ directly into emulator-ready DFS disc images.
 [Discuss
 BeebAsm](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17)
 
-### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis Loch
+### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis G. Loch
 
 *Target Systems:* **Windows**, **Mac OS X**, **Linux** and possibly
 **Amiga** in the future if anyone is interested  
