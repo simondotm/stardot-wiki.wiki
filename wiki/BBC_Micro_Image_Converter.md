@@ -150,52 +150,50 @@ pixels instead of 256)
 to BBC screen dumps  
 - Some more optimisations and general improvements in stability  
 
-*Image2BBC 0.87? Wed Feb 21, 2007 1:37 pm*  
-- BUGFIX: Certain images cannot be loaded  
-- also removed some redundant code.
+*Image2BBC 0.8.7 Wed Feb 21, 2007 1:37 pm*  
+The bug with large images has now been fixed. Fixed a couple of bugs
+that were introduced during the last update. Removed some redundant
+code.
 
-*Image2BBC 0.86? Wed Feb 21, 2007 12:24 pm*  
-- Attempted BUGFIX: Certain images cannot be loaded
+*Image2BBC 0.8.6 Wed Feb 21, 2007 12:24 pm*  
+Made some changes to try and fix the bug with large images on some
+systems.
 
-*Image2BBC 0.85? Wed Feb 21, 2007 11:46 am*  
-- Attempted BUGFIX: Certain images cannot be loaded
+*Image2BBC 0.8.5 Wed Feb 21, 2007 11:46 am*  
+Made some changes to try and fix the bug with large images on some
+systems.
 
-*Image2BBC 0.84? Wed Feb 21, 2007 10:47 am*  
-- Partial BUGFIX: Certain images cannot be loaded  
-- changed the zoomed preview so that you click on the image to close the
-window
+*Image2BBC 0.8.4 Wed Feb 21, 2007 10:47 am*  
+Changed the behaviour of the zoomed preview so that you can click on the
+image to close the window. Also made some changes to try and fix a bug
+that causes large images to fail on some systems.
 
-*Image2BBC 0.83? Tue Feb 20, 2007 6:42 pm*  
-now includes drag'n'drop as per garfield's suggestion  
-Just drag the icon of a supported image file into the window and it
-should load automatically.
+*Image2BBC 0.8.3 Tue Feb 20, 2007 6:42 pm*  
+Added drag 'n' drop capability. Just drag the icon of a supported image
+file onto the Image2BBC window and it should load automatically.
 
-*Image2BBC 0.82? Tue Feb 20, 2007 1:25 pm*  
-- Added the screen resolution to the converted image preview (thanks
-garfield! ;) )  
-- Made some optimisations so that the converter is now 4-5 times
-faster!  
-- Some other minor changes
+*Image2BBC 0.8.2 Tue Feb 20, 2007 1:25 pm*  
+The screen resolution is now displayed above the converted image
+preview. Made some optimisations so that the converter is now 4-5 times
+faster than before! Some other minor changes made.
 
-*Image2BBC 0.81? Sat Feb 17, 2007 6:54 pm*  
-fixes a minor bug.
+*Image2BBC 0.8.1 Sat Feb 17, 2007 6:54 pm*  
+Fixed a minor bug.
 
 *Image2BBC 0.8 Thu Feb 15, 2007 10:45 pm*  
-new features include:
+New features include new dithering algorithms, dithering by serpentine
+method, zoomed preview (useful for displaying Mode 0 conversions
+properly) and optional aspect ratio correction. In addition to these
+there have also been a lot of "under the bonnet" improvements and
+optimisations including a better conversion engine.
 
-- New dithering algorithms  
-- Optional dithering by serpentine method  
-- Zoomed preview  
-- Optional aspect ratio correction
+There have also been a number of bug fixes.
 
-There have also been a LOT of other "under the bonnet" improvements and
-optimisations plus a number of bug fixes.
-
-*Image2BBC Release 0.7? Sat Feb 10, 2007 4:48 pm*  
+*Image2BBC Release 0.? Sat Feb 10, 2007 4:48 pm*  
 The only change in this version is that it now creates .inf files when
 an image is saved for use by programs such as BBC Explorer.
 
-*Image2BBC Release 0.6? Fri Feb 09, 2007 3:02 pm*  
+*Image2BBC Release 0.? Fri Feb 09, 2007 3:02 pm*  
 New features are:  
 - You can now select your own palette.  
 - You have a choice of two auto-palette routines.  
@@ -203,7 +201,7 @@ New features are:
 Before this was on by default, but some images (e.g. screenshots of PC
 games with CGA graphics) look better with this off.
 
-*Image2BBC Release 0.5? Sun Jan 14, 2007 3:21 am*  
+*Image2BBC Release 0.? Sun Jan 14, 2007 3:21 am*  
 Things that it doesn't do at present include user selectable palettes
 and saving of info files for easy transfer to BBC disk images via
 something like BBC Explorer. You can either create the info file
@@ -220,3 +218,18 @@ be done too.
 
 There is only one file in the archive. No other dependencies are
 necessary.
+
+*Image2BBC Release 0.4 Mon Jan 08, 2007 11:38 am*  
+Added some more dithering algorithms.
+
+*Image2BBC Release 0.3 Tue Jan 02, 2007 6:49 pm*  
+Some refinements made to the conversion algorithm so that the resulting
+images look a bit better.
+
+*Image2BBC Release 0.2 Mon Jan 01, 2007 2:40 pm*  
+Got the dithering (Floyd-Steinberg only at the moment) working.
+
+*Image2BBC Version 0.1 Sun Dec 31, 2006 5:44 pm*  
+Initial version which was mainly an experiment to test the image
+conversion process. Does not yet do any dithering or saving as a BBC
+file.
