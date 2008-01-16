@@ -25,7 +25,7 @@ Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
 ![](Bbcimagecon020.png "Bbcimagecon020.png")
 
-Image2BBC Electron User Group Review of early Alpha release:
+Electron User Group Review of Image2BBC 0.7:
 <http://www.acornelectron.co.uk/eug/revs/dreamland/r-imag.html>
 
 ### Downloads
@@ -39,14 +39,14 @@ Quick and nasty port. Note though that this does not work and the GUI
 isn't correct.  
 <http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.tar.gz>
 
-***Slideshow disc images*** Based on images that have been converted
-using an early Alpha release of Image2BBC converter.  
+***Slideshow DFS disk images*** Based on images that have been converted
+using early, pre-0.8, releases of Image2BBC converter.  
 Sat Feb 10, 2007 9:11 pm:
 <http://www.dfstudios.co.uk/temp/img2bbc/gallery.zip>  
 Fri Jan 05, 2007 9:30 am:
 <http://www.dfstudios.co.uk/temp/img2bbc/converted_images.zip>
 
-Just load either of the disc images into your favourite emulator and
+Just load either of the disk images into your favourite emulator and
 press Shift-Break to run it.
 
 ### Change Log
