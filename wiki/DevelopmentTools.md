@@ -53,7 +53,7 @@ import image (BMP, JPG, PNG, etc.) function. Features include:
 [Discuss BBC Sprite
 Designer](http://www.retrosoftware.co.uk/forum/viewforum.php?f=25)
 
-### [Beacon (BEeb Audio CONverter)](/wiki/Beacon_(BEeb_Audio_CONverter) "wikilink") - WAV2BBC tool by Francis Loch
+### [Beacon (BEeb Audio CONverter)](/wiki/Beacon_(BEeb_Audio_CONverter) "wikilink") - WAV2BBC tool by Francis G. Loch
 
 *Target Systems:* **Windows**  
 A utility to convert sound samples for playback on a BBC Micro.  
