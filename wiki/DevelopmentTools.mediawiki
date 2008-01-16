@@ -17,6 +17,7 @@ BeebAsm is a portable 6502 assembler designed specially for developing assembler
 Originally known as ''Image2BBC'', this tool performs the conversion of BBC micro screen modes to BMP, etc. and vice versa, converting modern images into a BBC micro-compatible format.  It will also include teletext converter functionality in the future.<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=27 Discuss BBC Micro Image Converter]
 
+
 === [[BBC Sprite Designer]] by Francis G. Loch ===
 ''Target Systems:'' '''Windows''', possibly '''Mac OS X''' in the future<br>
 A tool to create and edit animated and non-animated sprites, including import image (BMP, JPG, PNG, etc.) function.  Features include:
@@ -25,6 +26,7 @@ A tool to create and edit animated and non-animated sprites, including import im
 * Very basic drawing facilities which allows you to paint pixels
 * Add/delete frames (for animated sprites)
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
+
 
 === [[Beacon (BEeb Audio CONverter)]] - WAV2BBC tool by Francis G. Loch ===
 ''Target Systems:'' '''Windows'''<br>
