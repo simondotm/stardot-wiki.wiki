@@ -26,7 +26,7 @@ A tool to create and edit animated and non-animated sprites, including import im
 * Add/delete frames (for animated sprites)
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
 
-=== [[Beacon (BEeb Audio CONverter)]] - WAV2BBC tool by Francis Loch ===
+=== [[Beacon (BEeb Audio CONverter)]] - WAV2BBC tool by Francis G. Loch ===
 ''Target Systems:'' '''Windows'''<br>
 A utility to convert sound samples for playback on a BBC Micro.<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=24 Discuss Beacon]
