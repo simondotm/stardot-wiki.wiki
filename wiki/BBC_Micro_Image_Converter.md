@@ -189,11 +189,11 @@ optimisations including a better conversion engine.
 
 There have also been a number of bug fixes.
 
-*Image2BBC Release 0.? Sat Feb 10, 2007 4:48 pm*  
+*Image2BBC 0.? Sat Feb 10, 2007 4:48 pm*  
 The only change in this version is that it now creates .inf files when
 an image is saved for use by programs such as BBC Explorer.
 
-*Image2BBC Release 0.? Fri Feb 09, 2007 3:02 pm*  
+*Image2BBC 0.? Fri Feb 09, 2007 3:02 pm*  
 New features are:  
 - You can now select your own palette.  
 - You have a choice of two auto-palette routines.  
@@ -201,7 +201,7 @@ New features are:
 Before this was on by default, but some images (e.g. screenshots of PC
 games with CGA graphics) look better with this off.
 
-*Image2BBC Release 0.? Sun Jan 14, 2007 3:21 am*  
+*Image2BBC 0.? Sun Jan 14, 2007 3:21 am*  
 Things that it doesn't do at present include user selectable palettes
 and saving of info files for easy transfer to BBC disk images via
 something like BBC Explorer. You can either create the info file
@@ -219,17 +219,17 @@ be done too.
 There is only one file in the archive. No other dependencies are
 necessary.
 
-*Image2BBC Release 0.4 Mon Jan 08, 2007 11:38 am*  
+*Image2BBC 0.4 Mon Jan 08, 2007 11:38 am*  
 Added some more dithering algorithms.
 
-*Image2BBC Release 0.3 Tue Jan 02, 2007 6:49 pm*  
+*Image2BBC 0.3 Tue Jan 02, 2007 6:49 pm*  
 Some refinements made to the conversion algorithm so that the resulting
 images look a bit better.
 
-*Image2BBC Release 0.2 Mon Jan 01, 2007 2:40 pm*  
+*Image2BBC 0.2 Mon Jan 01, 2007 2:40 pm*  
 Got the dithering (Floyd-Steinberg only at the moment) working.
 
-*Image2BBC Version 0.1 Sun Dec 31, 2006 5:44 pm*  
+*Image2BBC 0.1 Sun Dec 31, 2006 5:44 pm*  
 Initial version which was mainly an experiment to test the image
 conversion process. Does not yet do any dithering or saving as a BBC
 file.
