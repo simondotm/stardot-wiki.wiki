@@ -15,9 +15,9 @@ After the release of BBC Micro Image Converter there was some interest
 from people for a tool that could convert in the other direction, i.e.
 from modern image formats to the BBC Micro.
 
-Image2BBC (originally entitled Img2BBC) was developed as a plug-in
-module for BBC Micro Image Converter, but soon became its own entity as
-its feature set grew.
+Image2BBC (originally entitled Img2BBC) was developed initially as a
+plug-in module for BBC Micro Image Converter, but soon became its own
+entity as its feature set grew.
 
 As of version 0.20 the two programs are now being amalgamated together,
 although much work still needs to be done for them to be integrated

@@ -5,7 +5,7 @@
 
 BBC Micro Image Converter was originally developed as a tool for converting images from the BBC Micro screen dump format to BMP format. After the release of BBC Micro Image Converter there was some interest from people for a tool that could convert in the other direction, i.e. from modern image formats to the BBC Micro.
 
-Image2BBC (originally entitled Img2BBC) was developed as a plug-in module for BBC Micro Image Converter, but soon became its own entity as its feature set grew.
+Image2BBC (originally entitled Img2BBC) was developed initially as a plug-in module for BBC Micro Image Converter, but soon became its own entity as its feature set grew.
 
 As of version 0.20 the two programs are now being amalgamated together, although much work still needs to be done for them to be integrated properly. Image2BBC is now under the BBC Micro Image Converter banner.
 
@@ -17,7 +17,6 @@ As of version 0.20 the two programs are now being amalgamated together, although
 
 Electron User Group Review of Image2BBC 0.7:
 http://www.acornelectron.co.uk/eug/revs/dreamland/r-imag.html
-
 
 ===Downloads===
 
