@@ -156,12 +156,12 @@ that were introduced during the last update. Removed some redundant
 code.
 
 *Image2BBC 0.8.6 Wed Feb 21, 2007 12:24 pm*  
-Made some changes to try and fix the bug with large images on some
-systems.
+The bug with the loading large images on some systems is still present.
+Made some changes to try and fix this.
 
 *Image2BBC 0.8.5 Wed Feb 21, 2007 11:46 am*  
-Made some changes to try and fix the bug with large images on some
-systems.
+The bug with the loading large images on some systems is still present.
+Made some changes to try and fix this.
 
 *Image2BBC 0.8.4 Wed Feb 21, 2007 10:47 am*  
 Changed the behaviour of the zoomed preview so that you can click on the
@@ -189,47 +189,33 @@ optimisations including a better conversion engine.
 
 There have also been a number of bug fixes.
 
-*Image2BBC 0.? Sat Feb 10, 2007 4:48 pm*  
+*Image2BBC 0.7.1 Sat Feb 10, 2007 4:48 pm*  
 The only change in this version is that it now creates .inf files when
 an image is saved for use by programs such as BBC Explorer.
 
-*Image2BBC 0.? Fri Feb 09, 2007 3:02 pm*  
-New features are:  
-- You can now select your own palette.  
-- You have a choice of two auto-palette routines.  
-- Added an option to enable/disable the smoothing of scaled images.
-Before this was on by default, but some images (e.g. screenshots of PC
-games with CGA graphics) look better with this off.
+*Image2BBC 0.7 Fri Feb 09, 2007 3:02 pm*  
+User can now select their own palette and have the choice of two
+auto-palette routines. Added an option to enable/disable the smoothing
+of scaled images. Before this was on by default, but some images (e.g.
+screenshots of PC games with CGA graphics) look better with this off.
 
-*Image2BBC 0.? Sun Jan 14, 2007 3:21 am*  
-Things that it doesn't do at present include user selectable palettes
-and saving of info files for easy transfer to BBC disk images via
-something like BBC Explorer. You can either create the info file
-yourself (or just copy the one created by Jon's program and edit it as
-appropriate), edit the file information in your file transfer software
-or just use something like '\*LOAD <filename> 3000' when loading it to
-load it to the correct memory location.
+*Image2BBC 0.6 Sun Jan 14, 2007 3:21 am*  
+First "unofficial" alpha release to the public. Added a graphical user
+interface, although not fully functional yet. There are also a number of
+things such as another method of the auto-palette routine that are not
+currently accessible via the current GUI.
 
-There are a number of things such as another method of the auto-palette
-routine that are not currently accessible via the current GUI. There are
-also a number of other dither routines that I have still to add plus a
-few other routines. There are also some optimisations still needing to
-be done too.
-
-There is only one file in the archive. No other dependencies are
-necessary.
-
-*Image2BBC 0.4 Mon Jan 08, 2007 11:38 am*  
+*Image2BBC 0.4 (Unreleased) Mon Jan 08, 2007 11:38 am*  
 Added some more dithering algorithms.
 
-*Image2BBC 0.3 Tue Jan 02, 2007 6:49 pm*  
+*Image2BBC 0.3 (Unreleased) Tue Jan 02, 2007 6:49 pm*  
 Some refinements made to the conversion algorithm so that the resulting
 images look a bit better.
 
-*Image2BBC 0.2 Mon Jan 01, 2007 2:40 pm*  
+*Image2BBC 0.2 (Unreleased) Mon Jan 01, 2007 2:40 pm*  
 Got the dithering (Floyd-Steinberg only at the moment) working.
 
-*Image2BBC 0.1 Sun Dec 31, 2006 5:44 pm*  
+*Image2BBC 0.1 (Unreleased) Sun Dec 31, 2006 5:44 pm*  
 Initial version which was mainly an experiment to test the image
 conversion process. Does not yet do any dithering or saving as a BBC
 file.
