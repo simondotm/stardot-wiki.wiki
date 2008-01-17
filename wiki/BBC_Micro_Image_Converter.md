@@ -119,36 +119,33 @@ Aspect Ratio' to 'Stretch Image')
 - A few 'under the bonnet' refinements made
 
 *Image2BBC 0.10 Sun Feb 25, 2007 8:30 pm*  
-- Auto-process image, helps to lighten and darken images and can improve
-the colour as well.  
-- Image flip/rotate functions  
-- Invert image  
-- Greyscale image (slighty improves the resulting conversion to
-monochrome screens in some cases)  
-- Some optimisations to some of the dither routines  
-- Removed second auto-palette function in preparation of a newer
-improved routine  
-- Lots of sections of the code rewritten  
-- Loads of bug fixes
+Added auto-process image function which can help to lighten and darken
+images and can improve the colour as well. Also added image flip/rotate,
+colour inversion and convert to greyscale functions. Some optimisations
+were made to some of the dither routines. Removed the second
+auto-palette function in preparation of a newer improved routine. Lots
+of sections of the code have been rewritten and lots of bug fixes have
+been made.
 
-*Image2BBC 0.91 Fri Feb 23, 2007 9:02 pm*  
-- new conversion engine, image handling routines have been completely
-rewritten so that they are a lot faster than previous versions. The
-conversions are now completed in lightning quick time! New engine uses
-direct memory access to the images which is many times faster rather
-than working on them using standard image routines. For even the most
-complex conversion it is almost instantaneous rather than upto just over
-6.5 seconds on my system for the previous routines.
+*Image2BBC 0.9.1 Fri Feb 23, 2007 9:02 pm*  
+Fixed the bug in the new image handling routines. The conversions are
+now completed in lightning quick time! New engine uses direct memory
+access to the images which is many times faster rather than working on
+them using standard image routines. For even the most complex conversion
+it is almost instantaneous rather than upto just over 6.5 seconds on my
+system for the previous routines.
 
 *Image2BBC 0.9 Thu Feb 22, 2007 10:24 pm*  
-- Basic tool bar (should keep garfield happy! ;) ), although more tools
-will be added shortly  
-- Full screen preview of converted image  
-- Option to use NTSC screen resolutions (i.e. vertical resolution of 200
-pixels instead of 256)  
-- Facility to save converted images as BMPs, JPEGs or PNGs in addition
-to BBC screen dumps  
-- Some more optimisations and general improvements in stability  
+Added a basic toolbar and option to use NTSC screen resolutions (i.e. a
+vertical resolution of 200 pixels instead of 256). Converted images can
+now also be previewed at full screen. Facility to save converted images
+as BMPs, JPEGs or PNGs in addition to BBC screen dumps. Some more
+optimisations and general improvements in stability.
+
+The image handling routines have been completely rewritten so that they
+are a lot faster than previous versions. Unfortunately there is a bug in
+them somewhere that mucks up the dithering algorithms so the new
+routines have been left deactivated for now.
 
 *Image2BBC 0.8.7 Wed Feb 21, 2007 1:37 pm*  
 Fixed a couple of bugs that were introduced during the last update.
