@@ -32,11 +32,11 @@ BeebAsm](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17)
 ### [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") by Francis G. Loch
 
 *Target Systems:* **Windows**, **Mac OS X**, **Linux** and possibly
-**Amiga** in the future if anyone is interested  
-Originally known as *Image2BBC*, this tool performs the conversion of
-BBC micro screen modes to BMP, etc. and vice versa, converting modern
-images into a BBC micro-compatible format. It will also include teletext
-converter functionality in the future.  
+**Amiga** in the future if there is enough interest  
+This tool performs the conversion of BBC Micro screen dumps to BMP, etc.
+and vice versa, converting modern images into a BBC Micro compatible
+format. It will also include Mode 7 (teletext) converter functionality
+in the future.  
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
