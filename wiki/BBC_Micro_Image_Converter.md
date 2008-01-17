@@ -33,9 +33,15 @@ Electron User Group Review of Image2BBC 0.7:
 
 ### Downloads
 
-***BBC Micro Image Converter for Windows 0.20***  
-Latest version. See change log below.  
-<http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.zip>
+***BBC Micro Image Converter for Windows 0.20 beta***  
+Latest "unofficial" release. See change log below.  
+Fri Jun 15, 2007 1:42 pm:
+<http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.zip>  
+***BBC Micro Image Converter for Windows 0.7.7.2 beta***  
+Last official release. Only converts from BBC Micro screen dumps to
+BMP.  
+Thu Dec 29, 2005 11:46 am:
+<http://www.dfstudios.co.uk/archives/BBCMicroImageConverter.zip>
 
 ***Slideshow DFS disk images*** Based on images that have been converted
 using early, pre-0.8, releases of Image2BBC converter.  
