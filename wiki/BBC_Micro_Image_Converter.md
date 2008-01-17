@@ -151,13 +151,11 @@ to BBC screen dumps
 - Some more optimisations and general improvements in stability  
 
 *Image2BBC 0.8.7 Wed Feb 21, 2007 1:37 pm*  
-The bug with large images has now been fixed. Fixed a couple of bugs
-that were introduced during the last update. Removed some redundant
-code.
+Fixed a couple of bugs that were introduced during the last update.
+Removed some redundant code.
 
 *Image2BBC 0.8.6 Wed Feb 21, 2007 12:24 pm*  
-The bug with the loading large images on some systems is still present.
-Made some changes to try and fix this.
+The bug with large images has now been fixed.
 
 *Image2BBC 0.8.5 Wed Feb 21, 2007 11:46 am*  
 The bug with the loading large images on some systems is still present.
