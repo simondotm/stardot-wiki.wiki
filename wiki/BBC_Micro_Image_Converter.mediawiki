@@ -35,6 +35,16 @@ Fri Jan 05, 2007 9:30 am: http://www.dfstudios.co.uk/temp/img2bbc/converted_imag
 Just load either of the disk images into your favourite emulator and press Shift-Break to run it.
 
 
+===Sample Images===
+
+Some examples of images that have been converted from modern formats to BBC screen dumps:
+
+
+[[Image:Cheetah.png]] [[Image:Seven.png]]<br>
+
+[[Image:Tmnt.png]] [[Image:Sth.png]]<br>
+
+
 ===Change Log===
 
 ''BBC Micro Image Converter 0.20 Fri Jun 15, 2007 1:42 pm''<br>

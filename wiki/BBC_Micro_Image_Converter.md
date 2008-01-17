@@ -53,6 +53,14 @@ Fri Jan 05, 2007 9:30 am:
 Just load either of the disk images into your favourite emulator and
 press Shift-Break to run it.
 
+### Sample Images
+
+Some examples of images that have been converted from modern formats to
+BBC screen dumps:
+
+![](Cheetah.png "fig:Cheetah.png") ![](Seven.png "fig:Seven.png")  
+![](Tmnt.png "fig:Tmnt.png") ![](Sth.png "fig:Sth.png")  
+
 ### Change Log
 
 *BBC Micro Image Converter 0.20 Fri Jun 15, 2007 1:42 pm*  
