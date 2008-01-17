@@ -7,18 +7,21 @@ layout: wiki
 BBC Micro Image Converter
 =========================
 
-***formally known as Image2BBC***
-
 ### Introduction
 
-This tool performs the conversion of BBC micro screen modes to BMP, etc.
-and vice versa, converting modern images into a BBC micro-compatible
-format. It will also include teletext converter functionality in the
-future.
+BBC Micro Image Converter was originally developed as a tool for
+converting images from the BBC Micro screen dump format to BMP format.
+After the release of BBC Micro Image Converter there was some interest
+from people for a tool that could convert in the other direction, i.e.
+from modern image formats to the BBC Micro.
 
-This program is still a work in progress so you should use entirely at
-your own risk. As always I would appreciate any comments, suggestions
-for improvement or bug reports that anyone may have.
+Image2BBC (originally entitled Img2BBC) was developed as a plug-in
+module for BBC Micro Image Converter, but soon became its own entity as
+its feature set grew.
+
+As of version 0.20 the two programs are now being amalgamated together,
+although much work still needs to be done for them to be integrated
+properly. Image2BBC is now under the BBC Micro Image Converter banner.
 
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
