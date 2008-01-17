@@ -34,11 +34,6 @@ Electron User Group Review of Image2BBC 0.7:
 Latest version. See change log below.  
 <http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.zip>
 
-***Image2BBC for Linux 0.12 Mon Mar 19, 2007 11:44 pm***  
-Quick and nasty port. Note though that this does not work and the GUI
-isn't correct.  
-<http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.tar.gz>
-
 ***Slideshow DFS disk images*** Based on images that have been converted
 using early, pre-0.8, releases of Image2BBC converter.  
 Sat Feb 10, 2007 9:11 pm:
