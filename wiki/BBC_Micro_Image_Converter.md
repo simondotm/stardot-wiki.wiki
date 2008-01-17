@@ -52,12 +52,10 @@ press Shift-Break to run it.
 ### Change Log
 
 *BBC Micro Image Converter 0.20 Fri Jun 15, 2007 1:42 pm*  
-- Activated import BBC screen function (although unfinished)  
-- Renamed to BBC Micro Image Converter to reflect the BBC-&gt;image
-conversion functionality (and future Mode 7 'teletext' conversion
-functionality)  
-- Reorganised the menus a bit  
-- Added Solarise function
+Activated the import BBC screen function, although this is presently
+unfinished. Renamed to BBC Micro Image Converter to reflect the BBC to
+image conversion functionality and future Mode 7 'teletext' conversion
+functionality. Reorganised the menus a bit. Added solarise function.
 
 The import BBC screen function is still very buggy, primarily due to the
 limitations of the current GUI (the new one isn't ready yet!). To import
@@ -66,57 +64,45 @@ then the image will be imported at that screen mode. From there you can
 treat the image more-or-less as normal.
 
 *Image2BBC 0.14 Thu May 31, 2007 3:36 pm*  
-- Added a QVGA (320 x 240) resolution option  
-- Added two more dithering options  
-- Reclassified Image2BBC as a beta release since it has been publicly
-available for some time now
+Added a QVGA (320 x 240) resolution option and two more dithering
+options. Reclassified Image2BBC as a beta release since it has been
+publicly available for some time now.
 
-*Image2BBC 0.13 Update 2 Thu Mar 22, 2007 12:41 am*  
-- minor bug fix (error in PPM loader)
+*Image2BBC 0.13.2 Thu Mar 22, 2007 12:41 am*  
+Minor bug fix (error in PPM loader).
 
-*Image2BBC 0.13 Update 1 Wed Mar 21, 2007 3:29 pm*  
-- Added support for Amiga image formats (\*.iff, \*.ilbm and \*.lbm)  
-- Added support for Windows cursor images (\*.cur)  
-- Added support for PPM files (currently untested)  
-- Minor bug fix in the new image loaders
+*Image2BBC 0.13.1 Wed Mar 21, 2007 3:29 pm*  
+Added support for Amiga image formats (\*.iff, \*.ilbm and \*.lbm),
+Windows cursor images (\*.cur) and PPM files (currently untested). Minor
+bug fix in the new image loaders
 
 *Image2BBC 0.13 Wed Mar 21, 2007 12:50 am*  
-- Added support for GIF, WMF, EMF and ICO image formats (EMF currently
-untested as I don't have any images in this format)  
-- Extended the image file format filter to include the extensions .rle,
-.upi, .jfif and .jpe  
-- Added the Shiau-Fan dither method  
-- Added a modified version of the Shiau-Fan dither method  
-- Added some additional error checking  
-- Fixed some bugs
+Added support for GIF, WMF, EMF and ICO image formats (EMF currently
+untested as I don't have any images in this format). Extended the image
+file format filter to include .rle, .upi, .jfif and .jpe extensions.
+Added the Shiau-Fan dithering method. Added a modified version of the
+Shiau-Fan dither method. Added some additional error checking. Fixed
+some bugs.
 
 *Image2BBC 0.12 Fri Mar 16, 2007 4:08 pm*  
-- Started rewriting parts of the code to allow for easier porting to
-other platforms.  
-- Completely rewritten dithering routines. Rather than having numerous
-individual routines for each dither method, they are now stored as a
-simple matrix which is then processed by a generic dithering algorithm.
-Consequently the executable size has now been reduced. It is now also a
-lot easier to implement new dithering methods. This has also fixed a bug
-which I had missed in one of the dithering algorithms.  
-- Added the false version of the 'Floyd-Steinberg' dithering
-algorithm.  
-- Modularised code resulting in a further reduction in executable
-size.  
-- Some improvements made to the histogram function.  
-- Some general improvements and enhancements.  
-- Bug fixed a possible division by zero error in the Auto-process Level
+Started rewriting parts of the code to allow for easier porting to other
+platforms. Completely rewritten dithering routines resulting in a
+reduction the executable size. Added the false version of the
+'Floyd-Steinberg' dithering algorithm. Modularised the code resulting in
+a further reduction in executable size. Made some improvements to the
+histogram function. Made some general improvements and enhancements. Bug
+fixed a possible division by zero error in the Auto-process Level
 routine.
 
 *Image2BBC 0.11 Sun Mar 04, 2007 11:22 pm*  
-- Added brightness, contrast and gamma controls. In the 'Brightness and
-Contrast' window I have not got around to putting in the individual RGB
-channels yet. The only option at present is the adjustment of all the
-channels simultaneously.  
-- Added histogram function  
-- Some changes made to the user interface (e.g. changing of 'Retain
-Aspect Ratio' to 'Stretch Image')  
-- A few 'under the bonnet' refinements made
+Added brightness, contrast and gamma controls. Also added a histogram
+function. Some changes made to the user interface (e.g. changing of
+'Retain Aspect Ratio' to 'Stretch Image'). A few 'under the bonnet'
+refinements were also made.
+
+Note that in the 'Brightness and Contrast' window I have not got around
+to putting in the individual RGB channels yet. The only option at
+present is the adjustment of all the channels simultaneously.
 
 *Image2BBC 0.10 Sun Feb 25, 2007 8:30 pm*  
 Added auto-process image function which can help to lighten and darken
@@ -126,6 +112,10 @@ were made to some of the dither routines. Removed the second
 auto-palette function in preparation of a newer improved routine. Lots
 of sections of the code have been rewritten and lots of bug fixes have
 been made.
+
+There have also been some modifications done to the GUI in preparation
+for new features such as 'Brightness and Contrast...' and 'Show
+Histrogram' under the 'Image' menu, but these are currently ghosted out.
 
 *Image2BBC 0.9.1 Fri Feb 23, 2007 9:02 pm*  
 Fixed the bug in the new image handling routines. The conversions are
