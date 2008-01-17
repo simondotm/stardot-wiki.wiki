@@ -37,13 +37,12 @@ Just load either of the disk images into your favourite emulator and press Shift
 
 ===Sample Images===
 
-Some examples of images that have been converted from modern formats to BBC screen dumps:
+Some examples of images that have been converted from modern formats to BBC screen dumps using BBC Micro Image Converter:
 
 
 [[Image:Cheetah.png]] [[Image:Seven.png]]<br>
 
 [[Image:Tmnt.png]] [[Image:Sth.png]]<br>
-
 
 ===Change Log===
 

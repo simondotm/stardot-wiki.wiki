@@ -56,7 +56,7 @@ press Shift-Break to run it.
 ### Sample Images
 
 Some examples of images that have been converted from modern formats to
-BBC screen dumps:
+BBC screen dumps using BBC Micro Image Converter:
 
 ![](Cheetah.png "fig:Cheetah.png") ![](Seven.png "fig:Seven.png")  
 ![](Tmnt.png "fig:Tmnt.png") ![](Sth.png "fig:Sth.png")  
