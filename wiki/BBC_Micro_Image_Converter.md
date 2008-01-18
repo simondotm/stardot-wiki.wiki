@@ -95,14 +95,13 @@ bug fix in the new image loaders
 Added support for GIF, WMF, EMF and ICO image formats (EMF currently
 untested as I don't have any images in this format). Extended the image
 file format filter to include .rle, .upi, .jfif and .jpe extensions.
-Added the Shiau-Fan dithering method. Added a modified version of the
-Shiau-Fan dither method. Added some additional error checking. Fixed
-some bugs.
+Added the Shiau-Fan dithering method and a modified version of it. Added
+some additional error checking. Fixed some bugs.
 
 *Image2BBC 0.12 Fri Mar 16, 2007 4:08 pm*  
 Started rewriting parts of the code to allow for easier porting to other
 platforms. Completely rewritten dithering routines resulting in a
-reduction the executable size. Added the false version of the
+reduction in executable size. Added the false version of the
 'Floyd-Steinberg' dithering algorithm. Modularised the code resulting in
 a further reduction in executable size. Made some improvements to the
 histogram function. Made some general improvements and enhancements. Bug
