@@ -26,17 +26,20 @@ properly. Image2BBC is now under the BBC Micro Image Converter banner.
 [Discuss BBC Micro Image
 Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
-![](Bbcimagecon020.png "Bbcimagecon020.png")
-
 Electron User Group Review of Image2BBC 0.7:
 <http://www.acornelectron.co.uk/eug/revs/dreamland/r-imag.html>
 
 ### Downloads
 
+![](Bbcimagecon020.png "Bbcimagecon020.png")
+
 ***BBC Micro Image Converter for Windows 0.20 beta***  
 Latest "unofficial" release. See change log below.  
 Fri Jun 15, 2007 1:42 pm:
 <http://www.dfstudios.co.uk/temp/img2bbc/Image2BBC.zip>  
+
+![](Bbcimagecon0772.png "Bbcimagecon0772.png")
+
 ***BBC Micro Image Converter for Windows 0.7.7.2 beta***  
 Last official release. Only converts from BBC Micro screen dumps to
 BMP.  
@@ -103,7 +106,7 @@ reduction the executable size. Added the false version of the
 'Floyd-Steinberg' dithering algorithm. Modularised the code resulting in
 a further reduction in executable size. Made some improvements to the
 histogram function. Made some general improvements and enhancements. Bug
-fixed a possible division by zero error in the Auto-process Level
+fixed a possible division by zero error in the Auto-Process Level
 routine.
 
 *Image2BBC 0.11 Sun Mar 04, 2007 11:22 pm*  
@@ -182,9 +185,8 @@ New features include new dithering algorithms, dithering by serpentine
 method, zoomed preview (useful for displaying Mode 0 conversions
 properly) and optional aspect ratio correction. In addition to these
 there have also been a lot of "under the bonnet" improvements and
-optimisations including a better conversion engine.
-
-There have also been a number of bug fixes.
+optimisations including a better conversion engine. There have also been
+a number of bug fixes.
 
 *Image2BBC 0.7.1 Sat Feb 10, 2007 4:48 pm*  
 The only change in this version is that it now creates .inf files when
@@ -202,6 +204,10 @@ interface, although not fully functional yet. There are also a number of
 things such as another method of the auto-palette routine that are not
 currently accessible via the current GUI.
 
+*Image2BBC 0.5 Mon Jan 08, 2007 11:38 am*  
+Started to convert Image2BBC to work as a stand-alone product rather
+than as a plug-in module for BBC Micro Image Converter.
+
 *Image2BBC 0.4 (Unreleased) Mon Jan 08, 2007 11:38 am*  
 Added some more dithering algorithms.
 
@@ -213,6 +219,9 @@ images look a bit better.
 Got the dithering (Floyd-Steinberg only at the moment) working.
 
 *Image2BBC 0.1 (Unreleased) Sun Dec 31, 2006 5:44 pm*  
-Initial version which was mainly an experiment to test the image
-conversion process. Does not yet do any dithering or saving as a BBC
-file.
+Initial version intended as a plug-in module to BBC Micro Image
+Converter which was mainly an experiment to test the image conversion
+process. Does not yet do any dithering or saving as a BBC file.
+
+*BBC Micro Image Converter 0.7.7.2 Thu Dec 29, 2005 11:46 am*  
+First public beta release.
