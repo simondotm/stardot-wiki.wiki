@@ -204,7 +204,7 @@ interface, although not fully functional yet. There are also a number of
 things such as another method of the auto-palette routine that are not
 currently accessible via the current GUI.
 
-*Image2BBC 0.5 Mon Jan 08, 2007 11:38 am*  
+*Image2BBC 0.5 (Unreleased) Fri Jan 12, 2007 8:27 pm*  
 Started to convert Image2BBC to work as a stand-alone product rather
 than as a plug-in module for BBC Micro Image Converter.
 
