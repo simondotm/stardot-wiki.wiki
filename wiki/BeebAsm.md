@@ -67,7 +67,9 @@ Here are the features so far:
 [`BeebASM-v0.04.zip`](/wiki/Media:BeebASM-v0.04.zip "wikilink") `  Jan` `07`
 `2008` `09:14:08` `  220084` `bytes`  
 [`BeebASM-v0.05.zip`](/wiki/Media:BeebASM-v0.05.zip "wikilink") `  Jan` `10`
-`2008` `10:55:42` `  231063` `bytes`
+`2008` `10:55:42` `  231063` `bytes`  
+[`BeebASM-v0.06.zip`](/wiki/Media:BeebASM-v0.06.zip "wikilink") `  Jan` `22`
+`2008` `19:21:21` `  231418` `bytes`
 
 Any bug reports, feature requests or anything, just give me a shout
 [here](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17) or via
