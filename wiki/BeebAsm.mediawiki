@@ -252,6 +252,8 @@ Variables can be defined at any point using the BASIC syntax, i.e. addr = &70.
 
 Note that it is not possible to reassign variables once defined. However FOR...NEXT blocks have their own scope (more on this later).
 
+
+
 == Assembler directives ==
 
 These are keywords which control the assembly of the source file.
