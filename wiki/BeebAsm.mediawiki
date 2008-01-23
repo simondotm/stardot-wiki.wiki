@@ -328,7 +328,7 @@ You could specify this with MAPCHAR as follows:
  MAPCHAR '!', 39
  MAPCHAR '?', 40
  MAPCHAR '-', 41
- MAPCHAR ''', 42
+ MAPCHAR <nowiki>'''</nowiki>, 42
 </tt>
 
 Now, when writing strings with EQUS, these codes will be written out instead of the default ASCII codes.
