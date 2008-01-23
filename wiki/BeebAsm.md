@@ -402,8 +402,9 @@ zero-terminate a string, you can write:
 In fact, under the surface, there is no difference between EQUS and
 EQUB, which is also able to take strings!
 
-`MAPCHAR` `<ascii` `code>,` `<remapped` `code>` `MAPCHAR` `<start`
-`ascii` `code>,` `<end` `ascii` `code>,` `<remapped` `code>`
+`MAPCHAR` `<ascii` `code>,` `<remapped` `code>`  
+`MAPCHAR` `<start` `ascii` `code>,` `<end` `ascii` `code>,` `<remapped`
+`code>`
 
 By default, when EQUS "string" is assembled, the ASCII codes of each
 character are written into the object code. MAPCHAR allows you to

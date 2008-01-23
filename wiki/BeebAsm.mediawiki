@@ -312,7 +312,7 @@ Inserts the specified string into the code.  Note that this can take a comma-sep
 In fact, under the surface, there is no difference between EQUS and EQUB, which is also able to take strings!
 
 
-<tt><nowiki>MAPCHAR <ascii code>, <remapped code></nowiki></tt>
+<tt><nowiki>MAPCHAR <ascii code>, <remapped code></nowiki></tt><br>
 <tt><nowiki>MAPCHAR <start ascii code>, <end ascii code>, <remapped code></nowiki></tt>
 
 By default, when EQUS "string" is assembled, the ASCII codes of each character are written into the object code.  MAPCHAR allows you to specify which value should be written to the object code for each character. Suppose you have a font which contains the following symbols - space, followed by A-Z, followed by digits 0-9, followed by .,!?-'
