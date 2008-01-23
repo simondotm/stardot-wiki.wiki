@@ -164,7 +164,6 @@ A character in single quotes (e.g. 'A') returns its ASCII code.
 
 BeebAsm can accept complex expressions, using a wide variety of operators and functions.  Here's a summary:
 
-
 {|
 |width="125pt"|<tt><nowiki>+ - * /</nowiki></tt> || Addition, subtraction, multiplication, division
 |-
@@ -248,11 +247,10 @@ Also, some constants are defined:
 | <tt><nowiki>*</nowiki></tt> or <tt><nowiki>P%</nowiki></tt> || A special symbol which returns the current address being assembled at.
 |}
 
+
 Variables can be defined at any point using the BASIC syntax, i.e. addr = &70.
 
 Note that it is not possible to reassign variables once defined. However FOR...NEXT blocks have their own scope (more on this later).
-
-
 
 == Assembler directives ==
 
