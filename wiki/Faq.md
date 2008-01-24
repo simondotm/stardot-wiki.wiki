@@ -70,8 +70,8 @@ At the time of writing, YouTube videos are limited to 320 by 240 pixels
 and a bitrate of around 314kbit/s by re-encoding the uploaded video at
 the time of upload. Uploaded videos are also limited to 10 minutes and 1
 GB. Google Video's Help Center, on the other hand, claims that videos
-can be uploaded "without any size or length limitations"so that might be
-an alternative if your video is particularly large and/or long.
+can be uploaded "without any size or length limitations" so that might
+be an alternative if your video is particularly large and/or long.
 
   
   
