@@ -17,6 +17,7 @@ Expected Features:
 -   screen map and game editor
 -   game editor can name each individual screen when designed
 -   each screen is made up of 20\*11 blocks (220 blocks per screen)
+-   character looks very similar to the chap out of magic mushrooms
 -   character can climb ladders and go behind certain objects!
 -   objects, such as lifts and other game characters, some moving, made
     of sprite blocks
