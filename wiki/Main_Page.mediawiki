@@ -7,3 +7,9 @@
 This community provides information on our current projects in development, a forum to ask questions and discuss development for related machines, as well as new tools for modern and retro systems intended to ease development for such classic machines.
 
 Eventually, we hope '''Retro Software''' will also grow into a software label and enable the release of some of our new projects professionally, on disk and/or tape, complete with inlays and labels.
+
+<br>
+<br>
+{{#ev:youtube|Mexfyc6qZ1w}}<br>
+'''The Two Towers (latest preview)'''<br>
+''Posted: Tue Jan 01, 2008 11:46 pm''
