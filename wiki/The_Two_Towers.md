@@ -17,7 +17,6 @@ Expected Features:
 -   screen map and game editor
 -   game editor can name each individual screen when designed
 -   each screen is made up of 20\*11 blocks (220 blocks per screen)
--   character looks very similar to the chap out of magic mushrooms
 -   character can climb ladders and go behind certain objects!
 -   objects, such as lifts and other game characters, some moving, made
     of sprite blocks
@@ -63,23 +62,20 @@ http://www.retrosoftware.co.uk/???
 
 ### Sample Screenshots
 
-{{\#ev:youtube|Mexfyc6qZ1w}}  
-*Posted: Tue Jan 01, 2008 11:46 pm*  
+{{\#ev:youtube|Mexfyc6qZ1w}} Tue Jan 01, 2008 11:46 pm  
   
-![](TheTwoTowers1.jpg "fig:TheTwoTowers1.jpg")  
-*Posted: Mon Dec 31, 2007 2:08 pm*  
+<http://www.fotothing.com/photos/109/109148d4227f9601b785f1b0673e721d.jpg?ts=1194800091>
+Mon Dec 31, 2007 2:08 pm  
   
-![](TheTwoTowers2.jpg "fig:TheTwoTowers2.jpg")  
-*Posted: Mon Dec 31, 2007 2:08 pm*  
+<http://www.fotothing.com/photos/120/1201d5f11dc035f29ae184d3e05d9ae6.jpg?ts=1194800176>
+Mon Dec 31, 2007 2:08 pm  
   
-![](TheTwoTowers3.jpg "fig:TheTwoTowers3.jpg")  
-*Posted: Mon Dec 31, 2007 2:08 pm*  
+<http://www.fotothing.com/photos/76c/76c09d36f6a4a300b52bed3ea483b919.jpg?ts=1194800242>
+Mon Dec 31, 2007 2:08 pm  
   
-{{\#ev:youtube|jpHn8\_0fUbo}}  
-*Posted: Thu Dec 27, 2007 1:39 pm*  
+{{\#ev:youtube|jpHn8\_0fUbo}} Thu Dec 27, 2007 1:39 pm  
   
-{{\#ev:youtube|V3gQCE5TtRU}}  
-*Posted: Sat Dec 22, 2007 11:31 pm*
+{{\#ev:youtube|V3gQCE5TtRU}} Sat Dec 22, 2007 11:31 pm
 
 ### Weekly Diary
 
