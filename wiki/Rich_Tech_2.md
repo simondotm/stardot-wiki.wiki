@@ -24,7 +24,7 @@ Expected Features:
 
 ### Downloads
 
-***Blurp***  
+**'' Blurp**''  
 Not released yet.  
 http://www.retrosoftware.co.uk/???
 
