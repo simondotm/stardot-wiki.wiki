@@ -17,3 +17,9 @@ Towers](http://www.retrosoftware.co.uk/forum/viewforum.php?f=5)
 
 Side-On Platformer, with smooth Multi-Directional scrolling  
 [Discuss Blurp](http://www.retrosoftware.co.uk/forum/viewforum.php?f=6)
+
+### [The Fisherman's Quest](/wiki/The_Fisherman's_Quest "wikilink") by Paul Dryden
+
+A text/graphic adventure for an enhanced Electron with 64k.  
+[Discuss The Fisherman's
+Quest](http://www.retrosoftware.co.uk/forum/viewforum.php?f=28)

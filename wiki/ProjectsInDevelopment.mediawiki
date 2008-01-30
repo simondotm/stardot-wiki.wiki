@@ -8,3 +8,8 @@ Single-load Arcade Adventure in the "Citadel" Mould, using Mode 2 gfx<br>
 === [[Blurp]] by Rich Talbot-Watkins ===
 Side-On Platformer, with smooth Multi-Directional scrolling<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=6 Discuss Blurp]
+
+
+=== [[The Fisherman's Quest]] by Paul Dryden ===
+A text/graphic adventure for an enhanced Electron with 64k.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=28 Discuss The Fisherman's Quest]
