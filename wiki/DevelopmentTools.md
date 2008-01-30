@@ -42,7 +42,7 @@ Converter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=27)
 
 ### [BBC Sprite Designer](/wiki/BBC_Sprite_Designer "wikilink") by Francis G. Loch
 
-*Target Systems:* **Windows**, possibly **Mac OS X** in the future  
+*Target Systems:* **Windows** and **Mac OS X**  
 A tool to create and edit animated and non-animated sprites, including
 import image (BMP, JPG, PNG, etc.) function. Features include:
 
