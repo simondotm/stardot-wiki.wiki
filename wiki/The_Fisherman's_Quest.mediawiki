@@ -1,0 +1,27 @@
+= The Fisherman's Quest by Paul Dryden =
+
+
+===Introduction===
+
+Expected Features:
+
+* A text/graphic adventure for an enhanced Electron with 64k.
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=28 Discuss The Fisherman's Quest]
+
+
+===Downloads===
+
+'''''The Fisherman's Quest'''''<br>
+Not released yet.<br>
+<nowiki>http://www.retrosoftware.co.uk/???</nowiki>
+
+
+===Sample Screenshots===
+
+Coming Soon
+
+
+===Change Log===
+
+Not released yet
