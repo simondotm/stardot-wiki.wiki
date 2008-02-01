@@ -69,6 +69,50 @@ As many code and hex windows open as you wish
 <thead>
 <tr class="header">
 <th><p>Date:</p></th>
+<th><p>1-Feb-2008</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p>Filename:</p></td>
+<td><p><a href="Media:Swift-V2.zip" title="wikilink">Swift-V2.zip</a></p></td>
+</tr>
+<tr class="even">
+<td><p>Filesize:</p></td>
+<td><p>610kb</p></td>
+</tr>
+<tr class="odd">
+<td><p>Release Notes:</p></td>
+<td><p>Changes:</p>
+<ul>
+<li>Project Manager control window
+<ul>
+<li>All files in project viewable and accessible from floating Project Manager window</li>
+<li>New files can be added/linked to/copied and added via the Project Manager</li>
+<li>All labels in source files are listed in Project Manager
+<ul>
+<li>After succesful assembly labels will have address values</li>
+<li>Double clicking labels takes you to that label in the source file</li>
+</ul></li>
+</ul></li>
+<li>Print function for source code windows.</li>
+<li>Support for BeebASM 0.6</li>
+<li>Open Project item removed</li>
+<li>Default editor colours changed for colours that show up well on a colour printer</li>
+<li>Bugs fixed from previous version that prevented new items being added to new projects</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
+<table style="width:10%;">
+<colgroup>
+<col width="2%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p>Date:</p></th>
 <th><p>1-Jan-2008</p></th>
 </tr>
 </thead>

@@ -30,6 +30,32 @@ As many code and hex windows open as you wish
 
 
 ===Download===
+{| border="1" width="100%"
+!width="20%"|Date:
+|1-Feb-2008
+|-
+!Filename:
+|[[Media:Swift-V2.zip|Swift-V2.zip]]
+|-
+! Filesize:
+|610kb
+|-
+!Release Notes:
+|Changes:
+* Project Manager control window
+** All files in project viewable and accessible from floating Project Manager window
+** New files can be added/linked to/copied and added via the Project Manager
+** All labels in source files are listed in Project Manager
+*** After succesful assembly labels will have address values
+*** Double clicking labels takes you to that label in the source file
+*  Print function for source code windows.
+* Support for BeebASM 0.6
+* Open Project item removed 
+* Default editor colours changed for colours that show up well on a colour printer
+* Bugs fixed from previous version that prevented new items being added to new projects
+  
+|}
+
 
 {| border="1" width="100%"
 !width="20%"|Date:
@@ -79,7 +105,6 @@ As many code and hex windows open as you wish
 
 
 ----
-
 
 ===Additional Software===
 
