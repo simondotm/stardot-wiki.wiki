@@ -56,7 +56,7 @@ over the king, he still has the key!
 Knowing only that he must travel North, Tarn sets of in his father’s
 boat....
 
-Expected Features:
+### Expected Features
 
 -   A text/graphic adventure for an enhanced Electron with 64k.
 -   Disk based for loading of pictures.
@@ -82,6 +82,10 @@ This is a very early working demo of a split screen page.
 
 ![](dragon4.jpg "dragon4.jpg")
 
+### Diary
+
+To Come
+
 ### Change Log
 
-Not released yet
+Not Released Yet
