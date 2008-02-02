@@ -48,7 +48,15 @@ This is a very early working demo of a split screen page.
 
 ===Diary===
 
-To Come
+'''Saturday 2nd Febuary - The story so far.'''
+
+Wiki page started, please feel free to point out any spelling mistakes, I do apologise in advance if any creep in.  I will try to keep my diary upto date with what is going on.  If people think that its getting boring let me know and ill stop.
+
+There are are two main parts to the programing.  The first is the main text engine which covers everything that is displayed on screen as well as commands that are typed in by the user and the responses that are given.  Also within this is all the data handling for the locations as well as the puzzles.  The second is basicly the displaying of pictures for locations.  Other small parts which will be added upon near complition are saving and loading of game possition and scoring and hints, these last two play an important part in the game, I will go through these at a latter date.
+
+After 3 weeks of programing the game text engine is starting to take shape, the player can now walk around the locations.  Objects and props are where they should be, but few can be interacted with. So far the game understand the commands 'N,S,E,W' also 'Read' and 'Examine'.
+
+Allthough two basic concepts for displaying pictures have been designed (Full & Split Screen), I have yet to decide which suits the game better, my personal feel is towards 'Full' though opinion amongs others is divided.  I have decided today to leave the pictures section for a while until the main engine of the game is complete.  This will make it easier to test, debug and ''spell check''
 
 ===Change Log===
 
