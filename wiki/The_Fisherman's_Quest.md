@@ -9,8 +9,6 @@ The Fisherman's Quest by Paul Dryden
 
 ### Introduction
 
-**The basic plot outline:**
-
 Tarn has lived on the coast of Arcila all his life, along with his
 sister and father. His mother is only a distant memory having been
 murdered when he was only a baby by Quedarn Pirates after they raided
