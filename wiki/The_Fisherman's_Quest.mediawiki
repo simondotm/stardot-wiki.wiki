@@ -24,6 +24,8 @@ Not released yet.<br>
 
 ===Sample Screenshots===
 
+This is a very early working demo of a split screen page.
+
 [[Image:dragon4.jpg]]
 
 ===Change Log===
