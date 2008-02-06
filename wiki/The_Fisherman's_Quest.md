@@ -111,6 +111,24 @@ divided. I have decided today to leave the pictures section for a while
 until the main engine of the game is complete. This will make it easier
 to test, debug and *spell check*
 
+**Wedensday 6th Febuary - Enhancements**
+
+Added the word's 'Inventory','Get' & 'Drop' plus some variations, ie
+'Carrying' for 'Inventory' and 'Inspect' for 'Examine'
+
+Bit more work done on the concepts of the word 'Examine' now certain
+objects examined from where you stand can be examined more closely when
+held in your hand, for example.
+
+If you *Examine* a bottle that is on a table, the response could be,
+*The Bottle is red in colour.*
+
+However if you *Examine* a bottle that you have picked up, the response
+might be, *After a closer look you notice the bottle in fact contains a
+red liquid.*
+
+Im hoping this will make the world more realistic.
+
 ### Change Log
 
 Not Released Yet
