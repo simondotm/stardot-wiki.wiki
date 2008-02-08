@@ -2,6 +2,8 @@
 
 == BBC Micro/Electron Software Label and home of 8-bit Acorn development ==
 
+[[Image:dragon4.jpg|frame|left|'''The Fisherman's Quest (latest preview)'''<br>''Posted: Fri Feb 01, 2008 11:31 pm'']]
+
 '''Retro Software''' is a community dedicated to creating new releases for "retro" computing platforms, with a particular emphasis on the 8-bit ''Acorn'' micros - the ''Acorn Atom'', the ''BBC Microcomputer'' range and the ''Acorn Electron''.
 
 This community provides information on our current projects in development, a forum to ask questions and discuss development for related machines, as well as new tools for modern and retro systems intended to ease development for such classic machines.
@@ -10,6 +12,12 @@ Eventually, we hope '''Retro Software''' will also grow into a software label an
 
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 {{#ev:youtube|Mexfyc6qZ1w}}<br>
-'''The Two Towers (latest preview)'''<br>
+'''The Two Towers (latest preview)'''	<br>
 ''Posted: Tue Jan 01, 2008 11:46 pm''

@@ -9,6 +9,10 @@ layout: wiki
 BBC Micro/Electron Software Label and home of 8-bit Acorn development
 ---------------------------------------------------------------------
 
+![**The Fisherman's Quest (latest preview)**  
+*Posted: Fri Feb 01, 2008 11:31
+pm*](dragon4.jpg "The Fisherman's Quest (latest preview) Posted: Fri Feb 01, 2008 11:31 pm")
+
 **Retro Software** is a community dedicated to creating new releases for
 "retro" computing platforms, with a particular emphasis on the 8-bit
 *Acorn* micros - the *Acorn Atom*, the *BBC Microcomputer* range and the
@@ -23,6 +27,11 @@ Eventually, we hope **Retro Software** will also grow into a software
 label and enable the release of some of our new projects professionally,
 on disk and/or tape, complete with inlays and labels.
 
+  
+  
+  
+  
+  
   
   
 {{\#ev:youtube|Mexfyc6qZ1w}}  
