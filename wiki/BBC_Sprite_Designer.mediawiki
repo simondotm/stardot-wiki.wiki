@@ -11,6 +11,17 @@ This program is still a work in progress so you should use entirely at your own 
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=25 Discuss BBC Sprite Designer]
 
 
+===Screenshots===
+
+{| 
+| [[Image:BBCSpriteDesigner.png]]
+| &nbsp;&nbsp;&nbsp;[[Image:BBCSpriteDesigner2.png]]
+|- 
+| ''Early Preview Screenshot''
+| &nbsp;&nbsp;&nbsp;''Early Preview Screenshot showing the 'light table'<br>&nbsp;&nbsp;&nbsp;facility of BBC Sprite Designer. The light table allows<br>&nbsp;&nbsp;&nbsp;you to see a previous sprite frame (which is shown<br>&nbsp;&nbsp;&nbsp;darker) easing the creation of new sprite frames<br>&nbsp;&nbsp;&nbsp;that are similar.''
+|}
+
+
 ===Downloads===
 
 ''''' BBC Sprite Designer'''''<br>
