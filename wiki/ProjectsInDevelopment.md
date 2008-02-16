@@ -23,8 +23,3 @@ Side-On Platformer, with smooth Multi-Directional scrolling
 A text/graphic adventure for an enhanced Electron with 64k.  
 [Discuss The Fisherman's
 Quest](http://www.retrosoftware.co.uk/forum/viewforum.php?f=28)
-
-### [Rainbow Islands](/wiki/Rainbow_Islands "wikilink") by Steve O'Leary
-
-A conversion of the popular late eighties vertical platformer  
-Discuss Rainbow Islands - Yet to be linked
