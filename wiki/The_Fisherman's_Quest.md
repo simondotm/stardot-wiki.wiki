@@ -129,6 +129,21 @@ red liquid.*
 
 Im hoping this will make the world more realistic.
 
+**Sunday 17th Febuary - Maps & Letters**
+
+Lots been done this week, the interpreter now understands around 50
+words, though there is still a lot to do and I foresee another couple of
+months alone just getting this right. Have also added a map feature and
+an alphabet that you learn as you progress. Maps will be displayed like
+pictures by basically just typing for example 'Castle Map'. There are
+going to be several maps all with unique names. (Though no castle map!).
+The alphabet is a little different and totally unique to a BBC/Electron
+adventure. You can collect various scrolls which when read initially
+will display only symbols, as you travel around the game you will learn
+what the symbols actually mean, this is an automatic feature that does
+not require you to solve any puzzles. The scrolls will give more of an
+insight to locations as apposed to hints to various puzzles.
+
 ### Change Log
 
 Not Released Yet
