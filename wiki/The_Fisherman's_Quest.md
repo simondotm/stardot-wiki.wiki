@@ -144,6 +144,26 @@ what the symbols actually mean, this is an automatic feature that does
 not require you to solve any puzzles. The scrolls will give more of an
 insight to locations as apposed to hints to various puzzles.
 
+Also in the last couple of days, Ive added a few condition's to some of
+the props that appear. You can now fill a container (bottle,vial,bucket,
+ect) from any water source that you come across. Torches and lamps will
+eventually burn out once lit, again these can be lit from any source of
+fire.
+
+To test things I've been using an adventure with only two rooms, this
+way I can test the various words and conditions without having to travel
+through the whole adventure. I basiclly just place any prop I want to
+interact with in the room one then test if what I want to do actually
+happens, the second room comes in handy if what you do in room one
+changes an event in room two.
+
+I had wanted to wait until I had the interpreter almost finished before
+I started adding rooms and descriptions, but there are things that need
+to have all rooms present, like other characters that move around. So
+Ive mapped out the first chapter and this week hopefully will start
+putting all the different parts together. Hopefully get a few more
+screenshots up.
+
 ### Change Log
 
 Not Released Yet
