@@ -307,6 +307,18 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
     Indeting code
 
+<!-- -->
+
+-   **[Tutorial
+    7](http://www.stairwaytohell.com/swift/vids/Tutorial7.zip)
+    (23mb zipped)**
+      
+    New Project manager window in Swift Ver. 2.0
+
+    Using label values in the BeebEm debugger
+
+    Using Swift with BeebASM 0.6
+
 ------------------------------------------------------------------------
 
 ### Feedback
