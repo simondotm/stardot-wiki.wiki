@@ -164,6 +164,20 @@ Ive mapped out the first chapter and this week hopefully will start
 putting all the different parts together. Hopefully get a few more
 screenshots up.
 
+**Wedensday 27th Febuary**
+
+With the first chapter locations now in place more work can start on the
+difficult parts of the game engine. Characters now move freely around
+the game, these can be interacted with in various ways. Also this week
+we have another feature unique to BBC/Electron games, ‘Weather’, now
+this isn’t just there to make the game more realistic it’s an important
+part of the game and in some cases important to puzzles. Weather is
+unique to locations and changes with time. The main engine of the game
+is now quite large, there are still things that need to be added and
+some to be fine tuned but overall it’s looking real good. So far
+everything still works on a normal Electron, but with still lots to add
+eventually I will be using the extra memory of an expanded 64k machine.
+
 ### Change Log
 
 Not Released Yet
