@@ -193,8 +193,10 @@ It is recommended that you download the P65 assembler documentation from http://
 *:Using label values in the BeebEm debugger
 *:Using Swift with BeebASM 0.6
 
-----
+* '''[http://www.stairwaytohell.com/swift/vids/Tutorial8.zip Tutorial 8]  (23mb zipped)'''
+*:Using the Sprite Editor
 
+----
 
 ===Feedback===
 

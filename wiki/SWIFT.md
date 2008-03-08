@@ -354,6 +354,14 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
     Using Swift with BeebASM 0.6
 
+<!-- -->
+
+-   **[Tutorial
+    8](http://www.stairwaytohell.com/swift/vids/Tutorial8.zip)
+    (23mb zipped)**
+      
+    Using the Sprite Editor
+
 ------------------------------------------------------------------------
 
 ### Feedback
