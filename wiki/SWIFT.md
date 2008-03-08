@@ -60,6 +60,42 @@ These are its main features:
 
 ### Download
 
+### Download
+
+<table style="width:10%;">
+<colgroup>
+<col width="2%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p>Date:</p></th>
+<th><p>8-Mar-2008</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p>Filename:</p></td>
+<td><p><a href="Media:Swift_V2_5.zip" title="wikilink">Swift V2_5.zip</a></p></td>
+</tr>
+<tr class="even">
+<td><p>Filesize:</p></td>
+<td><p>671kb</p></td>
+</tr>
+<tr class="odd">
+<td><p>Release Notes:</p></td>
+<td><p>Changes:</p>
+<ul>
+<li>Sprite Editor added</li>
+</ul>
+<p>Limitations:</p>
+<ul>
+<li>Only supports Mode 2 with or without logical coloutr mask</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
 <table style="width:10%;">
 <colgroup>
 <col width="2%" />

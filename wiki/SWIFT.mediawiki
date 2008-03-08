@@ -30,6 +30,26 @@ These are its main features:
 ----
 
 ===Download===
+===Download===
+{| border="1" width="100%"
+!width="20%"|Date:
+|8-Mar-2008
+|-
+!Filename:
+|[[Media:Swift V2_5.zip|Swift V2_5.zip]]
+|-
+! Filesize:
+|671kb
+|-
+!Release Notes:
+|Changes:
+* Sprite Editor added  
+
+Limitations:
+* Only supports Mode 2 with or without logical coloutr mask
+|}
+
+
 {| border="1" width="100%"
 !width="20%"|Date:
 |1-Feb-2008
