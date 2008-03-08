@@ -9,6 +9,11 @@ SWIFT
 
 ***A BBC Micro Integrated Development Environment, for Windows***
 
+![](Swift2_5_ScreenShotThumb.gif "Swift2_5_ScreenShotThumb.gif")
+
+[Click for larger
+picture](http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift2_5ScreenShot.gif)
+
 ### Introduction
 
 Swift is a Project Management tool for handling [BBC
