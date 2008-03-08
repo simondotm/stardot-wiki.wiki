@@ -16,13 +16,12 @@ Micro](http://en.wikipedia.org/wiki/BBC_Micro) Machine Code.
 
 These are its main features:
 
--   Project based (you can have many sources files in your project, both
-    assembler and raw binary data)
+-   Project based (you can have many sources files in your project,
+    assembler,sprite collections and raw binary data)
 -   Built in code editor
--   Built in hex editor (for the raw data files)
-
-As many code and hex windows open as you wish
-
+-   Built in Sprite Editor
+-   Built in hex editor (for raw data files)
+-   As many code,sprite and hex windows open as you wish
 -   Multiple assemblers can be installed into Swift, although at present
     only the P65 is tested as working (and is the recommended install)
 -   One click assembly (just click a button to get the assembler

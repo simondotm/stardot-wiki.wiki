@@ -8,10 +8,11 @@ Swift is a Project Management tool for handling [http://en.wikipedia.org/wiki/BB
 
 These are its main features:
 
-* Project based (you can have many sources files in your project, both assembler and raw binary data)
+* Project based (you can have many sources files in your project, assembler,sprite collections and raw binary data)
 * Built in code editor
-* Built in hex editor (for the raw data files)
-As many code and hex windows open as you wish
+* Built in Sprite Editor
+* Built in hex editor (for raw data files)
+* As many code,sprite and hex windows open as you wish
 * Multiple assemblers can be installed into Swift, although at present only the P65 is tested as working (and is the recommended install)
 * One click assembly (just click a button to get the assembler associated with your project to assemble the source) with all errors and reporting coming back into an error window within the IDE
 * Supports error throwback - double clicking an error opens the appropriate code window and highlights the line
@@ -27,7 +28,6 @@ As many code and hex windows open as you wish
 
 
 ----
-
 
 ===Download===
 {| border="1" width="100%"
