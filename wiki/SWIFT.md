@@ -92,6 +92,7 @@ These are its main features:
 <td><p>Changes:</p>
 <ul>
 <li>Sprite Editor added</li>
+<li>Data format for Sprite Collections included as PDF</li>
 </ul>
 <p>Limitations:</p>
 <ul>

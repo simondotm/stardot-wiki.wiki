@@ -46,6 +46,7 @@ These are its main features:
 !Release Notes:
 |Changes:
 * Sprite Editor added  
+* Data format for Sprite Collections included as PDF
 
 Limitations:
 * Only supports Mode 2 with or without logical coloutr mask
