@@ -23,3 +23,9 @@ Side-On Platformer, with smooth Multi-Directional scrolling
 A text/graphic adventure for an enhanced Electron with 64k.  
 [Discuss The Fisherman's
 Quest](http://www.retrosoftware.co.uk/forum/viewforum.php?f=28)
+
+### [The Search For The Lost Football](/wiki/The_Search_For_The_Lost_Football "wikilink") by Francis G. Loch
+
+Basic text adventure  
+[Discuss The Search For The Lost
+Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=0)
