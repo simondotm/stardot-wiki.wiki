@@ -3,7 +3,11 @@
 
 ===Introduction===
 
-Coming soon
+''The Search For The Lost Football'' was a game I wrote originally for the Amiga computer many moons ago, although it was never completed. After some recent discussions about text adventures in general I had the urge to recreate my adventure game for the BBC Micro.
+
+The basic synopsis of the game is that a young boy loses his football by kicking it through the window of an abandoned house. The game starts at the point of the boy attempting to break in and find his ball. The game includes the usual type of finding objects and solving puzzles associated with the genre.
+
+The BBC Micro version of the game will not be a 100% accurate remake of the original Amiga version as it suffered from a number of game design flaws which will be amended.
 
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=0 Discuss The Search For The Lost Football]
 
@@ -23,3 +27,25 @@ Coming soon
 ===Change Log===
 
 Not released yet
+
+
+===Diary===
+
+'''Thursday 28th February 2008'''<br>
+Since I no longer have the original source code or plans I started trying to reconstruct the basics of the game design based on what I could remember.
+
+
+'''Friday 29th February 2008'''<br>
+Started programming the game. So far the locations with basic descriptions are in place and the player is has the ability to move between them.
+
+
+'''Friday 7th March 2008'''<br>
+Added some basic text encryption/decryption routines so that locations, objects, etc. are not easily readable.
+
+
+'''Saturday 8th March 2008'''<br>
+GregC was kind enough to provide me with some nice code enabling a dramatic speed up of my text routines. Thanks Greg! :)
+
+
+'''Sunday 9th March 2008'''<br>
+Location descriptions are now stored as an external encrypted data file which can then be read from as and when required. Each location can have a description of upto about 1000 characters and the data file can cater for full or abridged versions of the descriptions.
