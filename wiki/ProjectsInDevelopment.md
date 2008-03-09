@@ -26,6 +26,6 @@ Quest](http://www.retrosoftware.co.uk/forum/viewforum.php?f=28)
 
 ### [The Search For The Lost Football](/wiki/The_Search_For_The_Lost_Football "wikilink") by Francis G. Loch
 
-Basic text adventure  
+Basic 'MODE 7' text adventure.  
 [Discuss The Search For The Lost
 Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=0)

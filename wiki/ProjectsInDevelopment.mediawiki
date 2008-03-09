@@ -16,5 +16,5 @@ A text/graphic adventure for an enhanced Electron with 64k.<br>
 
 
 === [[The Search For The Lost Football]] by Francis G. Loch ===
-Basic text adventure<br>
+Basic 'MODE 7' text adventure.<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=0 Discuss The Search For The Lost Football]
