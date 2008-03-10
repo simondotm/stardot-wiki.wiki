@@ -32,10 +32,10 @@ Not released yet
 ===Diary===
 
 '''Thursday 28th February 2008'''<br>
-Since I no longer have the original source code or plans I started trying to reconstruct the basics of the game design based on what I could remember.
+Since I no longer have the source code or plans for the original Amiga version I started trying to reconstruct the basics of the game design based on what I could remember.
 
 '''Friday 29th February 2008'''<br>
-Started programming the game. So far the locations with basic descriptions are in place and the player is has the ability to move between them.
+Started programming the game. So far the locations with basic descriptions are in place and the player has the ability to move between them.
 
 '''Friday 7th March 2008'''<br>
 Added some basic text encryption/decryption routines so that locations, objects, etc. are not easily readable.
