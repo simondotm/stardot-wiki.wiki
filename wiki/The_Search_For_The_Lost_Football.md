@@ -9,10 +9,11 @@ The Search For The Lost Football by Francis G. Loch
 
 ### Introduction
 
-*The Search For The Lost Football* was a game I wrote originally for the
-Amiga computer many moons ago, although it was never completed. After
-some recent discussions about text adventures in general I had the urge
-to recreate my adventure game for the BBC Micro.
+*The Search For The Lost Football* was a text adventure I originally
+wrote for the Amiga computer many moons ago, although it was never
+completed. After some recent discussions about text adventures in the
+forums here I had the urge to recreate my adventure game for the BBC
+Micro.
 
 The basic synopsis of the game is that a young boy loses his football by
 kicking it through the window of an abandoned house. The game starts at
