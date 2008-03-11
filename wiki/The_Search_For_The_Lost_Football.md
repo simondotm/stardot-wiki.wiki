@@ -70,6 +70,6 @@ a description of upto about 1000 characters and the data file can cater
 for full or abridged versions of the descriptions.
 
 **Tuesday 11th March 2008**  
-Minor improvement made to the encryption routine. Main game program
-rewritten to utilise the external encrypted data files and tidied up the
-layout of the screen. Added early development screenshot to wiki.
+Minor improvement made to the encryption/decryption routine. Main game
+program rewritten to utilise the external encrypted data files and tidy
+up the layout of the screen. Added early development screenshot to wiki.
