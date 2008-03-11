@@ -21,7 +21,8 @@ Not released yet.<br>
 
 ===Sample Screenshots===
 
-Coming soon
+An early developmental screen shot:
+[[Image:Football_screenshot1.png]]
 
 
 ===Change Log===

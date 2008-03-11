@@ -36,7 +36,8 @@ http://www.retrosoftware.co.uk/???
 
 ### Sample Screenshots
 
-Coming soon
+An early developmental screen shot:
+![](Football_screenshot1.png "fig:Football_screenshot1.png")
 
 ### Change Log
 
