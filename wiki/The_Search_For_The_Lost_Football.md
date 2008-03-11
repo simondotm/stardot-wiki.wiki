@@ -56,7 +56,7 @@ descriptions are in place and the player has the ability to move between
 them.
 
 **Friday 7th March 2008**  
-Added some basic text encryption/decryption routines so that locations,
+Added a basic text encryption/decryption routine so that locations,
 objects, etc. are not easily readable.
 
 **Saturday 8th March 2008**  
@@ -68,3 +68,8 @@ Location descriptions are now stored as an external encrypted data file
 which can then be read from as and when required. Each location can have
 a description of upto about 1000 characters and the data file can cater
 for full or abridged versions of the descriptions.
+
+**Tuesday 11th March 2008**  
+Minor improvement made to the encryption routine. Main game program
+rewritten to utilise the external encrypted data files and tidied up the
+layout of the screen. Added early development screenshot to wiki.
