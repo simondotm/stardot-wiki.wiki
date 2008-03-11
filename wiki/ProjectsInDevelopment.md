@@ -28,4 +28,4 @@ Quest](http://www.retrosoftware.co.uk/forum/viewforum.php?f=28)
 
 Basic 'MODE 7' text adventure.  
 [Discuss The Search For The Lost
-Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=0)
+Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=29)
