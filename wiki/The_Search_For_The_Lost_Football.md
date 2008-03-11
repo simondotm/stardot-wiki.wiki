@@ -26,7 +26,7 @@ the original Amiga version as it suffered from a number of game design
 flaws which will be amended.
 
 [Discuss The Search For The Lost
-Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=0)
+Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=29)
 
 ### Downloads
 
