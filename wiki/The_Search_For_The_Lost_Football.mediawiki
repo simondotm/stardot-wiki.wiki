@@ -15,8 +15,7 @@ The BBC Micro version of the game will not be a 100% accurate remake of the orig
 ===Downloads===
 
 '''''The Search For The Lost Football'''''<br>
-Not released yet.<br>
-<nowiki>http://www.retrosoftware.co.uk/???</nowiki>
+12th March 2008 - Very early developmental version for testing: [http://www.dfstudios.co.uk/retrosoftware/football_pre.zip]
 
 
 ===Sample Screenshots===
@@ -49,3 +48,6 @@ Location descriptions are now stored as an external encrypted data file which ca
 
 '''Tuesday 11th March 2008'''<br>
 Minor improvement made to the encryption/decryption routine. Main game program rewritten to utilise the external encrypted data files and tidy up the layout of the screen. Added early development screenshot to wiki.
+
+'''Wednesday 12th March 2008'''<br>
+Expanded the understood vocabulary to include 'GO' (e.g. 'GO NORTH') and 'LOOK'. Started programming the routines to handle objects. Started adding conditional restrictions on movement, e.g. not being able to go through a door unless it is unlocked. A very early developmental version has been released for people to try for feedback (see downloads above).

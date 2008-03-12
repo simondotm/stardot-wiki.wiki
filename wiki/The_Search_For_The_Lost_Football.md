@@ -31,8 +31,8 @@ Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=29)
 ### Downloads
 
 ***The Search For The Lost Football***  
-Not released yet.  
-http://www.retrosoftware.co.uk/???
+12th March 2008 - Very early developmental version for testing:
+[1](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
 
 ### Sample Screenshots
 
@@ -73,3 +73,10 @@ for full or abridged versions of the descriptions.
 Minor improvement made to the encryption/decryption routine. Main game
 program rewritten to utilise the external encrypted data files and tidy
 up the layout of the screen. Added early development screenshot to wiki.
+
+**Wednesday 12th March 2008**  
+Expanded the understood vocabulary to include 'GO' (e.g. 'GO NORTH') and
+'LOOK'. Started programming the routines to handle objects. Started
+adding conditional restrictions on movement, e.g. not being able to go
+through a door unless it is unlocked. A very early developmental version
+has been released for people to try for feedback (see downloads above).
