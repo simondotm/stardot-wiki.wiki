@@ -15,7 +15,7 @@ The BBC Micro version of the game will not be a 100% accurate remake of the orig
 ===Downloads===
 
 '''''The Search For The Lost Football'''''<br>
-12th March 2008 - Very early developmental version for testing: [http://www.dfstudios.co.uk/retrosoftware/football_pre.zip]
+[http://www.dfstudios.co.uk/retrosoftware/football_pre.zip 12th March 2008: Very early developmental version for testing purposes]
 
 
 ===Sample Screenshots===

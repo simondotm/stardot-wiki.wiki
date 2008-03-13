@@ -31,8 +31,8 @@ Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=29)
 ### Downloads
 
 ***The Search For The Lost Football***  
-12th March 2008 - Very early developmental version for testing:
-[1](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
+[12th March 2008: Very early developmental version for testing
+purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
 
 ### Sample Screenshots
 
