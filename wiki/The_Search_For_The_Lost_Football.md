@@ -80,3 +80,9 @@ Expanded the understood vocabulary to include 'GO' (e.g. 'GO NORTH') and
 adding conditional restrictions on movement, e.g. not being able to go
 through a door unless it is unlocked. A very early developmental version
 has been released for people to try for feedback (see downloads above).
+
+**Sunday 16th March 2008**  
+Improved the interpretation of user commands. Added 'INVENTORY' (or
+'INV'), 'GET', 'TAKE' and 'DROP' to the list of understood commands.
+Also added the facility to toggle a clear screen when moving locations
+by typing 'CLS'.
