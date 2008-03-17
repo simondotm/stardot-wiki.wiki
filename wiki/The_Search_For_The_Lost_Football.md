@@ -84,5 +84,12 @@ has been released for people to try for feedback (see downloads above).
 **Sunday 16th March 2008**  
 Improved the interpretation of user commands. Added 'INVENTORY' (or
 'INV'), 'GET', 'TAKE' and 'DROP' to the list of understood commands.
-Also added the facility to toggle a clear screen when moving locations
-by typing 'CLS'.
+Also added the facility to toggle a clear screen when moving between
+locations by typing 'CLS'.
+
+**Monday 17th March 2008**  
+Spent time going over the game's design making revisions to the content
+to improve the overall game play. The original Amiga version was
+criticised for being too difficult too early on in the game so the
+puzzles have been reworked to hopefully make the game easier to get
+into.
