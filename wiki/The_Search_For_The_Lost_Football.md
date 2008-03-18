@@ -100,4 +100,5 @@ into.
 **Tuesday 18th March 2008**  
 New screen shot added showing off some of the new features such as the
 objects and inventory. Added 'EXAMINE' to vocabulary so player can now
-examine objects.
+examine objects. Updated the 'get object' routine so that some objects
+cannot be taken, e.g. if something is too heavy to be carried.
