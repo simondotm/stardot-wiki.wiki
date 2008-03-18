@@ -34,6 +34,9 @@ Football](http://www.retrosoftware.co.uk/forum/viewforum.php?f=29)
 [12th March 2008: Very early developmental version for testing
 purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
 
+[18th March 2008: Early developmental version for testing
+purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre2.zip)
+
 ### Sample Screenshots
 
 An early developmental screen shot:
@@ -101,4 +104,6 @@ into.
 New screen shot added showing off some of the new features such as the
 objects and inventory. Added 'EXAMINE' to vocabulary so player can now
 examine objects. Updated the 'get object' routine so that some objects
-cannot be taken, e.g. if something is too heavy to be carried.
+cannot be taken, e.g. if something is too heavy to be carried. Released
+a newer developmental version for people to try for feedback purposes
+(see downloads above).

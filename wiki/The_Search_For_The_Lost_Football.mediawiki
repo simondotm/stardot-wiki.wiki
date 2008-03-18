@@ -17,6 +17,8 @@ The BBC Micro version of the game will not be a 100% accurate remake of the orig
 '''''The Search For The Lost Football'''''<br>
 [http://www.dfstudios.co.uk/retrosoftware/football_pre.zip 12th March 2008: Very early developmental version for testing purposes]
 
+[http://www.dfstudios.co.uk/retrosoftware/football_pre2.zip 18th March 2008: Early developmental version for testing purposes]
+
 
 ===Sample Screenshots===
 
@@ -62,4 +64,4 @@ Improved the interpretation of user commands. Added 'INVENTORY' (or 'INV'), 'GET
 Spent time going over the game's design making revisions to the content to improve the overall game play. The original Amiga version was criticised for being too difficult too early on in the game so the puzzles have been reworked to hopefully make the game easier to get into.
 
 '''Tuesday 18th March 2008'''<br>
-New screen shot added showing off some of the new features such as the objects and inventory. Added 'EXAMINE' to vocabulary so player can now examine objects. Updated the 'get object' routine so that some objects cannot be taken, e.g. if something is too heavy to be carried.
+New screen shot added showing off some of the new features such as the objects and inventory. Added 'EXAMINE' to vocabulary so player can now examine objects. Updated the 'get object' routine so that some objects cannot be taken, e.g. if something is too heavy to be carried. Released a newer developmental version for people to try for feedback purposes (see downloads above).
