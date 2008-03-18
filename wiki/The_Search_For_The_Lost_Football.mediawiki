@@ -62,4 +62,4 @@ Improved the interpretation of user commands. Added 'INVENTORY' (or 'INV'), 'GET
 Spent time going over the game's design making revisions to the content to improve the overall game play. The original Amiga version was criticised for being too difficult too early on in the game so the puzzles have been reworked to hopefully make the game easier to get into.
 
 '''Tuesday 18th March 2008'''<br>
-New screen shot added showing off some of the new features such as the objects and inventory.
+New screen shot added showing off some of the new features such as the objects and inventory. Added 'EXAMINE' to vocabulary so player can now examine objects.
