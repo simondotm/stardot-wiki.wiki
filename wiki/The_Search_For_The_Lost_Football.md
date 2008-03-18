@@ -39,6 +39,9 @@ purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
 An early developmental screen shot:
 ![](Football_screenshot1.png "fig:Football_screenshot1.png")
 
+Another early developmental screen shot:
+![](Football_screenshot2.png "fig:Football_screenshot2.png")
+
 ### Change Log
 
 Not released yet
@@ -93,3 +96,7 @@ to improve the overall game play. The original Amiga version was
 criticised for being too difficult too early on in the game so the
 puzzles have been reworked to hopefully make the game easier to get
 into.
+
+**Tuesday 18th March 2008**  
+New screen shot added showing off some of the new features such as the
+objects and inventory.
