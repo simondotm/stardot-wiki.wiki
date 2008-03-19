@@ -107,3 +107,7 @@ examine objects. Updated the 'get object' routine so that some objects
 cannot be taken, e.g. if something is too heavy to be carried. Released
 a newer developmental version for people to try for feedback purposes
 (see downloads above).
+
+**Wednesday 19th March 2008**  
+Added 'LOAD' and 'SAVE' to the command list so that the player can now
+save their progress.

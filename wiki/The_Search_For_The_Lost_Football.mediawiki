@@ -65,3 +65,6 @@ Spent time going over the game's design making revisions to the content to impro
 
 '''Tuesday 18th March 2008'''<br>
 New screen shot added showing off some of the new features such as the objects and inventory. Added 'EXAMINE' to vocabulary so player can now examine objects. Updated the 'get object' routine so that some objects cannot be taken, e.g. if something is too heavy to be carried. Released a newer developmental version for people to try for feedback purposes (see downloads above).
+
+'''Wednesday 19th March 2008'''<br>
+Added 'LOAD' and 'SAVE' to the command list so that the player can now save their progress.
