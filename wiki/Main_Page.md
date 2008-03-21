@@ -25,7 +25,10 @@ intended to ease development for such classic machines.
 
 Eventually, we hope **Retro Software** will also grow into a software
 label and enable the release of some of our new projects professionally,
-on disk and/or tape, complete with inlays and labels.
+on disk and/or tape, complete with inlays and labels.  
+  
+[Want to know how to get started with Retro
+Software?](/wiki/Faq#How_do_I_get_started_in_this_community.3F "wikilink")
 
   
   
