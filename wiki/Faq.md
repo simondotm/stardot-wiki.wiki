@@ -15,7 +15,7 @@ Retro Software Frequently Asked Questions (FAQ)
 Acorn's OS 1.2 still boots faster than any major commercial operating
 system available today. :)
 
-### I've logged in, why can't I edit the wiki/forum?
+### I've logged in, why can't I edit the wiki/post to the forum?
 
 This site is an amalgamation of MediaWiki and phpbb3. There is only one
 set of accounts - those for the forums. However, the integration is not
@@ -27,6 +27,35 @@ Assuming you're a regular contributor, we suggest you create a forum
 account and then login to both the forum and the wiki, letting your web
 browser remember the credentials. That way, you'll remain permanently
 logged in and won't have to worry about it. :)
+
+### How do I get started in this community?
+
+If you're a volunteer, who simply wants to help out where you can, read
+through the wiki [RetroWIP](/wiki/ProjectsInDevelopment "wikilink") page and
+the forums - it shouldn't take you long to find an interesting project.
+All projects will require testing at least, but feel free to list your
+skills or offer any form of help in any of the projects' forums.
+
+On the other hand, if you've joined us with a project already in mind,
+you could start by posting some information about it to the [I'm
+thinking of programming
+...](http://www.retrosoftware.co.uk/forum/viewforum.php?f=19) forum.
+That will get some interest. At which point, if you request it, our
+Retro Software Helping Hands can create you a forum for users to discuss
+your project and provide a template for a wiki page, where you can post
+information, updates and news on the project's progress - you can edit
+it, so you can list anything project-related that you want! You can also
+post requests for assistance - you'll find there are a number of
+volunteers willing to help with platform and gameplay testing,
+background music, and lots of other things you may find useful. Just
+ask!
+
+When your project finally reaches fruition, you can then decide how to
+release it. If you just want to provide a free disk image for anyone to
+download, you can host that here. However, if you'd like to release an
+actual cassette tape or disk for use with an original microcomputer, you
+may find our community can help with production, distribution and the
+design of packaging & cover artwork.
 
 ### Why isn't my forum post/wiki entry picked up by the search function?
 
