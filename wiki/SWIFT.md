@@ -14,6 +14,10 @@ SWIFT
 [Click for larger
 picture](http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift2_5ScreenShot.gif)
 
+### License
+
+Software license TBC
+
 ### Introduction
 
 Swift is a Project Management tool for handling [BBC

@@ -4,6 +4,11 @@
 [[Image:Swift2_5_ScreenShotThumb.gif]]
 
 [http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift2_5ScreenShot.gif Click for larger picture]
+===License===
+
+Software license TBC
+
+
 ===Introduction===
 
 Swift is a Project Management tool for handling [http://en.wikipedia.org/wiki/BBC_Micro BBC Micro] Machine Code.
