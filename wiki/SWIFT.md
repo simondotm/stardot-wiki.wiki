@@ -16,7 +16,9 @@ picture](http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift2_5ScreenShot.
 
 ### License
 
-Software license TBC
+This software is copyrighted
+[freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for
+commercial or non-commercial purposes.
 
 ### Introduction
 
