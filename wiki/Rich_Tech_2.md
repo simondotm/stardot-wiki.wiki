@@ -7,6 +7,10 @@ layout: wiki
 Blurp by Rich Talbot-Watkins
 ============================
 
+### License
+
+Software license TBC
+
 ### Introduction
 
 Expected Features:
