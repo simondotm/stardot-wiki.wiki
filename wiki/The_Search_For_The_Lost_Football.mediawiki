@@ -1,6 +1,11 @@
 = The Search For The Lost Football by Francis G. Loch =
 
 
+===License===
+
+This software is copyrighted [http://en.wikipedia.org/wiki/Freeware freeware] and can be used for commercial or non-commercial purposes.
+
+
 ===Introduction===
 
 ''The Search For The Lost Football'' was a text adventure I originally wrote for the Amiga computer many moons ago, although it was never completed. After some recent discussions about text adventures in the forums here I had the urge to recreate my adventure game for the BBC Micro.
