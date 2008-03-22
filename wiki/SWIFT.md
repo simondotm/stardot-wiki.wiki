@@ -71,8 +71,6 @@ These are its main features:
 
 ### Download
 
-### Download
-
 <table style="width:10%;">
 <colgroup>
 <col width="2%" />
