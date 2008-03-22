@@ -7,6 +7,12 @@ layout: wiki
 BBC Micro Image Converter
 =========================
 
+### License
+
+This software is copyrighted
+[freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for
+commercial or non-commercial purposes.
+
 ### Introduction
 
 BBC Micro Image Converter was originally developed as a tool for
