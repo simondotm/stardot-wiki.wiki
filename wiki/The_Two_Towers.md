@@ -7,6 +7,10 @@ layout: wiki
 The Two Towers (Working Title) by James Watson
 ==============================================
 
+### License
+
+Software license TBC
+
 ### Introduction
 
 Expected Features:
