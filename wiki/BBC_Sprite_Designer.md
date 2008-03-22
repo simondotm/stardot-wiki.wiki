@@ -9,6 +9,12 @@ BBC Sprite Designer
 
 ***for Windows***
 
+### License
+
+This software is copyrighted
+[freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for
+commercial or non-commercial purposes.
+
 ### Introduction
 
 This tool allows you to create animated sprites for the BBC Micro.
