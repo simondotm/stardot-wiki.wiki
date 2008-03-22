@@ -7,6 +7,10 @@ layout: wiki
 The Fisherman's Quest by Paul Dryden
 ====================================
 
+### License
+
+Software license TBC
+
 ### Introduction
 
 Tarn has lived on the coast of Arcila all his life, along with his
