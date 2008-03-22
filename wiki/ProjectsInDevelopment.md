@@ -24,7 +24,7 @@ Side-On Platformer, with smooth Multi-Directional scrolling
 
 ### [The Fisherman's Quest](/wiki/The_Fisherman's_Quest "wikilink") by Paul Dryden
 
-*Target Systems:* **Enhanced Acron Electron with 64k**  
+*Target Systems:* **Enhanced Acorn Electron with 64k**  
 *License:* TBC  
 A text/graphic adventure for an enhanced Electron with 64k.  
 [Discuss The Fisherman's
