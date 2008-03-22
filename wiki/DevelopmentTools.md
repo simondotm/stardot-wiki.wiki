@@ -10,7 +10,7 @@ Development Tools
 ### [SWIFT](/wiki/SWIFT "wikilink") Integrated Development Environment by Steve O'Leary
 
 *Target Systems:* **Windows**  
-*License:* TBC  
+*License:* [Freeware](http://en.wikipedia.org/wiki/Freeware)  
 SWIFT is an IDE, with built-in code editor, designed to aid development
 of software for 8-bit Acorn microcomputers. Projects can make use of
 multiple third party cross assemblers such as the free Python assembler,
