@@ -10,6 +10,7 @@ Development Tools
 ### [SWIFT](/wiki/SWIFT "wikilink") Integrated Development Environment by Steve O'Leary
 
 *Target Systems:* **Windows**  
+*License:* TBC  
 SWIFT is an IDE, with built-in code editor, designed to aid development
 of software for 8-bit Acorn microcomputers. Projects can make use of
 multiple third party cross assemblers such as the free Python assembler,
@@ -22,6 +23,7 @@ a DFS disk image.
 ### [BeebAsm](/wiki/BeebAsm "wikilink") by Rich Talbot-Watkins
 
 *Target Systems:* **Windows**  
+*License:* TBC  
 BeebAsm is a portable 6502 assembler designed specially for developing
 assembler programs for the BBC Micro. It uses syntax reminiscent of BBC
 BASIC's built-in assembler, and is able to output its object code
