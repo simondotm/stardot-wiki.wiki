@@ -1,5 +1,10 @@
 = BeebAsm =
 
+== License ==
+
+Software license TBC
+
+
 == Downloads ==
 
 Never mind all the waffle!  Where can I download this thing?!
