@@ -178,7 +178,7 @@ It is recommended that you download the P65 assembler documentation from http://
 *:Writing more modular code, the "require" pragma statement.
 *:Label clashes
 
-* '''[http://www.stairwaytohell.com/swift/vids/Tutorial4.zip Tutorial 4]  (25mb zipped)'''
+* '''[[Media:Swifttutorial4.zip|Tutorial 4]]  (25mb zipped)'''
 *:More on writing modular code using extra Swift facilities
 *:Curing variable name clashes
 *:The Swift "merge" facility

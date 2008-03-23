@@ -312,9 +312,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    4](http://www.stairwaytohell.com/swift/vids/Tutorial4.zip)
-    (25mb zipped)**
+-   **[Tutorial 4](/wiki/Media:Swifttutorial4.zip "wikilink") (25mb zipped)**
       
     More on writing modular code using extra Swift facilities
 
