@@ -351,9 +351,7 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
 
 <!-- -->
 
--   **[Tutorial
-    8](http://www.stairwaytohell.com/swift/vids/SwiftTutorial8.zip)
-    (23mb zipped)**
+-   **[Tutorial 8](/wiki/Media:SwiftTutorial8.zip "wikilink") (23mb zipped)**
       
     Using the Sprite Editor
 
