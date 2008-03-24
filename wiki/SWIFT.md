@@ -396,6 +396,12 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
       
     Using the Sprite Editor
 
+<!-- -->
+
+-   **[Tutorial 9](/wiki/Media:SwiftTutorial9.zip "wikilink") (23mb zipped)**
+      
+    Using the animation facilities. Other new sprite editing additions.
+
 ------------------------------------------------------------------------
 
 ### Feedback

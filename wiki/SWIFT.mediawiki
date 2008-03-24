@@ -226,6 +226,9 @@ It is recommended that you download the P65 assembler documentation from http://
 * '''[[Media:SwiftTutorial8.zip|Tutorial 8]]  (23mb zipped)'''
 *:Using the Sprite Editor
 
+* '''[[Media:SwiftTutorial9.zip|Tutorial 9]]  (23mb zipped)'''
+*:Using the animation facilities. Other new sprite editing additions.
+
 ----
 
 ===Feedback===
