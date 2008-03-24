@@ -38,6 +38,30 @@ These are its main features:
 ===Download===
 {| border="1" width="100%"
 !width="20%"|Date:
+|24-Mar-2008
+|-
+!Filename:
+|[[Media:Swift_3_0_Beta_R1.zip|Swift_3_0_Beta_R1.zip]]
+|-
+! Filesize:
+|671kb
+|-
+!Release Notes: NOTE, this is a Beta version.
+|Changes:
+* All bit mapped graphic modes supported
+* Sprite animations 
+* Horizontal and Verical flips
+* Rotate
+* Sprites can now be dragged and dropped to change index in the data file
+
+Limitations:
+* Sprite animations are not saved as Beeb data, user must note index numbers used if they want to implement on Beeb. As it's only a handful of bytes this not time consuming and allows user flexibility to implement animations however they wish on the Beeb side.
+
+* This is a Beta version, release candidate 1. This is because time is not available to thoroughly test all the new facilities with the various new modes added. All have been initially tested but not as extensively as Mode 2 sprites.
+|}
+
+{| border="1" width="100%"
+!width="20%"|Date:
 |8-Mar-2008
 |-
 !Filename:
@@ -52,7 +76,7 @@ These are its main features:
 * Data format for Sprite Collections included as PDF
 
 Limitations:
-* Only supports Mode 2 with or without logical coloutr mask
+* Only supports Mode 2 with or without logical colour mask
 |}
 
 
@@ -72,7 +96,7 @@ Limitations:
 ** All files in project viewable and accessible from floating Project Manager window
 ** New files can be added/linked to/copied and added via the Project Manager
 ** All labels in source files are listed in Project Manager
-*** After succesful assembly labels will have address values
+*** After successful assembly labels will have address values
 *** Double clicking labels takes you to that label in the source file
 *  Print function for source code windows.
 * Support for BeebASM 0.6

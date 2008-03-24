@@ -79,6 +79,47 @@ These are its main features:
 <thead>
 <tr class="header">
 <th><p>Date:</p></th>
+<th><p>24-Mar-2008</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p>Filename:</p></td>
+<td><p><a href="Media:Swift_3_0_Beta_R1.zip" title="wikilink">Swift_3_0_Beta_R1.zip</a></p></td>
+</tr>
+<tr class="even">
+<td><p>Filesize:</p></td>
+<td><p>671kb</p></td>
+</tr>
+<tr class="odd">
+<td><p>Release Notes: NOTE, this is a Beta version.</p></td>
+<td><p>Changes:</p>
+<ul>
+<li>All bit mapped graphic modes supported</li>
+<li>Sprite animations</li>
+<li>Horizontal and Verical flips</li>
+<li>Rotate</li>
+<li>Sprites can now be dragged and dropped to change index in the data file</li>
+</ul>
+<p>Limitations:</p>
+<ul>
+<li>Sprite animations are not saved as Beeb data, user must note index numbers used if they want to implement on Beeb. As it's only a handful of bytes this not time consuming and allows user flexibility to implement animations however they wish on the Beeb side.</li>
+</ul>
+<ul>
+<li>This is a Beta version, release candidate 1. This is because time is not available to thoroughly test all the new facilities with the various new modes added. All have been initially tested but not as extensively as Mode 2 sprites.</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
+<table style="width:10%;">
+<colgroup>
+<col width="2%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p>Date:</p></th>
 <th><p>8-Mar-2008</p></th>
 </tr>
 </thead>
@@ -100,7 +141,7 @@ These are its main features:
 </ul>
 <p>Limitations:</p>
 <ul>
-<li>Only supports Mode 2 with or without logical coloutr mask</li>
+<li>Only supports Mode 2 with or without logical colour mask</li>
 </ul></td>
 </tr>
 </tbody>
@@ -136,7 +177,7 @@ These are its main features:
 <li>New files can be added/linked to/copied and added via the Project Manager</li>
 <li>All labels in source files are listed in Project Manager
 <ul>
-<li>After succesful assembly labels will have address values</li>
+<li>After successful assembly labels will have address values</li>
 <li>Double clicking labels takes you to that label in the source file</li>
 </ul></li>
 </ul></li>
