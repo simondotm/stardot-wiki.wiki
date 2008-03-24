@@ -77,8 +77,7 @@ Feedback](http://www.retrosoftware.co.uk/forum/viewforum.php?f=3) forum.
 
 ### Why can't I upload my file to the wiki?
 
-The wiki will allow files to be uploaded with a maximum file size of 25
-MB (possibly slightly more).
+The maximum size of files that can be uploaded is 30 MB.
 
 ### Can I embed a flash-based video from one of the popular video sharing services, into a page?
 
