@@ -30,7 +30,7 @@ These are its main features:
 -   Project based (you can have many sources files in your project,
     assembler,sprite collections and raw binary data)
 -   Built in code editor
--   Built in Sprite Editor
+-   Built in Sprite Editor with animation facility
 -   Built in hex editor (for raw data files)
 -   As many code,sprite and hex windows open as you wish
 -   Multiple assemblers can be installed into Swift, although at present
