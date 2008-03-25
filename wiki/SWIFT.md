@@ -161,7 +161,7 @@ These are its main features:
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-V2.zip" title="wikilink">Swift-V2.zip</a></p></td>
+<td><p><a href="Media:Swift-v2.zip" title="wikilink">Swift-v2.zip</a></p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>

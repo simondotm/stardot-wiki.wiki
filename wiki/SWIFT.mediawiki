@@ -86,7 +86,7 @@ Limitations:
 |1-Feb-2008
 |-
 !Filename:
-|[[Media:Swift-V2.zip|Swift-V2.zip]]
+|[[Media:Swift-v2.zip‎|Swift-v2.zip‎]]
 |-
 ! Filesize:
 |610kb
