@@ -60,6 +60,7 @@ Limitations:
 * This is a Beta version, release candidate 1. This is because time is not available to thoroughly test all the new facilities with the various new modes added. All have been initially tested but not as extensively as Mode 2 sprites.
 |}
 
+
 {| border="1" width="100%"
 !width="20%"|Date:
 |8-Mar-2008
