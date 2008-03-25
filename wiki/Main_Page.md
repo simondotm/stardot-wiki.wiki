@@ -15,7 +15,7 @@ pm*](dragon4.jpg "The Fisherman's Quest (latest preview) Posted: Fri Feb 01, 200
 
 **Retro Software** is a community dedicated to encouraging and
 supporting the development of brand new games for Acorn 8-bit computing
-platforms, namely the *BBC Microcomputer* range and the *Acorn
+platforms, particularly the *BBC Microcomputer* range and the *Acorn
 Electron*.
 
 We provide information on projects currently in development, a forum for
@@ -24,8 +24,7 @@ well as a knowledge-base that experts can use to document coding
 principles, best practices etc.
 
 Also available are a number of software tools for modern systems, which
-are intended to ease some of the pains that might be associated with
-programming for such classic machines.
+are intended to make it easier to develop for such classic machines.
 
 Eventually, we hope **Retro Software** will also grow into a software
 label; enabling the release of certain projects "professionally" on
