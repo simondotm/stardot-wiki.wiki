@@ -41,7 +41,7 @@ These are its main features:
 |24-Mar-2008
 |-
 !Filename:
-|[[Media:Swift_3_0_Beta_R1.zip|Swift_3_0_Beta_R1.zip]]
+|[[Media:Swift-v3.0_beta.zip|Swift-v3.0_beta.zip]]
 |-
 ! Filesize:
 |671kb
