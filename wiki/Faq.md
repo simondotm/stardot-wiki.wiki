@@ -30,11 +30,12 @@ logged in and won't have to worry about it. :)
 
 ### How do I get started in this community?
 
-If you're a volunteer, who simply wants to help out where you can, read
-through the wiki [RetroWIP](/wiki/ProjectsInDevelopment "wikilink") page and
-the forums - it shouldn't take you long to find an interesting project.
-All projects will require testing at least, but feel free to list your
-skills or offer any form of help in any of the projects' forums.
+If you're a volunteer who simply wants to assist wherever you can;
+please register your willingness to help by creating a new thread within
+the [Retro Software Volunteer
+Team](http://www.retrosoftware.co.uk/forum/viewforum.php?f=23) forum
+(all projects will require testing at least, but feel free to list your
+skills).
 
 On the other hand, if you've joined us with a project already in mind,
 you could start by posting some information about it to the [I'm
