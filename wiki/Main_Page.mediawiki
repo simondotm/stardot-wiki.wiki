@@ -2,7 +2,7 @@
 
 == BBC Micro/Electron Software Label and home of 8-bit Acorn development ==
 
-[[Image:dragon4.jpg|frame|left|'''The Fisherman's Quest (latest preview)'''<br>''Posted: Fri Feb 01, 2008 11:31 pm'']]
+[[Image:dragon4.jpg|frame|left|'''[[The Fisherman's Quest]] (early split screen screenshot)'''<br>''Posted: Fri Feb 01, 2008 11:31 pm'']]
 
 '''Retro Software''' is a community dedicated to encouraging and supporting the development of brand new games for Acorn 8-bit computing platforms, particularly the ''BBC Microcomputer'' range and the ''Acorn Electron''.
 
@@ -15,13 +15,9 @@ Eventually, we hope '''Retro Software''' will also grow into a software label; e
 [[Faq#How_do_I_get_started_in_this_community.3F|Want to know how to get started with Retro Software?]]
 
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
-{{#ev:youtube|Mexfyc6qZ1w}}<br>
-'''The Two Towers (latest preview)'''	<br>
-''Posted: Tue Jan 01, 2008 11:46 pm''
+{|
+|-
+|{{#ev:youtube|Mexfyc6qZ1w}}<br>'''[[The Two Towers]] (latest video preview)'''<br>''Posted: Tue Jan 01, 2008 11:46 pm''
+|&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>[[Image:Football_screenshot2.png|right|350px|'''[[The Search For The Lost Football]]<br>(early developmental screen shot)'''<br>''Posted: Tue Mar 18, 2008 10:57 am'']]<br>&nbsp;&nbsp;&nbsp;'''[[The Search For The Lost Football]]<br>&nbsp;&nbsp;&nbsp;(early developmental screen shot)'''<br>&nbsp;&nbsp;&nbsp;''Posted: Tue Mar 18, 2008 10:57 am''
+|}
