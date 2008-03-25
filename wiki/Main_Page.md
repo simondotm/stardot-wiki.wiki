@@ -23,8 +23,9 @@ programmers and gamers alike to gather opinion and ask questions, as
 well as a knowledge-base that experts can use to document coding
 principles, best practices etc.
 
-Also available are a number of software tools for modern systems, which
-are intended to make it easier to develop for such classic machines.
+Also available are a number of tools for modern systems, which are
+intended to make it easier to develop software for such classic
+machines.
 
 Eventually, we hope **Retro Software** will also grow into a software
 label; enabling the release of certain projects "professionally" on
