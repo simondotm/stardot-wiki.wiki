@@ -22,6 +22,7 @@ On the other hand, if you've joined us with a project already in mind, you could
 
 When your project finally reaches fruition, you can then decide how to release it.  If you just want to provide a free disk image for anyone to download, you can host that here.  However, if you'd like to release an actual cassette tape or disk for use with an original microcomputer, you may find our community can help with production, distribution and the design of packaging & cover artwork.
 
+
 ===Why isn't my forum post/wiki entry picked up by the search function?===
 
 This site is an amalgamation of MediaWiki and phpbb3.  The search functions have not been combined, though, so there are two separate search functions.  The wiki search function in the top right corner is replaced with the forum search function, when you browse to the forums.  To search the whole site, you will need to run your search with both search functions.
