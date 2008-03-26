@@ -117,3 +117,7 @@ a newer developmental version for people to try for feedback purposes
 **Wednesday 19th March 2008**  
 Added 'LOAD' and 'SAVE' to the command list so that the player can now
 save their progress.
+
+**Wednesday 26th March 2008**  
+Programmed a separate utility which allows the user to customise the
+colouring of the various types of text in the game.

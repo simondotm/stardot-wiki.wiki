@@ -73,3 +73,6 @@ New screen shot added showing off some of the new features such as the objects a
 
 '''Wednesday 19th March 2008'''<br>
 Added 'LOAD' and 'SAVE' to the command list so that the player can now save their progress.
+
+'''Wednesday 26th March 2008'''<br>
+Programmed a separate utility which allows the user to customise the colouring of the various types of text in the game.
