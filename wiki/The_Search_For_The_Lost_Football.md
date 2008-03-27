@@ -9,9 +9,7 @@ The Search For The Lost Football by Francis G. Loch
 
 ### License
 
-This software is copyrighted
-[freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for
-commercial or non-commercial purposes.
+Software license TBC
 
 ### Introduction
 
