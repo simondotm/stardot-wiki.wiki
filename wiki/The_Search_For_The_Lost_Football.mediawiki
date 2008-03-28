@@ -24,6 +24,8 @@ The BBC Micro version of the game will not be a 100% accurate remake of the orig
 
 [http://www.dfstudios.co.uk/retrosoftware/football_pre2.zip 18th March 2008: Early developmental version for testing purposes]
 
+[http://www.dfstudios.co.uk/retrosoftware/football_pre3.zip 28th March 2008: Early developmental version for testing purposes]
+
 
 ===Sample Screenshots===
 
@@ -78,4 +80,4 @@ Added 'LOAD' and 'SAVE' to the command list so that the player can now save thei
 Programmed a separate utility which allows the user to customise the colouring of the various types of text in the game.
 
 '''Friday 28th March 2008'''<br>
-Changes made to cater for the new customised colours created using the colour editor utility. Coloured text can now also be toggled by typing 'COLOUR'.
+Changes made to cater for the new customised colours created using the colour editor utility. Coloured text can now also be toggled by typing 'COLOUR'. New developmental version available for download for feedback purposes.

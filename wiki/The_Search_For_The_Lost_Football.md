@@ -41,6 +41,9 @@ purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre.zip)
 [18th March 2008: Early developmental version for testing
 purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre2.zip)
 
+[28th March 2008: Early developmental version for testing
+purposes](http://www.dfstudios.co.uk/retrosoftware/football_pre3.zip)
+
 ### Sample Screenshots
 
 An early developmental screen shot:
@@ -123,4 +126,5 @@ colouring of the various types of text in the game.
 **Friday 28th March 2008**  
 Changes made to cater for the new customised colours created using the
 colour editor utility. Coloured text can now also be toggled by typing
-'COLOUR'.
+'COLOUR'. New developmental version available for download for feedback
+purposes.
