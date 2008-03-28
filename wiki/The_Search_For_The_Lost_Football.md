@@ -119,3 +119,8 @@ save their progress.
 **Wednesday 26th March 2008**  
 Programmed a separate utility which allows the user to customise the
 colouring of the various types of text in the game.
+
+**Friday 28th March 2008**  
+Changes made to cater for the new customised colours created using the
+colour editor utility. Coloured text can now also be toggled by typing
+'COLOUR'.
