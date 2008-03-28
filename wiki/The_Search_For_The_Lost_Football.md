@@ -128,3 +128,7 @@ Changes made to cater for the new customised colours created using the
 colour editor utility. Coloured text can now also be toggled by typing
 'COLOUR'. New developmental version available for download for feedback
 purposes.
+
+**Saturday 29th March 2008**  
+Incorporated a new text engine which can now word wrap text dynamically
+rather than using preformatted text.
