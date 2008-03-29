@@ -15,7 +15,7 @@ split screen screenshot)**
 pm*](dragon4.jpg "The Fisherman's Quest (early split screen screenshot) Posted: Fri Feb 01, 2008 11:31 pm")
 
 **Retro Software** is a community dedicated to encouraging and
-supporting the development of brand new games for Acorn 8-bit computing
+supporting the development of brand new games for "retro" computing
 platforms, particularly the *BBC Microcomputer* range and the *Acorn
 Electron*.
 
