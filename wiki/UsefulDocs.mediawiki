@@ -12,3 +12,9 @@
 === Assembly Language Programming ===
 * '''''Creative Assembler'' by ?'''
 *:Seemed a good one from what I've seen. - AndrewW
+
+=== Game Disassemblies ===
+According to ''[http://home.freeuk.com/c.r.dewhurst/bbc Christopher Dewhurst]'': these disassemblies "are great way of learning 6502 assembly language, even if a little daunting at first, but particularly rewarding if you come across a piece of code and are able to say to yourself, I can do that more efficiently!"
+* '''''[http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/GRABIT.TXT Grabit]'''
+* '''''[http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/SIEGE.TXT Siege]'''
+* '''''[http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/SWOOP.TXT Swoop]'''

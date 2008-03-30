@@ -28,4 +28,16 @@ Useful Docs
       
     Seemed a good one from what I've seen. - AndrewW
 
+### Game Disassemblies
+
+According to *[Christopher
+Dewhurst](http://home.freeuk.com/c.r.dewhurst/bbc)*: these disassemblies
+"are great way of learning 6502 assembly language, even if a little
+daunting at first, but particularly rewarding if you come across a piece
+of code and are able to say to yourself, I can do that more
+efficiently!"
+
+-   '**'[Grabit](http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/GRABIT.TXT)**
+-   '**'[Siege](http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/SIEGE.TXT)**
+-   '**'[Swoop](http://home.freeuk.com/c.r.dewhurst/bbc/DOCS/DISASS/SWOOP.TXT)**
 
