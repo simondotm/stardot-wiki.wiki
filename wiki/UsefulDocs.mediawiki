@@ -19,7 +19,7 @@
 
 === Basic Programming ===
 * '''''[http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php Advanced Programming for the BBC]'' by Mike James and S M Gee'''
-
+* '''''[http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip The Super-User's BBC Micro Book]'' by Brian James and Graham Keeler'''
 
 === Graphics ===
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip Advanced Graphics with the BBC Model B Microcomputer]'' by I O Angell and B J Jones'''

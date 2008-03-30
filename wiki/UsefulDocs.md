@@ -42,6 +42,9 @@ Useful Docs
 -   ***[Advanced Programming for the
     BBC](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
     by Mike James and S M Gee**
+-   ***[The Super-User's BBC Micro
+    Book](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip)*
+    by Brian James and Graham Keeler**
 
 ### Graphics
 
