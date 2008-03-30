@@ -56,7 +56,13 @@ Useful Docs
     Revealed](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbbcrev.zip)*
     by Jeremy Ruston**
 
-### Graphics
+### Disc/ROM Filing Systems (Advanced)
+
+-   ***[Advanced Disk User
+    Guide](http://www.astro.livjm.ac.uk/~bbcdocs/hardware/AdvDiskUG.zip)*
+    by Colin Pharo**
+
+### Graphics (Advanced)
 
 -   ***[Advanced Graphics with the BBC Model B
     Microcomputer](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip)*
