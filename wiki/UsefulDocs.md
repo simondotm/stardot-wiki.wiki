@@ -46,6 +46,12 @@ Useful Docs
     Book](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip)*
     by Brian James and Graham Keeler**
 
+### Technical Information
+
+-   ***[The BBC Micro
+    Revealed](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbbcrev.zip)*
+    by Jeremy Ruston**
+
 ### Graphics
 
 -   ***[Advanced Graphics with the BBC Model B
