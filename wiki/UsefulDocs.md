@@ -37,6 +37,12 @@ Useful Docs
     Portfolio'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
     by Bruce Smith**
 
+### Adventure Design and Programming
+
+-   ***[Creating Adventure Programs on the BBC
+    Micro'](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfcapotbm.zip)*
+    by Ian Watt**
+
 ### Game Disassemblies
 
 According to *[Christopher
