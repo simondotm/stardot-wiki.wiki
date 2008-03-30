@@ -37,7 +37,7 @@ Useful Docs
     Portfolio](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
     by Bruce Smith**
 
-### Basic Programming
+### Basic Programming (Advanced)
 
 -   ***[Advanced Programming for the
     BBC](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
@@ -57,6 +57,12 @@ Useful Docs
 -   ***[Advanced Graphics with the BBC Model B
     Microcomputer](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip)*
     by I O Angell and B J Jones**
+
+### Sound & Music
+
+-   ***[BBC Micro Music
+    Masterclass](http://www.bbcmicro.net/old-8bs/othrdnld/manuals/musicmasterclass/bbc_mm.htm)*
+    by Ian Ritchie**
 
 ### Adventure Design and Programming
 

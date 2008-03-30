@@ -17,7 +17,7 @@
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip The BBC Micro Machine Code Portfolio]'' by Bruce Smith'''
 
 
-=== Basic Programming ===
+=== Basic Programming (Advanced) ===
 * '''''[http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php Advanced Programming for the BBC]'' by Mike James and S M Gee'''
 * '''''[http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip The Super-User's BBC Micro Book]'' by Brian James and Graham Keeler'''
 
@@ -28,6 +28,10 @@
 
 === Graphics ===
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip Advanced Graphics with the BBC Model B Microcomputer]'' by I O Angell and B J Jones'''
+
+
+=== Sound & Music ===
+* '''''[http://www.bbcmicro.net/old-8bs/othrdnld/manuals/musicmasterclass/bbc_mm.htm BBC Micro Music Masterclass]'' by Ian Ritchie'''
 
 
 === Adventure Design and Programming ===
