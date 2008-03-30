@@ -33,6 +33,9 @@ Useful Docs
 -   ***[Mastering Assembly
     Code'](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip)*
     by Richard Vialls**
+-   ***[The BBC Micro Machine Code
+    Portfolio'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
+    by Bruce Smith**
 
 ### Game Disassemblies
 
