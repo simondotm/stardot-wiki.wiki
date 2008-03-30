@@ -30,6 +30,10 @@ Useful Docs
       
     Seemed a good one from what I've seen. - AndrewW
 
+-   ***[Mastering Assembly
+    Code'](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip)*
+    by Richard Vialls**
+
 ### Game Disassemblies
 
 According to *[Christopher
