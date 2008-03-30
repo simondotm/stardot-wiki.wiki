@@ -34,6 +34,9 @@ Useful Docs
       
     Seemed a good one from what I've seen. - AndrewW
 
+-   ***[Discovering BBC Micro Machine
+    Code](http://www.astro.livjm.ac.uk/~bbcdocs/library/pubs/Discovering_BBC_Micro_MC.zip)*
+    by A P Stephenson**
 -   ***[Mastering Assembly
     Code](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip)*
     by Richard Vialls**
@@ -56,7 +59,7 @@ Useful Docs
     Revealed](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbbcrev.zip)*
     by Jeremy Ruston**
 
-### Disc/ROM Filing Systems (Advanced)
+### Disc Filing Systems (Advanced)
 
 -   ***[Advanced Disk User
     Guide](http://www.astro.livjm.ac.uk/~bbcdocs/hardware/AdvDiskUG.zip)*
