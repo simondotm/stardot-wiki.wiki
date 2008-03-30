@@ -24,7 +24,9 @@ Useful Docs
 
 ### Assembly Language Programming
 
--   ***Creative Assembler* by ?**
+-   ***[Creative
+    Assembler'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfca.zip)*
+    by Jonathan Griffiths**
       
     Seemed a good one from what I've seen. - AndrewW
 
