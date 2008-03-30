@@ -9,9 +9,9 @@ Useful Docs
 
 ### User Guides
 
--   ***[Advanced User Guide for the BBC
-    Micro](http://www.bbcdocs.com/essentials.htm%7CThe)* by Gray,
-    Dickens & Holmes**
+-   ***[The Advanced User Guide for the BBC
+    Micro](http://www.bbcdocs.com/essentials.htm)* by Gray, Dickens &
+    Holmes**
       
     The essential companion volume to the User Guide. - Samwise
 
