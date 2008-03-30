@@ -37,6 +37,12 @@ Useful Docs
     Portfolio'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
     by Bruce Smith**
 
+### Basic Programming
+
+-   ***[Advanced Programming for the
+    BBC'](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
+    by Mike James and S M Gee**
+
 ### Adventure Design and Programming
 
 -   ***[Creating Adventure Programs on the BBC
