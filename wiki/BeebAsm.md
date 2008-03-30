@@ -10,7 +10,9 @@ BeebAsm
 License
 -------
 
-Software license TBC
+This software is licensed under the [GNU GPLv3
+license](http://en.wikipedia.org/wiki/GNU_General_Public_License) and
+can be used for commercial or non-commercial purposes.
 
 Downloads
 ---------

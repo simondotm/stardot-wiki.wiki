@@ -2,8 +2,7 @@
 
 == License ==
 
-Software license TBC
-
+This software is licensed under the [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license] and can be used for commercial or non-commercial purposes.
 
 == Downloads ==
 
