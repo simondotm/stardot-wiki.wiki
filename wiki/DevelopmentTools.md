@@ -8,8 +8,8 @@ Classic Development Tools
 =========================
 
 [Classic Development Tools](/wiki/Classic_Development_Tools "wikilink") for
-retro systems that have stood the test of time and are still
-recommended.
+retro systems that have stood the test of time and are still recommended
+to aid development.
 
 Modern Development Tools
 ========================

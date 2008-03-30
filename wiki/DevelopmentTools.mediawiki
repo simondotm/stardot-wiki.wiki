@@ -1,6 +1,6 @@
 = Classic Development Tools =
 
-[[Classic Development Tools]] for retro systems that have stood the test of time and are still recommended.
+[[Classic Development Tools]] for retro systems that have stood the test of time and are still recommended to aid development.
 
 
 = Modern Development Tools =
