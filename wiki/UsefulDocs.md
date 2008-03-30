@@ -15,13 +15,16 @@ Useful Docs
       
     The essential companion volume to the User Guide. - Samwise
 
--   ***New Advanced User Guide* <scan in progress>**
+-   ***[New Advanced User
+    Guide](http://www.bbcmicro.net/old-8bs/othrdnld/manuals/The_New_Advanced_User_Guide.zip)*
+    by Mark Holmes & Adrian Dickens**
       
     Covers Masters etc. quite well. A good contender for people wanting
     to push their game to it's limits. - SteveO
 
 -   ***[Electron Advanced User
-    Guide](http://www.bbcmicro.net/old-8bs/othrdnld/manuals/electron-advanced-user-guide.zip)***
+    Guide](http://www.astro.livjm.ac.uk/~bbcdocs/essentials/Eaug_pdf.zip)*
+    by Mark Holmes & Adrian Dickens**
 
 ### Assembly Language Programming
 
