@@ -17,14 +17,16 @@ Downloads
 
 Never mind all the waffle! Where can I download this thing?!
 
-The latest version of BeebAsm (0.06) is available here:
+The latest version of BeebAsm (1.00) for Windows is available here:
 
-[`BeebASM-v0.06.zip`](/wiki/Media:BeebASM-v0.06.zip "wikilink") `  Jan` `22`
-`2008` `19:21:21` `  231418` `bytes`
+[`BeebASM-v1.00.zip`](/wiki/Media:BeebASM-v1.00.zip "wikilink") `  Mar` `30`
+`2008` `13:02:19` `  217612` `bytes`
 
 Previous versions are available here, should you wish to try them for
 some reason:
 
+[`BeebASM-v0.06.zip`](/wiki/Media:BeebASM-v0.06.zip "wikilink") `  Jan` `22`
+`2008` `19:21:21` `  231418` `bytes`  
 [`BeebASM-v0.05.zip`](/wiki/Media:BeebASM-v0.05.zip "wikilink") `  Jan` `10`
 `2008` `10:55:42` `  231063` `bytes`  
 [`BeebASM-v0.04.zip`](/wiki/Media:BeebASM-v0.04.zip "wikilink") `  Jan` `07`
@@ -33,6 +35,10 @@ some reason:
 `2007` `13:41:35` `  218016` `bytes`  
 [`BeebASM-v0.01.zip`](/wiki/Media:BeebASM-v0.01.zip "wikilink") `  Dec` `20`
 `2007` `13:50:25` `  210048` `bytes`  
+
+Additionally, versions for other platforms are available here:
+
+*To be added: other platform downloads here*
 
 About BeebAsm
 -------------

@@ -10,22 +10,27 @@ Software license TBC
 Never mind all the waffle!  Where can I download this thing?!
 
 
-The latest version of BeebAsm (0.06) is available here:
+The latest version of BeebAsm (1.00) for Windows is available here:
 
 <code>
-[[Media:BeebASM-v0.06.zip|BeebASM-v0.06.zip]] &nbsp;&nbsp;Jan 22 2008 19:21:21 &nbsp;&nbsp;231418 bytes
+[[Media:BeebASM-v1.00.zip|BeebASM-v1.00.zip]] &nbsp;&nbsp;Mar 30 2008 13:02:19 &nbsp;&nbsp;217612 bytes
 </code>
 
 
 Previous versions are available here, should you wish to try them for some reason:
 
 <code>
+[[Media:BeebASM-v0.06.zip|BeebASM-v0.06.zip]] &nbsp;&nbsp;Jan 22 2008 19:21:21 &nbsp;&nbsp;231418 bytes<br>
 [[Media:BeebASM-v0.05.zip|BeebASM-v0.05.zip]] &nbsp;&nbsp;Jan 10 2008 10:55:42 &nbsp;&nbsp;231063 bytes<br>
 [[Media:BeebASM-v0.04.zip|BeebASM-v0.04.zip]] &nbsp;&nbsp;Jan 07 2008 09:14:08 &nbsp;&nbsp;220084 bytes<br>
 [[Media:BeebASM-v0.02.zip|BeebASM-v0.02.zip]] &nbsp;&nbsp;Dec 20 2007 13:41:35 &nbsp;&nbsp;218016 bytes<br>
 [[Media:BeebASM-v0.01.zip|BeebASM-v0.01.zip]] &nbsp;&nbsp;Dec 20 2007 13:50:25 &nbsp;&nbsp;210048 bytes<br>
 </code>
 
+
+Additionally, versions for other platforms are available here:
+
+''To be added: other platform downloads here''
 
 == About BeebAsm ==
 
