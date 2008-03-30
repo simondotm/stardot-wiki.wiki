@@ -17,7 +17,7 @@ Useful Docs
 
 <!-- -->
 
--   ***New Advanced User Guide* by ?**
+-   ***New Advanced User Guide* <scan in progress>**
       
     Covers Masters etc. quite well. A good contender for people wanting
     to push their game to it's limits. - SteveO
