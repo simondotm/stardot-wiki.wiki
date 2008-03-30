@@ -1,8 +1,10 @@
 = BeebAsm =
 
+
 == License ==
 
 This software is licensed under the [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license] and can be used for commercial or non-commercial purposes.
+
 
 == Downloads ==
 
@@ -30,6 +32,7 @@ Previous versions are available here, should you wish to try them for some reaso
 Additionally, versions for other platforms are available here:
 
 ''To be added: other platform downloads here''
+
 
 == About BeebAsm ==
 
