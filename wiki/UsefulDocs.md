@@ -43,6 +43,12 @@ Useful Docs
     BBC](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
     by Mike James and S M Gee**
 
+### Graphics
+
+-   ***[Advanced Graphics with the BBC Model B
+    Microcomputer](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip)*
+    by I O Angell and B J Jones**
+
 ### Adventure Design and Programming
 
 -   ***[Creating Adventure Programs on the BBC

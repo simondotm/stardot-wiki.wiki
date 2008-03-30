@@ -9,17 +9,25 @@
 * '''''New Advanced User Guide'' <scan in progress>'''
 *:Covers Masters etc. quite well.  A good contender for people wanting to push their game to it's limits. - SteveO
 
+
 === Assembly Language Programming ===
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfca.zip Creative Assembler]'' by Jonathan Griffiths'''
 *:Seemed a good one from what I've seen. - AndrewW
 * '''''[http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip Mastering Assembly Code]'' by Richard Vialls'''
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip The BBC Micro Machine Code Portfolio]'' by Bruce Smith'''
 
+
 === Basic Programming ===
 * '''''[http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php Advanced Programming for the BBC]'' by Mike James and S M Gee'''
 
+
+=== Graphics ===
+* '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfag.zip Advanced Graphics with the BBC Model B Microcomputer]'' by I O Angell and B J Jones'''
+
+
 === Adventure Design and Programming ===
 * '''''[http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfcapotbm.zip Creating Adventure Programs on the BBC Micro]'' by Ian Watt'''
+
 
 === Game Disassemblies ===
 According to ''[http://home.freeuk.com/c.r.dewhurst/bbc Christopher Dewhurst]'': these disassemblies "are great way of learning 6502 assembly language, even if a little daunting at first, but particularly rewarding if you come across a piece of code and are able to say to yourself, I can do that more efficiently!"
