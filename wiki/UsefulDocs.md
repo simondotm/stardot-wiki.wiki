@@ -25,28 +25,28 @@ Useful Docs
 ### Assembly Language Programming
 
 -   ***[Creative
-    Assembler'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfca.zip)*
+    Assembler](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfca.zip)*
     by Jonathan Griffiths**
       
     Seemed a good one from what I've seen. - AndrewW
 
 -   ***[Mastering Assembly
-    Code'](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip)*
+    Code](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfmastac.zip)*
     by Richard Vialls**
 -   ***[The BBC Micro Machine Code
-    Portfolio'](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
+    Portfolio](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbmmcp.zip)*
     by Bruce Smith**
 
 ### Basic Programming
 
 -   ***[Advanced Programming for the
-    BBC'](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
+    BBC](http://books.acornpreservation.org/Collins/Advanced_Programming_for_the_BBC_Micro/img0.php)*
     by Mike James and S M Gee**
 
 ### Adventure Design and Programming
 
 -   ***[Creating Adventure Programs on the BBC
-    Micro'](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfcapotbm.zip)*
+    Micro](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfcapotbm.zip)*
     by Ian Watt**
 
 ### Game Disassemblies
