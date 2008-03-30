@@ -9,18 +9,19 @@ Useful Docs
 
 ### User Guides
 
--   ***[The Advanced User Guide for the BBC
-    Micro](http://www.bbcdocs.com/essentials.htm)* by Gray, Dickens &
-    Holmes**
+-   ***[Advanced User Guide for the BBC
+    Micro](http://www.astro.livjm.ac.uk/~bbcdocs/essentials/BBCBAdvancedUserGuidepdf.zip)*
+    by Gray, Dickens & Holmes**
       
     The essential companion volume to the User Guide. - Samwise
-
-<!-- -->
 
 -   ***New Advanced User Guide* <scan in progress>**
       
     Covers Masters etc. quite well. A good contender for people wanting
     to push their game to it's limits. - SteveO
+
+-   ***[Electron Advanced User
+    Guide](http://www.bbcmicro.net/old-8bs/othrdnld/manuals/electron-advanced-user-guide.zip)***
 
 ### Assembly Language Programming
 
@@ -46,7 +47,7 @@ Useful Docs
     Book](http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip)*
     by Brian James and Graham Keeler**
 
-### Technical Information
+### Machine Architecture/Technical Information
 
 -   ***[The BBC Micro
     Revealed](http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbbcrev.zip)*

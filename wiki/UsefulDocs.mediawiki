@@ -3,11 +3,11 @@
 
 
 === User Guides ===
-* '''''[http://www.bbcdocs.com/essentials.htm The Advanced User Guide for the BBC Micro]'' by Gray, Dickens & Holmes'''
+* '''''[http://www.astro.livjm.ac.uk/~bbcdocs/essentials/BBCBAdvancedUserGuidepdf.zip Advanced User Guide for the BBC Micro]'' by Gray, Dickens & Holmes'''
 *:The essential companion volume to the User Guide. - Samwise
-
 * '''''New Advanced User Guide'' <scan in progress>'''
 *:Covers Masters etc. quite well.  A good contender for people wanting to push their game to it's limits. - SteveO
+* '''''[http://www.bbcmicro.net/old-8bs/othrdnld/manuals/electron-advanced-user-guide.zip Electron Advanced User Guide]'''''
 
 
 === Assembly Language Programming ===
@@ -22,7 +22,7 @@
 * '''''[http://www.c.r.dewhurst5.freeuk.com/bbc/books/pdfsupuser.zip The Super-User's BBC Micro Book]'' by Brian James and Graham Keeler'''
 
 
-=== Technical Information ===
+=== Machine Architecture/Technical Information ===
 * '''''[http://www.c.r.dewhurst3.freeuk.com/bbc/books/pdfbbcrev.zip The BBC Micro Revealed]'' by Jeremy Ruston'''
 
 
