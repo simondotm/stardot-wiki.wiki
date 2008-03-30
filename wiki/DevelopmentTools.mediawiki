@@ -14,7 +14,7 @@ SWIFT is an IDE, with built-in code editor, designed to aid development of softw
 
 === [[BeebAsm]] by Rich Talbot-Watkins ===
 ''Target Systems:'' '''Windows'''<br>
-''License:'' TBC<br>
+''License:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
 BeebAsm is a portable 6502 assembler designed specially for developing assembler programs for the BBC Micro. It uses syntax reminiscent of BBC BASIC's built-in assembler, and is able to output its object code directly into emulator-ready DFS disc images.<br>
 [http://www.retrosoftware.co.uk/forum/viewforum.php?f=17 Discuss BeebAsm]
 

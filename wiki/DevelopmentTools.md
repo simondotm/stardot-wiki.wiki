@@ -30,7 +30,8 @@ a DFS disk image.
 ### [BeebAsm](/wiki/BeebAsm "wikilink") by Rich Talbot-Watkins
 
 *Target Systems:* **Windows**  
-*License:* TBC  
+*License:* [GNU GPLv3
+license](http://en.wikipedia.org/wiki/GNU_General_Public_License)  
 BeebAsm is a portable 6502 assembler designed specially for developing
 assembler programs for the BBC Micro. It uses syntax reminiscent of BBC
 BASIC's built-in assembler, and is able to output its object code
