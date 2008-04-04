@@ -37,7 +37,7 @@ Machine code monitor for the BBC Micro
 
 *Target Systems:* **BBC Micro**  
 *Medium:* **ROM**  
-*Documentation:*  
+*Documentation:* [Manual](http://www.bbcdocs.com/software.htm)  
 A set of disc utilities
 
 *Recommended by:* **FrancisL**  
