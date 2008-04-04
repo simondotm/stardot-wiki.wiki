@@ -23,6 +23,16 @@ you enter and modify your programs more easily.
 It has a command called \*CRUNCH which I used to use for compressing
 BASIC programs in the past to great effect.
 
+### BeebugSoft's [Exmon II](http://bbc.nvg.org/rom/Beebug/lang/)
+
+*Target Systems:* **BBC Micro**  
+*Medium:* **ROM**  
+*Documentation:* [Command
+Reference](http://bbc.nvg.org/rom/Beebug/lang/Exmon2-reference.pdf)  
+Machine code monitor for the BBC Micro
+
+*Recommended by:* **Samwise**  
+
 ### ?'s \[<http://>? ?\]
 
 *Target Systems:* **BBC Micro**  
