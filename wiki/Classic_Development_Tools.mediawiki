@@ -26,13 +26,3 @@ Machine code monitor for the BBC Micro
 A set of disc utilities
 
 ''Recommended by:'' '''FrancisL'''<br>
-
-
-===?'s [http://? ?] ===
-''Target Systems:'' '''BBC Micro'''<br>
-''Medium:'' '''?'''<br>
-''Documentation:'' [http://? Manual]<br>
-???
-
-''Recommended by:'' '''?'''<br>
-?

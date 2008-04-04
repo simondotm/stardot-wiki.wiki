@@ -42,12 +42,3 @@ A set of disc utilities
 
 *Recommended by:* **FrancisL**  
 
-### ?'s \[<http://>? ?\]
-
-*Target Systems:* **BBC Micro**  
-*Medium:* **?**  
-*Documentation:* \[<http://>? Manual\]  
-???
-
-*Recommended by:* **?**  
-?
