@@ -31,7 +31,7 @@ A set of disc utilities
 ===?'s [http://? ?] ===
 ''Target Systems:'' '''BBC Micro'''<br>
 ''Medium:'' '''?'''<br>
-''Documentation:'' [http://? Manual]<br>
+''Documentation:'' <br>
 ???
 
 ''Recommended by:'' '''?'''<br>

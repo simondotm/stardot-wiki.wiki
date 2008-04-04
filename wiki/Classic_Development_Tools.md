@@ -46,7 +46,7 @@ A set of disc utilities
 
 *Target Systems:* **BBC Micro**  
 *Medium:* **?**  
-*Documentation:* \[<http://>? Manual\]  
+*Documentation:*  
 ???
 
 *Recommended by:* **?**  
