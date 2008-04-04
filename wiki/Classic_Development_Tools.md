@@ -33,6 +33,15 @@ Machine code monitor for the BBC Micro
 
 *Recommended by:* **Samwise**  
 
+### Computer Concept's [Disc Doctor](http://bbc.nvg.org/rom/ComputerConcepts/util/DiscDoctor-1.10.rom)
+
+*Target Systems:* **BBC Micro**  
+*Medium:* **ROM**  
+*Documentation:* \[<http://>? Manual\]  
+A set of disc utilities
+
+*Recommended by:* **FrancisL**  
+
 ### ?'s \[<http://>? ?\]
 
 *Target Systems:* **BBC Micro**  
