@@ -22,7 +22,7 @@ Machine code monitor for the BBC Micro
 ===Computer Concept's [http://bbc.nvg.org/rom/ComputerConcepts/util/DiscDoctor-1.10.rom Disc Doctor] ===
 ''Target Systems:'' '''BBC Micro'''<br>
 ''Medium:'' '''ROM'''<br>
-''Documentation:'' <br>
+''Documentation:'' [http://? Manual]<br>
 A set of disc utilities
 
 ''Recommended by:'' '''FrancisL'''<br>
@@ -31,7 +31,7 @@ A set of disc utilities
 ===?'s [http://? ?] ===
 ''Target Systems:'' '''BBC Micro'''<br>
 ''Medium:'' '''?'''<br>
-''Documentation:'' [http://? Manual]<br>
+''Documentation:'' <br>
 ???
 
 ''Recommended by:'' '''?'''<br>
