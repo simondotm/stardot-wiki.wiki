@@ -132,3 +132,8 @@ purposes.
 **Saturday 29th March 2008**  
 Incorporated a new text engine which can now word wrap text dynamically
 rather than using preformatted text.
+
+**Friday 4th April 2008**  
+Spent time refining and optimising some of the code. Known bugs and some
+redundant code removed. Improved the storage of location data to remove
+unnecessary data.
