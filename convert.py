@@ -12,13 +12,18 @@ from xml.etree import cElementTree as ElementTree
 # SDM: added compile options here
 
 # set following to True to push document revisions as git commits
-# if False, no git commands will be executed
+# if False, no git commands will be executed (useful when testing)
 COMMIT_TO_GIT = False
 
 # enable to add Yaml header to markdown files (if using Jekyll)
+# No need for Yaml in our use case
 WRITE_YAML = False
 
+# Enable hard line breaks option for MD conversion. Seems to break links & paragraphs, so disabled
 PANDOC_HARDLINEBREAKS = False
+
+# Enable use of the page title as the output filename (better for Github since that uses filenames in the TOC/Page List)
+USE_TITLE_AS_FILENAME = True
 
 #-------------------------------------------------------------------------
 
@@ -33,7 +38,7 @@ base_url = "" # Used for images etc; prefix is appended to this!
 base_image_url = base_url + "images/" # Used for images
 page_prefixes_to_ignore = ["Help:", "MediaWiki:", "Talk:", "User:", "User talk:"] # Beware spaces vs _
 default_layout = "wiki" # Can also use None; note get tagpage for category listings
-git = "git" # assume on path
+git_command = "git" # assume on path
 pandoc = "c:\\program files (x86)\\pandoc\\pandoc.exe" # assume on path
 
 
@@ -271,7 +276,10 @@ def make_filename(title, ext):
     with automatic links when there are child-folders. Again we
     get the desired URL via the YAML header permalink entry.
     """
-    return os.path.join(prefix, title.replace(" ", "_").replace(":", "_").replace("/", "_") + os.path.extsep + ext)
+    if USE_TITLE_AS_FILENAME == True:
+        return os.path.join(prefix, title.replace(" ", " ").replace(":", " ").replace("/", " ") + os.path.extsep + ext)
+    else:
+        return os.path.join(prefix, title.replace(" ", "_").replace(":", "_").replace("/", "_") + os.path.extsep + ext)
 
 def ignore_by_prefix(title):
     for prefix in page_prefixes_to_ignore:
@@ -392,8 +400,8 @@ def commit_files(filenames, username, date, comment):
     if COMMIT_TO_GIT == False:
         return 
 
-    #cmd = '"%s" add "%s"' % (git, '" "'.join(filenames))
-    cmd = '%s add "%s"' % (git, '" "'.join(filenames))
+    #cmd = '"%s" add "%s"' % (git_command, '" "'.join(filenames))
+    cmd = '%s add "%s"' % (git_command, '" "'.join(filenames))
     run(cmd)
     # TODO - how to detect and skip empty commit?
     if username in user_mapping:
@@ -413,8 +421,8 @@ def commit_files(filenames, username, date, comment):
     # In order to handle quotes etc in the message, rather than -m "%s"
     # using the -F option and piping to stdin.
     # cmd = '"%s" commit "%s" --date "%s" --author "%s" -m "%s" --allow-empty' \
-    #       % (git, filename, date, author, comment)
-    cmd = [git, 'commit'] + filenames + [
+    #       % (git_command, filename, date, author, comment)
+    cmd = [git_command, 'commit'] + filenames + [
                               '--date', date,
                               '--author', author,
                               '-F', '-',
@@ -574,8 +582,9 @@ for title, filename, date, username, text, comment in c.execute('SELECT * FROM r
         commit_revision(mw_filename, md_filename, username, date, comment)
     else:
         # Only the mediawiki changed, could not convert to markdown.
-        cmd = "git reset --hard"
-        run(cmd)
+        if COMMIT_TO_GIT == True:
+            cmd = git_command + " reset --hard"
+            run(cmd)
         sys.stderr.write("Skipping this revision!\n")
 
 print("=" * 60)
@@ -587,6 +596,6 @@ if missing_users:
 # early out if no Git versions of documents are required
 if COMMIT_TO_GIT == True:
     print("Removing any empty commits...")
-    run("%s filter-branch --prune-empty -f HEAD" % git)
+    run("%s filter-branch --prune-empty -f HEAD" % git_command)
 
 print("Done")
