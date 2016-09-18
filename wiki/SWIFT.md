@@ -8,7 +8,7 @@ SWIFT
 
 
 
-![](blob/master/images/Swift-v4.2_ScreenShotThumb.png "Swift-v4.2_ScreenShotThumb.png")
+![](Swift-v4.2_ScreenShotThumb.png "Swift-v4.2_ScreenShotThumb.png")
 
 
 
