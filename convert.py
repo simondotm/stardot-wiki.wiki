@@ -25,10 +25,19 @@ PANDOC_HARDLINEBREAKS = False
 # Enable use of the page title as the output filename (better for Github since that uses filenames in the TOC/Page List)
 USE_TITLE_AS_FILENAME = True
 
+# force wikilinks to use relative urls (ie. all in same folder)
+ENABLE_RELATIVE_WIKILINKS = True
+
+# enable fixing of wiki assets (png/gif/jpg/zip) so they are referenced via the assets_prefix folder
+FIX_ASSET_LINKS = True
+assets_prefix = "./images/"
+
 #-------------------------------------------------------------------------
 
-
+# define the base folder where pages are stored
 prefix = "wiki/"
+# define the base wikilink URL, for Github wikis this can be empty as all pages are relative links
+wikilink_prefix = ""
 mediawiki_ext = "mediawiki"
 markdown_ext = "md"
 user_table = "usernames.txt"
@@ -244,9 +253,31 @@ def cleanup_markdown(text, source_url):
     for old in p.findall(text):
         if old.startswith(("](http", "](ftp:", "](mailto:")):
             continue
-        new = "](/%s%s" % (prefix, old[2:])
+
+        if ENABLE_RELATIVE_WIKILINKS == True:
+            new = "](%s%s" % (wikilink_prefix, old[2:])
+        else:
+            new = "](/%s%s" % (prefix, old[2:])
         #print("Replacing %s --> %s" % (old[1:], new[1:]))
         text = text.replace(old, new)
+
+    if FIX_ASSET_LINKS == True:
+        # match any markdown links that are links to some kind of asset
+        #p = re.compile('(]\([A-Za-z0-9._%+-]+\.(?i)(jpg|png|zip|gif)+)')
+        p = re.compile('(?i)(]\(.+\.png |]\(.+\.jpg |]\(.+\.zip |]\(.+\.gif )')
+        
+        for old in p.findall(text):
+            if old.startswith(("](http", "](ftp:", "](mailto:")):
+                continue
+
+            new = "](%s%s" % (assets_prefix, old[2:])
+            # remove any "media:" tags/prefixes
+            new = new.replace("Media:", "")
+            new = new.replace("_", " ") # stupid pandoc replaces spaces in filenames with underscores, so undo this. 
+
+            print "Matched '" + old + "', replacing with '" + new + "'"
+            text = text.replace(old, new)       
+
     return text
 
 
@@ -264,7 +295,10 @@ def make_cannonical(title):
 
 def make_url(title):
     """Spaces to underscore; adds prefix; adds trailing slash."""
-    return os.path.join(prefix, title.replace(" ", "_") + "/")
+    if USE_TITLE_AS_FILENAME == True:
+        return os.path.join(prefix, title.replace(" ", " ") + "/")
+    else:
+        return os.path.join(prefix, title.replace(" ", "_") + "/")
 
 def make_filename(title, ext):
     """Spaces/colons/slahses to underscores; adds extension given.
