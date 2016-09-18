@@ -1,5 +1,0 @@
-= Events =
-
-As well as the [[Shows]] where Retro Software presents games from its catalogue, we take part in other events.
-
-[[Events/VideolympicsHBGW2012|Videolympics / Homebrew Gaming Weekend (4-5 August 2012)]]
