@@ -113,7 +113,7 @@ A [Development Diary](HardHatHarryBBCMicroElectronDiary "wikilink") recording th
 
 ##### Downloads
 
-[`Hard` `Hat` `Harry` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](./images/Atom_Hard_Hat_Harry.zip "wikilink")
+[`Hard` `Hat` `Harry` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](./images/Atom Hard Hat Harry.zip "wikilink")
 
 ##### Port Details
 

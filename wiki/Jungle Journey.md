@@ -117,7 +117,7 @@ The game is now fully converted with nice new Atom sprites/tiles and sound. In t
 
 ##### Downloads
 
-[`Jungle` `Journey` `Acorn` `Atom` `disc/tape` `images` `and` `CC65` `C` `compiler` `source` `code`](./images/Atom_Jungle_Journey.zip "wikilink")
+[`Jungle` `Journey` `Acorn` `Atom` `disc/tape` `images` `and` `CC65` `C` `compiler` `source` `code`](./images/Atom Jungle Journey.zip "wikilink")
 
 This includes tape and disk versions of the game in colour.
 

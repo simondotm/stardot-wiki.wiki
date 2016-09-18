@@ -192,7 +192,7 @@ Despite being off work for some days this week, and working from home on others,
 
 #### Materialism (2014-11-30)
 
-Following [some much appreciated feedback on the second pre-release](http://stardot.org.uk/forums/viewtopic.php?f=1&t=8883), I updated small parts of the game and its instructions to hopefully provide a better guide to playing the game. This culminated in [CastleRaider-prerelease3.zip](./images/CastleRaider-prerelease3.zip "wikilink") which I've yet to announce.
+Following [some much appreciated feedback on the second pre-release](http://stardot.org.uk/forums/viewtopic.php?f=1&t=8883), I updated small parts of the game and its instructions to hopefully provide a better guide to playing the game. This culminated in [CastleRaider-prerelease3.zip](Media:CastleRaider-prerelease3.zip "wikilink") which I've yet to announce.
 
 As part of the process to create this pre-release, I started working on the materials to accompany the final release. These will be similar to the ones for [Jungle Journey](Jungle_Journey "wikilink") with perhaps a bit more work on combining the cassette inlay with the cover art, which has yet to be drawn. I've also updated the [Castle Raider](Castle_Raider "wikilink") page with links to the three pre-releases so far and a collection of screenshots.
 

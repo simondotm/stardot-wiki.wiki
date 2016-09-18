@@ -1,7 +1,7 @@
 Classic Development Tools
 =========================
 
-![](./images/Exmon_main_screen.JPG "Exmon_main_screen.JPG")
+![](./images/Exmon main screen.JPG "Exmon_main_screen.JPG")
 
 ### BeebugSoft's [Exmon II](http://bbc.nvg.org/rom/Beebug/lang/)
 
@@ -10,7 +10,7 @@ Classic Development Tools
 ; *Documentation :*
 
 :
-[Exmon II Manual](./images/EXMON_II_manual.zip "wikilink")
+[Exmon II Manual](./images/EXMON II manual.zip "wikilink")
 [Command Reference only](http://bbc.nvg.org/rom/Beebug/lang/Exmon2-reference.pdf)
   
 
@@ -21,13 +21,13 @@ The Exmon II manual, after many years in obscurity, has only recently been unear
 There is known to be an Acorn Electron (familiarly the **Elk**) version of Exmon II but at the time of writing this has yet to be re-discovered. The manual refers to the Electron rom and indicates that it is a full implementation apart from the colour display and dual-screen feature.
 
 *Recommended by:* **Samwise and MartinB**
-![](ismec disassembler.JPG "fig:ismec disassembler.JPG")
+![](./images/ismec disassembler.JPG "fig:ismec disassembler.JPG")
 
 ### Ismec's [Monitor 2.01](http://bbc.nvg.org/rom/Various/prog/)
 
 *Target Systems:* **BBC Micro Model B and Master 128**
 *Medium:* **ROM**
-*Documentation :* [ISMEC Monitor 2.01 manual](./images/ISMEC_Monitor.zip "wikilink") and a [third party guide](./images/Ismec.zip "wikilink") from 8BS.com's [TBI48](http://8bs.com/pool/tbi/tbi48.zip) 'Hints & Tips' disc
+*Documentation :* [ISMEC Monitor 2.01 manual](./images/ISMEC Monitor.zip "wikilink") and a [third party guide](Ismec.zip "wikilink") from 8BS.com's [TBI48](http://8bs.com/pool/tbi/tbi48.zip) 'Hints & Tips' disc
 **Machine code monitor for the BBC Micro**
 Monitor 2.01 by Ismec (hereinafter Ismec) is a bespoke BBC & Master 6502 machine code monitor rom which is, despite it's initially simple appearance, an incredibly powerful debugging tool and includes many features not offered by it's contemporaries such as Exmon II. Ismec permanently displays a full Help menu which can be cycled through using the **<Return>** key. Virtually all the commands are initiated by a red Function Key (with and without **<Shift>**) and a DIY overlay key strip makes operation very straightforward with the remaining keys being itemised in the Help menus. All operation is in Mode 7 with bright, clear displays making excellent use of colour. Indeed, it is this ‘high level’ feel to the user interface which may discourage some low-level purists who often prefer a blank screen and cursor but appearances are very definitely deceptive in this case.
 
@@ -49,7 +49,7 @@ All in all, an excellent monitor rom and very deserving of a socket in the serio
 
 (The ***Third-Party User Guide*** available for download is taken from an 8bs compilation disc and is not the original Ismec manual. However, this 8Bs text in combination with the above description provides sufficient information for full use of the rom. The 8bs text also indicates that the Ismec rom was originally supplied with a utilities disc containing further low-level tools such as a disc sector editor. At the time of writing, this disc has not yet come to light.)
 
-***UPDATE:** TopBanana has recently sourced and scanned a copy of the [Monitor 2.01 manual](./images/ISMEC_Monitor.zip "wikilink")! We are still missing the accompanying cassette, however, if anyone comes across it.*
+***UPDATE:** TopBanana has recently sourced and scanned a copy of the [Monitor 2.01 manual](./images/ISMEC Monitor.zip "wikilink")! We are still missing the accompanying cassette, however, if anyone comes across it.*
 
 ***UPDATE \#2:** Forum member s1paulr [points out](http://www.retrosoftware.co.uk/forum/viewtopic.php?p=5986#p5986) that v1.60, available from the The BBC Lives! archive link above as well as our own forum, works equally well with a co-processor enabled or disabled in software (which 2.01 does not).*
 

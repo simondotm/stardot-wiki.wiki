@@ -23,7 +23,7 @@ The solution I decided to use was to use two screen banks: one to show scenery a
 
 |                                                                                                             |                                                                                                             |
 |-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| ![Close up of sprites plotted on bank 1.](./images/Castle-Raider-Bank1.png "Close up of sprites plotted on bank 1.") | ![Close up of sprites plotted on bank 2.](./images/Castle-Raider-Bank2.png "Close up of sprites plotted on bank 2.") |
+| ![Close up of sprites plotted on bank 1.](./images/Castle-Raider-Bank1.png "Close up of sprites plotted on bank 1.") | ![Close up of sprites plotted on bank 2.](Castle-Raider-Bank2.png "Close up of sprites plotted on bank 2.") |
 | **Spot the difference: Close ups of sprites plotted on bank 1 (left) and on bank 2 (right).**               |
 
 #### Background on Foreground (2012-01-15)
@@ -77,7 +77,7 @@ I've been experimenting with jumping motion again, trying to make it a bit smoot
 
 |                                                                                              |                                                                                                                                                |
 |----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Desktop version of a level editor.](./images/Editor1-half.png "Desktop version of a level editor.") | ![Screenshot of a level produced in the desktop level editor.](./images/Edited1-half.png "Screenshot of a level produced in the desktop level editor.") |
+| ![Desktop version of a level editor.](./images/Editor1-half.png "Desktop version of a level editor.") | ![Screenshot of a level produced in the desktop level editor.](Edited1-half.png "Screenshot of a level produced in the desktop level editor.") |
 
 As usual, messing with level design exposes problems in the code with level painting, this time related to initial rendering of the level. That's been on my mental to-do list for a while, so I suppose that will be the next thing to tackle.
 
@@ -126,7 +126,7 @@ Treasure is made up of pairs of collectable special tiles that are also visible 
 
 |                                                                                                                       |                                                                        |
 |-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| ![Approaching a door with the appropriate key.](./images/CastleRaider-Door.png "Approaching a door with the appropriate key.") | ![Collecting treasure.](./images/CastleRaider-Crown.png "Collecting treasure.") |
+| ![Approaching a door with the appropriate key.](./images/CastleRaider-Door.png "Approaching a door with the appropriate key.") | ![Collecting treasure.](CastleRaider-Crown.png "Collecting treasure.") |
 | **Doors can be opened with the right keys.**                                                                          | **Treasure is made up of pairs of collectable items.**                 |
 
 Looking at the defined special tiles so far, it seems that we might encounter some problems with partitioning the scenery tiles and the collectable tiles equally, especially since I'm considering using 4 tiles for treasure and 6 tiles for keys. This leaves 6 remaining tiles for objects that could have some effect or another, but the use of 4 treasure tiles effectively leaves 4 scenery tiles without a way to be modified by the player.

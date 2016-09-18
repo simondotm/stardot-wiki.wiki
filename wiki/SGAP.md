@@ -167,7 +167,7 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 
 ##### Downloads
 
-[*Micro Man II: The O Zone* BBC micro port, release B22](./images/Ozone_B22.zip "wikilink") - DFS disc version incl. database for The Quill
+[*Micro Man II: The O Zone* BBC micro port, release B22](./images/Ozone B22.zip "wikilink") - DFS disc version incl. database for The Quill
 
 ##### Scenario
 

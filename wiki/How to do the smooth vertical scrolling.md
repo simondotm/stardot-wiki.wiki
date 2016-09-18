@@ -80,7 +80,7 @@ Now here's the more cunning bit:
 
 -   Now we need to wait for the new CRTC cycle to begin - this will of course be in 16 character rows time from the last cycle:
 
-![Output from this [disc image](./images/Rupture1.zip "wikilink"). Download commented sourcecode [here](./images/Vrupt.zip "wikilink") ](./images/Rupture1.png "Output from this disc image. Download commented sourcecode here ")
+![Output from this [disc image](Media:Rupture1.zip "wikilink"). Download commented sourcecode [here](./images/Vrupt.zip "wikilink") ](Rupture1.png "Output from this disc image. Download commented sourcecode here ")
 
 > 16 character rows
 > = 128 (16\*8) scanlines

@@ -23,7 +23,7 @@ The images below show the problem: the initial view of the level looks fine but,
 
 |                                                                                                     |                                                                                                 |
 |-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| ![Correctly drawn bank 1 screen.](./images/2013-04-14-misdraw1.png "Correctly drawn bank 1 screen.")         | ![Incorrectly drawn bank 2 screen.](./images/2013-04-14-misdraw2.png "Incorrectly drawn bank 2 screen.") |
+| ![Correctly drawn bank 1 screen.](./images/2013-04-14-misdraw1.png "Correctly drawn bank 1 screen.")         | ![Incorrectly drawn bank 2 screen.](2013-04-14-misdraw2.png "Incorrectly drawn bank 2 screen.") |
 | **The start of a level correctly drawn on bank 1 (left), but incorrectly drawn on bank 2 (right).** |
 
 So, this is the next challenge. I aim to dig into it in the next day or so.

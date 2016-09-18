@@ -32,7 +32,7 @@ I then read about Beeb screen addressing with horror. Knowing that MODE 2 is a 2
 
 This is illustrated below, where I want to write 8 pixels to the screen. Each box represents 8x8 bytes in MODE2, where each byte stores 2 pixels. Note that screen addressing in MODE2 starts at &3000, top left, but I've start at 0 for clarity. See how in this case, to plot 8 pixels I'd have to write to addresses 26, 27, 60 and 61. Not nice.
 
-![](./images/Mode2_screen_address_layout_8pixels.png "Mode2_screen_address_layout_8pixels.png")
+![](./images/Mode2 screen address layout 8pixels.png "Mode2_screen_address_layout_8pixels.png")
 
 To make life easier, a handy routine could be written to return a screen address derived from X and Y coordinate input parameters (similar to the PLOT or DRAW BASIC instructions). Being such a newbie to 6502 I wasn't thrilled at the prospect of trying to work out such a routine at this stage. Fortunately, both assembler books I have referenced have such routines. Further, Steve O'Leary has written some liberally commented assembler routines that handle this issue and published it in the Sample Code section of this site: <http://www.retrosoftware.co.uk/wiki/index.php/Calculate_Screen_Address>
 

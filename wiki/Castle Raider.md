@@ -54,9 +54,9 @@ Nature has reclaimed parts of the castle, its ruins crumbling in places and craw
 
 |                                                                                |                                                               |
 |--------------------------------------------------------------------------------|---------------------------------------------------------------|
-| ![The in-game title screen.](./images/2014-11-30-title.png "The in-game title screen.") | ![The game itself.](./images/2014-11-30-action.png "The game itself.") |
+| ![The in-game title screen.](./images/2014-11-30-title.png "The in-game title screen.") | ![The game itself.](2014-11-30-action.png "The game itself.") |
 | **The in-game title screen.**                                                  | **The game itself.**                                          |
-| ![Exploring the basement.](./images/2014-11-30-basement.png "Exploring the basement.")  | ![In the dungeon.](./images/2014-11-30-dungeon.png "In the dungeon.")  |
+| ![Exploring the basement.](./images/2014-11-30-basement.png "Exploring the basement.")  | ![In the dungeon.](2014-11-30-dungeon.png "In the dungeon.")  |
 | **Exploring the basement.**                                                    | **In the dungeon.**                                           |
 
 ##### Inlays

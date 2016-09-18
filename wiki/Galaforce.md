@@ -63,7 +63,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Download
 
-[Galaforce Acorn Atom disc/tape images](./images/Atom_Galaforce.zip "wikilink")
+[Galaforce Acorn Atom disc/tape images](./images/Atom Galaforce.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game, in colour and monochrome. Read the included Readme.txt file for more info.
 

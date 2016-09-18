@@ -42,9 +42,9 @@ Previous wiki versions are available here, should you wish to try them for some 
 
 Use the files below to add syntax highlighting for BeebAsm and BBC BASIC files to popular Windows editor [Notepad++](http://notepad-plus-plus.org/) or shareware editor [TextPad](http://www.textpad.com/) (BeebAsm only).
 
-TextPad [BeebAsm syntax definition file](./images/TextPad_BeebAsm_Syn.zip "wikilink") by Rich Talbot-Watkins
+TextPad [BeebAsm syntax definition file](./images/TextPad BeebAsm Syn.zip "wikilink") by Rich Talbot-Watkins
 Notepad++ [BeebAsm UDL File](./images/BeebAsm.zip "wikilink") by Rich Talbot-Watkins with contributions by David Lodge
-Notepad++ [BBC BASIC UDL File](./images/BBC_Basic.zip "wikilink") contributed by Stephen Coombes
+Notepad++ [BBC BASIC UDL File](./images/BBC Basic.zip "wikilink") contributed by Stephen Coombes
 For the Notepad++ UDL files, download and unzip them, then open the User Defined Language panel in Notepad++ and click Import... Choose the appropriate downloaded XML file to import them to your installation.
 
 #### Linux
@@ -708,7 +708,7 @@ For tidiness, you could move the source code for each block of code into a diffe
 
 </tt>
 
-![](./images/Beebasm_demoscreen.png "Beebasm_demoscreen.png")
+![](./images/Beebasm demoscreen.png "Beebasm_demoscreen.png")
 
 Demo
 ----

@@ -16,7 +16,7 @@ Retro Software is therefore proud to reveal a brand new Atom port by the Dutch c
 
 [Discuss *Joe Blade*](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=889)
 
-![ZX Spectrum cassette tape cover](./images/Joeblade_cover.PNG "ZX Spectrum cassette tape cover")
+![ZX Spectrum cassette tape cover](./images/Joeblade cover.PNG "ZX Spectrum cassette tape cover")
 
 ===Platforms===
 ====Atom==== ***Port by Kees van Oss***

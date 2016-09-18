@@ -30,7 +30,7 @@ BBC
 [Flood-It! v0.9](./images/Flood-it-v09.zip "wikilink") - DFS disc image
 [Flood-It! v0.7 alpha](./images/Flood-it.zip "wikilink") - DFS disc image
 PC
-[Flood-It! v0.95](http://firths.org/bbc/FloodItM2.zip) - Zipped EXE ([local mirror](./images/Flood-it-v095-PC.zip "wikilink"))
+[Flood-It! v0.95](http://firths.org/bbc/FloodItM2.zip) - Zipped EXE ([local mirror](Media:Flood-it-v095-PC.zip "wikilink"))
 
 ##### Screenshots
 

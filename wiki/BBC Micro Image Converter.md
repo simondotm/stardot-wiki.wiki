@@ -38,7 +38,7 @@ Last official release. Only converts from BBC Micro screen dumps to BMP.
 Thu Dec 29, 2005 11:46 am: <http://www.dfstudios.co.uk/?dl_id=4> ([local mirror](./images/BBCmicroimageconverter.zip "wikilink"))
 
 ***Slideshow DFS disc images*** Based on images that have been converted using early, pre-0.8, releases of Image2BBC converter.
-Sat Feb 10, 2007 9:11 pm: <http://www.dfstudios.co.uk/?dl_id=2> ([local mirror](./images/Converted_images.zip "wikilink"))
+Sat Feb 10, 2007 9:11 pm: <http://www.dfstudios.co.uk/?dl_id=2> ([local mirror](./images/Converted images.zip "wikilink"))
 Fri Jan 05, 2007 9:30 am: <http://www.dfstudios.co.uk/?dl_id=3> ([local mirror](./images/Gallery.zip "wikilink"))
 
 Just load either of the disc images into your favourite emulator and press Shift-Break to run it.
@@ -47,7 +47,7 @@ Just load either of the disc images into your favourite emulator and press Shift
 
 Some examples of images that have been converted from modern formats to BBC screen dumps using BBC Micro Image Converter:
 
-![](./images/Tmnt.png "fig:Tmnt.png") ![](./images/Seven.png "fig:Seven.png")
+![](./images/Tmnt.png "fig:Tmnt.png") ![](Seven.png "fig:Seven.png")
 ![](./images/Monument.png "fig:Monument.png") <img src="Bruce.png" title="fig:Bruce.png" alt="Bruce.png" width="320" />
 
 ### Change Log
@@ -152,7 +152,7 @@ There have been more refinements to the FastImage library, Mode 7 converter and 
 *5th April 2015*
 Thanks to feedback I have received, the Mode 7 font has been amended for accuracy. Along with a number of improvements in the Mode 7 import code, the converter now also recognises the flash and conceal teletext control codes:
 
-![](./images/Eng_test.ttx.gif "Eng_test.ttx.gif")
+![](./images/Eng test.ttx.gif "Eng_test.ttx.gif")
 
 *2nd April 2015*
 I've been spending quite a bit of time working on the Mode 7 import function of *Image2BBC*, and I've finally got it working with the Ceefax engineering test page.
@@ -207,7 +207,7 @@ Fixed a bug in the colour reduction routine that was attempting to access the im
 *4th June 2009*
 The importing of BBC screens part of the program is nearing completion. Below is a snapshot of the current version showing the conversion of a Mode 7 or teletext screen.
 
-![](./images/import_screen.png "import_screen.png")
+![](./images/import screen.png "import_screen.png")
 
 The GUI will still need to be checked out under Linux and MacOS and any layout issues fixed.
 
@@ -245,11 +245,11 @@ Added a 'tint image' function to the 'image processing' component.
 *24th October 2008*
 Done a quick port of the latest code to Linux fixing a couple of issues along the way. Just to show that there is progress being made on the Linux version there is a screenshot below of the 'colourise image' function along with the current Windows version for comparison. There are some minor layout issues that still need to be addressed in the Linux version.
 
-![](./images/colorize_image_linux.png "fig:colorize_image_linux.png") ![](./images/colorize_image_windows.png "fig:colorize_image_windows.png")
+![](./images/colorize image linux.png "fig:colorize image linux.png") ![](colorize image windows.png "fig:colorize_image_windows.png")
 
 **UPDATE:** Also done a quick port to MacOS. Again, as with the Linux version, there are some minor issues with the layout that will need to be fixed:
 
-![](./images/colorize_image_macosx.png "colorize_image_macosx.png")
+![](./images/colorize image macosx.png "colorize_image_macosx.png")
 
 *23rd October 2008*
 Rewrote the algorithm for the 'colourise image' function. Now the saturation and luminance can also be adjusted in addition to the hue. Tidied up and optimised the code for the 'adjust image hue', 'colourise image' and supporting RGB&lt;-&gt;HSL/HSV converters.
@@ -257,7 +257,7 @@ Rewrote the algorithm for the 'colourise image' function. Now the saturation and
 *22nd October 2008*
 Added a 'colourise image' function to the 'image processing' component. As with the 'adjust image hue' it still needs a bit of refinement. Here is an example of the 'colourise image' functionality:
 
-![](./images/Colorize_image.png "Colorize_image.png")
+![](./images/Colorize image.png "Colorize_image.png")
 
 *21st October 2008*
 Added an 'adjust image hue' function to the 'image processing' component, although it needs a little bit of refinement.
@@ -301,7 +301,7 @@ Fixed a bug with the edge enhancement routine that would leave unwanted borders 
 *2nd July 2008*
 Added edge enhancement routines to the 'image processing' component. As an example of this new feature take the following images:
 
-![](./images/MrBumpy.jpg "fig:MrBumpy.jpg") ![](./images/MrBumpy1.png "fig:MrBumpy1.png") ![](./images/MrBumpy2.png "fig:MrBumpy2.png")
+![](./images/MrBumpy.jpg "fig:MrBumpy.jpg") ![](MrBumpy1.png "fig:MrBumpy1.png") ![](MrBumpy2.png "fig:MrBumpy2.png")
 
 The image on the left is the original image, with the one in the middle being the image converted to Mode 4 without edge enhancement and the one on the right with edge enhancement. There is still some fine-tuning of the algorithm to be done and it still needs to be optimised.
 
@@ -326,9 +326,9 @@ Fixed a bug in the 'fast image' component that caused image corruption on Window
 *26th June 2008*
 Added double height text functionality to the 'import teletext' component, made a number of optimisations and fixed a few bugs. There are two modes for the import teletext function which are low resolution and high resolution. An example of the import teletext function in both modes is below:
 
-![](./images/zoth_small.png "zoth_small.png")
+![](./images/zoth small.png "zoth_small.png")
 
-![](./images/zoth_big.png "zoth_big.png")
+![](./images/zoth big.png "zoth_big.png")
 
 *25th June 2008*
 Completed rewriting the 'import teletext' component for better consistency and easier maintainability. It is still missing some functionality however.
@@ -342,7 +342,7 @@ Fixed a small bug in the new dithering algorithm when used with the Atkinson dit
 *20th June 2008*
 The dithering algorithm has been updated to produce greatly improved images, especially at the higher dithering strengths. As an example the picture of the baboon below in the middle is the original image with the one on the left being the original dithering algorithm and the one on the right being the new algorithm.
 
-![](./images/Mandrill_old_dither.png "fig:Mandrill_old_dither.png") ![](./images/Mandrill.png "fig:Mandrill.png") ![](./images/Mandrill_new_dither.png "fig:Mandrill_new_dither.png")
+![](./images/Mandrill old dither.png "fig:Mandrill old dither.png") ![](Mandrill.png "fig:Mandrill.png") ![](Mandrill new dither.png "fig:Mandrill_new_dither.png")
 
 As you can see the image produced by the new algorithm is much more faithful to the original with the original algorithm producing a more "washed out" effect. The dithering settings used in both cases for these were Stucki at 100% dither strength with serpentine dithering on. The output image settings were set to Mode 1 using black, red, green and cyan.
 
@@ -359,4 +359,4 @@ The program is currently being rewritten almost from the ground up to make the c
 
 Added a new option to convert images to a colourised 'greyscale' allowing greyscale images to be displayed on black and white displays, an example of which is below. The image on the left is the colourised 'greyscale' image and the image on the right is how it would appear on a black and white display.
 
-![](./images/Col_gs1.png "fig:Col_gs1.png") ![](./images/Col_gs2.png "fig:Col_gs2.png")
+![](./images/Col gs1.png "fig:Col gs1.png") ![](Col gs2.png "fig:Col_gs2.png")

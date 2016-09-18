@@ -787,11 +787,11 @@ If you visualize the directions from the stepsize matrix, you'll get this diagra
 
 ### Screenshots
 
-{| align=left |- |![Galaforce Intro screenshot](./images/Galaforce_Intro.PNG "fig:Galaforce Intro screenshot")
+{| align=left |- |![Galaforce Intro screenshot](./images/Galaforce Intro.PNG "fig:Galaforce Intro screenshot")
 ***Galaforce* Intro screenshot**
-*Posted: 16:22, 17 Aug 2011* |![Galaforce Highscore screenshot](./images/Galaforce_Score.PNG "fig:Galaforce Highscore screenshot")
+*Posted: 16:22, 17 Aug 2011* |![Galaforce Highscore screenshot](./images/Galaforce Score.PNG "fig:Galaforce Highscore screenshot")
 ***Galaforce* High Score screenshot**
-*Posted: 16:22, 17 Aug 2011* |![Galaforce Gamestart screenshot](./images/Galaforce_Gamestart.PNG "fig:Galaforce Gamestart screenshot")
+*Posted: 16:22, 17 Aug 2011* |![Galaforce Gamestart screenshot](./images/Galaforce Gamestart.PNG "fig:Galaforce Gamestart screenshot")
 ***Galaforce* Gamestart screenshot**
 *Posted: 15:51, 03 Sep 2011* | |}
 

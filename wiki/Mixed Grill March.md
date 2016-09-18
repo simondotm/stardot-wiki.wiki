@@ -9,7 +9,7 @@ Mixed Grill March by Jools Henn
 
 Markie is in the pub at Retrovision, about to tuck into the pub's last mixed grill. When comic book supervillain Mixed Grill Man (aka Bane) realises that the pub has no more mixed grills left, he is distraught! In a fit of desperation he steals Markie's mixed grill, and makes a run for it!
 
-![](./images/DSC_1436_fwb.jpg "DSC_1436_fwb.jpg")
+![](./images/DSC 1436 fwb.jpg "DSC_1436_fwb.jpg")
 
 You play the role of Markie and have to chase him and get your mixed grill back!
 
@@ -41,16 +41,16 @@ The result is a BBC Micro homage to Namco Bandai Games' eccentric WiiWare title 
 
 ##### Downloads
 
-[Mixed Grill March v1.01 disc version (.ssd)](./images/MixedGrillMarch_v1.01-ssd.zip "wikilink") - Zipped BBC Micro .ssd Acorn DFS disc image
-[Mixed Grill March v1.01 tape version (.uef)](./images/MixedGrillMarch_v1.01-uef.zip "wikilink") - Zipped BBC Micro .uef cassette tape image
+[Mixed Grill March v1.01 disc version (.ssd)](./images/MixedGrillMarch v1.01-ssd.zip "wikilink") - Zipped BBC Micro .ssd Acorn DFS disc image
+[Mixed Grill March v1.01 tape version (.uef)](./images/MixedGrillMarch v1.01-uef.zip "wikilink") - Zipped BBC Micro .uef cassette tape image
 
 ...and as a special treat...
 
-[Mixed Grill March v1.01 tape version (.wav)](./images/MixedGrillMarch_v1.01_turboload-wav.zip "wikilink") - Zipped BBC Micro .wav cassette tape image
+[Mixed Grill March v1.01 tape version (.wav)](./images/MixedGrillMarch v1.01 turboload-wav.zip "wikilink") - Zipped BBC Micro .wav cassette tape image
 
 Not a FreeUEF version, this was recorded from a real Beeb :) - with the inter-block gaps reduced in an audio editor afterwards for faster loading (less than two minutes!)
 
-[Mixed Grill March v1.01 GPL'd source code](./images/MixedGrillMarch_v1.01_source.zip "wikilink")
+[Mixed Grill March v1.01 GPL'd source code](./images/MixedGrillMarch v1.01 source.zip "wikilink")
 
 *Older releases*
 [Mixed Grill March 0.9 demo](http://www.retrosoftware.co.uk/forum/download/file.php?id=570)

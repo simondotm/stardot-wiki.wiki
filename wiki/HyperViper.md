@@ -24,14 +24,14 @@ Read more about Kenton's latest mobile projects for Android mobile phones at [Li
 
 ##### Downloads
 
-[*Hyper Viper* 1.1 DFS disc version](./images/HyperViper1.1_DFS.zip "wikilink")
-[*Hyper Viper* 1.1 ADFS disc version](./images/HyperViper1.1_ADFS.zip "wikilink")
-[*Hyper Viper* 1.1 tape version](./images/HyperViper1.1_Tape.zip "wikilink")
-[*Hyper Viper* 1.1 source code](./images/HyperViper1.1_Source.zip "wikilink")
+[*Hyper Viper* 1.1 DFS disc version](./images/HyperViper1.1 DFS.zip "wikilink")
+[*Hyper Viper* 1.1 ADFS disc version](./images/HyperViper1.1 ADFS.zip "wikilink")
+[*Hyper Viper* 1.1 tape version](./images/HyperViper1.1 Tape.zip "wikilink")
+[*Hyper Viper* 1.1 source code](./images/HyperViper1.1 Source.zip "wikilink")
 
 ###### Archived versions
 
-*Hyper Viper* 1.0 ([DFS](./images/HyperViper1.0_DFS.zip "wikilink")/[ADFS](./images/HyperViper1.0_ADFS.zip "wikilink")/[tape](./images/HyperViper1.0_Tape.zip "wikilink")/[source code](./images/HyperViper1.0_Source.zip "wikilink"))
+*Hyper Viper* 1.0 ([DFS](./images/HyperViper1.0 DFS.zip "wikilink")/[ADFS](HyperViper1.0 ADFS.zip "wikilink")/[tape](HyperViper1.0 Tape.zip "wikilink")/[source code](HyperViper1.0 Source.zip "wikilink"))
 
 ##### Port Details
 
@@ -122,7 +122,7 @@ With the complete source code available for this game, any of you talented coder
 
 ##### Downloads
 
-[`Hyper` `Viper` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](./images/Atom_Hyper_Viper.zip "wikilink")
+[`Hyper` `Viper` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](./images/Atom Hyper Viper.zip "wikilink")
 
 ##### Port Details
 

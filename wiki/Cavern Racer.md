@@ -21,7 +21,7 @@ Similar to 1983's Bally Midway classic *[Spy Hunter](http://www.arcade-museum.co
 
 ##### Downloads
 
-[Cavern Racer v0.1 Tech Demo disc version (.ssd)](./images/CavernRacer_v0.1_tech_demo.zip "wikilink")
+[Cavern Racer v0.1 Tech Demo disc version (.ssd)](./images/CavernRacer v0.1 tech demo.zip "wikilink")
 
 A quick tech demo for the BBC Micro. Full Mode 4 software scrolling - running at a pretty much rock-solid 50 frames per second. It's interactive, too - you can change the speed with the Z and X keys. You start to get some graphical glitches if you really increase it to breakneck speeds, that's just because the Beeb is having trouble "racing the beam" down the screen when drawing it :)
 

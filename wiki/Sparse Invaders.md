@@ -46,8 +46,8 @@ I'm sort of pleased with the bases, I wasn't sure how they would turn out as I a
 
 Latest release: *15 Mar 2012 - Download - Full version, fixed remaining bugs*
 
-[Sparse Invaders v1.1](./images/SparseInvaders_1_1.zip "wikilink")
-[Sparse Invaders v1.1 source code](./images/SparseInvaders_1_1_source.zip "wikilink")
+[Sparse Invaders v1.1](./images/SparseInvaders 1 1.zip "wikilink")
+[Sparse Invaders v1.1 source code](./images/SparseInvaders 1 1 source.zip "wikilink")
 
 ### Older Playable Demos
 
@@ -58,7 +58,7 @@ The following is left in to show development of the game.
 Supplied as BBC Micro Model B SSD disc images, they will autoboot and run...
 *24 Dec 2009 - Download - Full version, lots of bug fixes*
 [Sparse Invaders v1.0\_2412](http://www.retrosoftware.co.uk/forum/download/file.php?id=330)
-[Sparse Invaders v1.0\_2412 source code](./images/SparseInvaders_1_0_2412_source.zip "wikilink")
+[Sparse Invaders v1.0\_2412 source code](./images/SparseInvaders 1 0 2412 source.zip "wikilink")
 
 -   Fixed sound issue
 -   Fixed slow-down issue
@@ -74,7 +74,7 @@ Supplied as BBC Micro Model B SSD disc images, they will autoboot and run...
 -   Known issue: Invader explosions no longer appear
 
 *3 Nov 2009 - Download - Initial feature-complete release, sound included*
-[Sparse Invaders v1.0](./images/SparseInvaders_1_0.zip "wikilink")
+[Sparse Invaders v1.0](./images/SparseInvaders 1 0.zip "wikilink")
 Full, working version with sound.
 
 *09 May 2009 - Beta Download with Pitfall Jones' modification - Added sounds*
