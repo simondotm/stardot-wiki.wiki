@@ -1,0 +1,89 @@
+= The Krystal Connection by Stephen Smith =
+
+
+===Licence===
+
+Non-Profit Commercial
+
+
+===Introduction===
+
+Back in 1985/86, Stephen Smith came very close to completing a platform game for the BBC Micro called "The Krystal Connection", which was due to be published by Melbourne House (Stephen still has the original contract and correspondence between himself and Alfred Milgrom).
+
+Stephen forwarded the latest version of the game to Retro Software and, despite the lack of source code, we have been able to address the remaining issues (e.g. implementation of a working password/level skip system, Master compatibility, plus various other fixes and cosmetic changes).
+
+We have also been able to add custom cover art and loading screen, thanks to the talented [http://www.kecskebak.co.uk Kecske Bak] (Dave Jeffery).
+
+The game is 100% machine code, features in-game music and uses hi-resolution Mode 1 graphics. 
+
+It was released by Retro Software at [http://www.acornworld.co.uk Acorn World 2009] on September 12th 2009 in Huddersfield, and is now available for purchase online.
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=33 Discuss The Krystal Connection]
+
+
+===Ordering The Krystal Connection===
+
+The Krystal Connection is a blue label Retro Software title.
+
+Formats, price and ordering details are available on the [[Prices|Pricing Structure]] page.
+
+''Note: the emulator CD-ROMs are not yet available but, until they are, anyone ordering one of the other physical releases can request an emulator image to be emailed to them, when placing their order''
+
+
+===Storyline===
+
+The POWER KRYSTAL that generates oxygen on Mars has been stolen by the evil COMMODIUS.
+
+It has been traced to an archaeological site on Earth that is guarded by PINCER ROBOTS which can be temporarily caged by dropping your trap.
+
+You must retreive the Krystal otherwise your planet is doomed!
+
+COLLECTING BONES, POTS AND SKULLS WILL EARN YOU TEN POINTS EACH.
+
+
+===Keys===
+
+Z - Left<br>
+X - Right<br>
+<nowiki>:</nowiki> - Up<br>
+? - Down<br>
+RETURN - Drop Trap<br>
+Q/S - Sound Off/On<br>
+ESCAPE - Quit Game
+
+
+===Credits===
+
+Programming: Stephen Smith<br>
+Cover Art/Loading Screen: [http://kecskebak.blogspot.com Kecske Bak] (Dave Jeffery)<br>
+Release Preparation: [http://www.tommowalker.co.uk Tom Walker] & Bill Carr
+
+
+===Sample Screenshots===
+{|
+|-
+|[[Image:TheKrystalConnection_Screenshot1.png|375px|'''The Krystal Connection In-Game Screenshot'''<br>''Posted: Thu June 25, 2009 17:55'']]<br>'''The Krystal Connection In-Game Screenshot'''<br>''Posted: Thu June 25, 2009 17:55''
+|[[Image:TheKrystalConnection_Screenshot2.png|375px|'''The Krystal Connection In-Game Screenshot'''<br>''Posted: Thu June 25, 2009 17:55'']]<br>'''The Krystal Connection In-Game Screenshot'''<br>''Posted: Thu June 25, 2009 17:55''
+|}
+
+<br clear="all" />
+
+
+===Packaging===
+{| align=left
+|-
+|[[Image:KrystalConnection_BBC_Tape_Picture1.jpg|375px|'''Inlay for BBC Micro Cassette (front)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for BBC Micro Cassette version (front)'''<br>''Posted: Sep 20, 2009''
+|[[Image:KrystalConnection_BBC_Tape_Picture2.jpg|375px|'''Inlay for BBC Micro Cassette (back)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for BBC Micro Cassette version (back)'''<br>''Posted: Sep 20, 2009''
+|-
+|[[Image:KrystalConnection_BBC_Tape_Picture3.jpg|375px|'''Media for BBC Micro Cassette version'''<br>''Posted: Sep 20, 2009'']]<br>'''Media for BBC Micro Cassette version'''<br>''Posted: Sep 20, 2009''
+|[[Image:KrystalConnection_BBC_Disc_525_Picture1.jpg|375px|'''Inlay for BBC Micro 5.25" Disc version (front)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for BBC Micro 5.25" Disc version (front)'''<br>''Posted: Sep 20, 2009''
+|-
+|[[Image:KrystalConnection_BBC_Disc_525_Picture2.jpg|375px|'''Inlay for BBC Micro 5.25" Disc version (back)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for BBC Micro 5.25" Disc version (back)'''<br>''Posted: Sep 20, 2009''
+|[[Image:KrystalConnection_BBC_Disc_525_Picture3.jpg|375px|'''Media for BBC Micro 5.25" Disc version'''<br>''Posted: Sep 20, 2009'']]<br>'''Media for BBC Micro 5.25" Disc version'''<br>''Posted: Sep 20, 2009''
+|-
+|[[Image:KrystalConnection_MasterCompact_Picture1.jpg|375px|'''Inlay for Master Compact 3.5" Disc version (front)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for Master Compact 3.5" Disc version (front)'''<br>''Posted: Sep 20, 2009''
+|[[Image:KrystalConnection_MasterCompact_Picture2.jpg|375px|'''Inlay for Master Compact 3.5" Disc version (back)'''<br>''Posted: Sep 20, 2009'']]<br>'''Inlay for Master Compact 3.5" Disc version (back)'''<br>''Posted: Sep 20, 2009''
+|-
+|[[Image:KrystalConnection_MasterCompact_Picture3.jpg|375px|'''Media for Master Compact 3.5" Disc version'''<br>''Posted: Sep 20, 2009'']]<br>'''Media for Master Compact 3.5" Disc version'''<br>''Posted: Sep 20, 2009''
+|}
+<br clear="all" />

@@ -1,0 +1,68 @@
+=Examples of writing up mono-spaced and pre-formatted text on the wiki=
+
+
+===<nowiki>Using the <code> tag, &amp;nbsp; and <br/> tags</nowiki>===
+
+Surround the text with <nowiki><code></nowiki> or <nowiki><tt></nowiki> tags (they're synonymous), use HTML line breaks <nowiki><br/></nowiki> at the end of lines, and use the HTML code for a non-breaking space &amp;nbsp; to represent spaces.  Both wikitext markup (e.g. apostrophes used for italics/bold) and special HTML characters, like &amp;gt; are interpreted.  Recommended for true mono-space requirements.
+
+''Please remember that, as wikitext will still be interpreted within the <nowiki><code></nowiki> tag, you should check the page output carefully to ensure that nothing has been unintentionally interpreted by the wiki.  If anything has, you should surround the appropriate text with a <nowiki><nowiki></nowiki> tag.''
+
+<span style="font-variant:small-caps">Wikitext code:</span>
+
+<code>
+<nowiki><code></nowiki><br/>
+<nowiki><span style="color:#008000">\ Simple example illustrating use of monospacing</span><br/></nowiki><br/>
+<nowiki>lll ; &amp;nbsp;&amp;nbsp;&amp;nbsp; an ''italic'' comment &amp;gt; by <span style="color:#0000C0">Blue Person</span><br/></nowiki><br/>
+<nowiki>AAA ; &amp;nbsp;&amp;nbsp;&amp;nbsp; followed by a '''bold''' comment &amp;gt; by <span style="color:#C00000">Red Person</span></nowiki><br/>
+<nowiki></code></nowiki>
+</code>
+
+<span style="font-variant:small-caps">Output:</span>
+
+<code>
+<span style="color:#008000">\ Simple example illustrating use of monospacing</span><br/>
+lll ; &nbsp;&nbsp;&nbsp; an ''italic'' comment &gt; by <span style="color:#0000C0">Blue Person</span><br/>
+AAA ; &nbsp;&nbsp;&nbsp; followed by a '''bold''' comment &gt; by <span style="color:#C00000">Red Person</span>
+</code>
+
+
+===Using a single space to start each line===
+
+Use a single space at the start of each line, to pre-format the text, in a separate box.  Both wikitext markup (e.g. apostrophes used for italics/bold) and special HTML characters, like &amp;gt; are interpreted.  Not true mono-spacing.
+
+<span style="font-variant:small-caps">Wikitext code:</span>
+
+<code>
+&nbsp;<nowiki><span style="color:#008000">\ Simple example illustrating use of a single space at the start of lines</span></nowiki><br/>
+&nbsp;lll ; &nbsp;&nbsp;&nbsp; an <nowiki>''italic'' comment &amp;gt; by <span style="color:#0000C0">Blue Person</span></nowiki><br/>
+&nbsp;AAA ; &nbsp;&nbsp;&nbsp; followed by a <nowiki>'''bold''' comment &amp;gt; by <span style="color:#C00000">Red Person</span></nowiki><br/>
+</code>
+
+<span style="font-variant:small-caps">Output:</span>
+
+ <span style="color:#008000">\ Simple example illustrating use of a single space at the start of lines</span>
+ lll ;     an ''italic'' comment &gt; by <span style="color:#0000C0">Blue Person</span>
+ AAA ;     followed by a '''bold''' comment &gt; by <span style="color:#C00000">Red Person</span>
+
+
+===<nowiki>Using the <pre> tag</nowiki>===
+
+Similar output to using a single space at the start of each line, use the <nowiki><pre></nowiki> tag to surround a block of text you want pre-formatted, in a separate box but, unlike using a single-space at the start of each line, wikitext markup (e.g. apostrophes used for italics/bold or span colouring) is '''not''' interpreted.  Special HTML characters, like &amp;gt; are still interpreted, however.  Not true mono-spacing.
+
+<span style="font-variant:small-caps">Wikitext code:</span>
+
+<code>
+<nowiki><pre></nowiki><br/>
+<nowiki><span style="color:#008000">\ Simple example illustrating use of pre-formatted text</span></nowiki><br/>
+lll ; &nbsp;&nbsp;&nbsp; an <nowiki>''italic'' comment &amp;gt; by <span style="color:#0000C0">Blue Person</span></nowiki><br/>
+AAA ; &nbsp;&nbsp;&nbsp; followed by a <nowiki>'''bold''' comment &amp;gt; by <span style="color:#C00000">Red Person</span></nowiki><br/>
+<nowiki></pre></nowiki>
+</code>
+
+<span style="font-variant:small-caps">Output:</span>
+
+<pre>
+<span style="color:#008000">\ Simple example illustrating use of pre-formatted text</span>
+lll ;     an ''italic'' comment &gt; by <span style="color:#0000C0">Blue Person</span>
+AAA ;     followed by a '''bold''' comment &gt; by <span style="color:#C00000">Red Person</span>
+</pre>

@@ -1,0 +1,53 @@
+= Retro Software Pricing Structure =
+
+Titles released in the '''Blue Label''' range:<br>
+''[[Zap|Zap!]]'' by Jamie Woodhouse<br/>
+''[[The Krystal Connection]]'' by Stephen Smith
+
+Titles released in the '''White Label''' range:<br>
+''[[Repton: The Lost Realms]]'' by Paras Sidapara & Tom Walker<br/>
+[[Mountain Panic]] by Dave Footitt
+
+<br />
+
+{| class="wikitable" style="margin: 1em auto 1em auto" cellspacing="10"
+|+ '''BBC Micro / Electron Pricing Structure'''
+!  !! align="center" | BLUE LABEL !! align="center" | WHITE LABEL
+|-
+! Format !! align="left" | Price !! align="center" | Price
+|-
+| Cassette ||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £2 ||width="50%"| .95
+|}
+||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £4 ||width="50%"| .95
+|}
+|-
+| 5.25" DFS Disc ||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £4 ||width="50%"| .95
+|}
+||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £6 ||width="50%"| .95
+|}
+|-
+| 3.5" ADFS Disc ||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £4 ||width="50%"| .95
+|}
+||
+{|cellpadding="0" cellspacing="0" width="100%"
+|align="right" width="50%"| £6 ||width="50%"| .95
+|}
+|-
+|-
+|colspan="5" | ''An equivalent emulator image may be requested with each order, free of charge.''<br/><br/>
+|-
+| colspan="2" align="right" | UK postage & packing <br/>European postage & packing <br/>ROW postage & packing <br/>||colspan="3" |= £2.50 first item + &nbsp;&nbsp;&nbsp;50p each additional<br/>= £3.50 first item + &nbsp;&nbsp;&nbsp;75p each additional<br/>= £4.50 first item + £1.00 each additional
+|}
+
+Periodically, batches of our releases are made [http://shop.ebay.co.uk/merchant/dllm available] by eBay.  Please [[ContactAndPress|email]] us if you would like to place an order directly.
+<br/>

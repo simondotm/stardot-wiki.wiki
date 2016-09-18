@@ -1,0 +1,130 @@
+= Mountain Panic by Dave Footitt with artists Roger Coe and Chris Hogg =
+
+===Licence===
+
+Non-Profit Commercial
+
+<center>[[Image:MountainPanicCoverArt.jpg]]</center>
+
+
+===Introduction===
+
+[[Image:panicsmcov.png|right]]In 1931, horror and sci-fi author H.P. Lovecraft completed his novella ''[http://en.wikipedia.org/wiki/Mountains_of_madness At the Mountains of Madness]'' which went on to become one of his most influential tales, and has excited and disturbed readers in the decades since. 77 years later, and one of ''Retro Software''<nowiki>'</nowiki>s first BBC Micro projects was revealed - a wholly original 8-bit side-on arcade adventure inspired by Lovecraft's story, entitled ''Mountain Panic''. After a mammoth five years of development and rare glimpses at retro computing shows around the country, ''Mountain Panic'' was finally launched on 5.25" DFS disc and emulator image at the ''[http://www.playexpo.net/ Play Expo]'' 2013 event in Manchester.
+
+This eagerly-awaited adventure set in the early 1930s sees you cast as Bill, an intrepid Antarctic explorer who awakens to discover his expedition teammates missing after a violent storm, requiring you to venture out into the blinding snow to discover what has become of them ... Left with only a scrap from a colleague's notebook which mentions four pieces of a mysterious broken sign, Bill must navigate many treacherous caverns to escape.
+
+With a rich set of screens to explore, there are eerie creatures to avoid and plenty of objects to discover and make use of, such as a rope which can be used to further progress through otherwise inaccessible locations. Mountain Panic features some of the most intricate gameplay graphics ever seen on the platform, created by a modern team of professional artists from ''[http://www.papasgong.com/ Papa's Gong]'', alongside a specially commissioned cover art and loading screen.
+
+''Read more about [http://www.papasgong.com/more/ ''Mountain Panic'' at the ''Papa's Gong'' website].''
+
+====Features====
+
+* Mode 2, full, rich, colour graphics
+* Multiple screens to explore
+* Adventurer can fire and climb his rope to reach higher platforms
+* Items to use along the way
+* HP meter depicts player's health
+* Enemies include penguins, elder things and the shoggoth
+* Nice loading screen and cover art!
+
+====Ordering ''Mountain Panic''====
+
+''Mountain Panic'' is a white label ''Retro Software'' title.
+
+Formats, price and ordering details are available on the [[Prices|Pricing Structure]] page.
+
+''Note: anyone ordering any of the physical releases can request an emulator image to be emailed to them, when placing their order''
+
+'''<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [[ContactAndPress|on request]]</span>'''
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=34 Discuss Mountain Panic]<br>
+
+
+===Platforms===
+<br/>
+
+
+====BBC Micro====
+'''''Original by [http://www.papasgong.com Papa's Gong]'''''<br>
+Programmer: Dave Footitt<br>
+Artists: Roger Coe and Chris Hogg
+
+=====Downloads=====
+
+[[Media:Mountainpanicdemo1.zip‎|Mountain Panic early work-in-progress Demo #1 - .ssd Acorn DFS disc image]] - 2009-09-18<br>
+[[Media:Mountainpanicdemo2.zip‎|Mountain Panic early work-in-progress Demo #2 - .ssd Acorn DFS disc image]] - 2009-09-18
+
+=====Development Environment=====
+
+Mountain Panic is developed in 6502, using BeebAsm and Emacs.  The graphics are created in Photoshop then run through an exporter written in C# which converts them to a format the game understands.  It is tested on real hardware via the RetroClinic DataCentre, and the title page is converted using Francis' BBC Image Converter.
+
+=====Screenshots=====
+
+{| align=left
+|-
+|[[Image:MountainPanicRSLoadingScreen.png|375px|'''RS loading screen '''<br>''Posted: 2013-10-27'']]&nbsp;&nbsp;&nbsp;<br>'''RS loading screen '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanicPapasGongLoadingScreen.png|375px|'''Papas Gong loading screen '''<br>''Posted: 2013-10-27'']]<br>'''Papas Gong loading screen '''<br>''Posted: 2013-10-27''<br>
+|-
+|[[Image:MountainPanicLoadingScreen.png|375px|'''Mountain Panic loading screen '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic loading screen '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanicCredits.png|375px|'''Mountain Panic credits '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic credits screen '''<br>''Posted: 2013-10-27''<br>
+|-
+|[[Image:MountainPanicTitleScreen.png|375px|'''Mountain Panic title screen '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic title screen '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanicInGame1.png|375px|'''A Strange Cave '''<br>''Posted: 2013-10-27'']]<br>'''A Strange Cave '''<br>''Posted: 2013-10-27''<br>
+|-
+|[[Image:MountainPanicInGame2.png|375px|'''In The Cave '''<br>''Posted: 2013-10-27'']]<br>'''In The Cave '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanicInGame3.png|375px|'''The West Tower '''<br>''Posted: 2013-10-27'']]<br>'''The West Tower '''<br>''Posted: 2013-10-27''<br>
+|-
+|[[Image:MountainPanicEurogamerExpo2013.jpg|375px|'''Mountain Panic preview at Eurogamer Expo 2013 in Sept '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic preview at Eurogamer Expo 2013 in Sept '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanicPlayExpo2013.jpg|375px|'''Programmer Dave Footitt at the Play Expo launch in Oct '''<br>''Posted: 2013-10-27'']]<br>'''Programmer Dave Footitt at the Play Expo launch in Oct '''<br>''Posted: 2013-10-27''<br>
+|-
+|[[Image:PanicTitle.png|375px|'''MP early preview: The familiar starting screen. '''<br>''Posted: Aug 05, 2009'']]<br>'''MP early preview: The familiar starting screen '''<br>''Posted: Aug 05, 2009''
+|[[Image:PanicCaveMouth.png|375px|'''MP early preview: Entrance to the caves. '''<br>''Posted: Aug 05, 2009'']]<br>'''MP early preview: Entrance to the caves'''<br>''Posted: Aug 05, 2009''
+|-
+|[[Image:PanicStrangeCave.png|375px|'''MP early preview: Avoiding a snowball! '''<br>''Posted: Aug 05, 2009'']]<br>'''MP early preview: Avoiding a snowball!'''<br>''Posted: Aug 05, 2009''<br>
+|[[Image:PanicEastTower.png|375px|'''MP early preview: On the way to the East Tower. '''<br>''Posted: Aug 05, 2009'']]<br>'''MP early preview: On the way to the East Tower'''<br>''Posted: Aug 05, 2009''<br>
+|-valign="bottom"
+|[[Image:MountainPanicDemo1LoadingScreen.png|375px|'''Mountain Panic Demo #1 loading screen '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic Demo #1 loading screen '''<br>''Posted: 2013-10-27''<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Image:MountainPanicDemo1LoseYourSanity.png|299px|'''Mountain Panic Demo #1 lose your sanity '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic Demo #1 lose your sanity end screen '''<br>''Posted: 2013-10-27''<br>
+|}
+<br clear="all" />
+
+=====Videos=====
+
+{|
+|-valign="top"
+|{{#ev:youtube|1fYjYsTnoXk}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Mountain Panic Preview'''<br>Trailer for ''Retro Software'' and ''Papa's Gong''<nowiki>'</nowiki>s 8-bit winter blockbuster!<br>''Posted: 2013-05-02''
+|{{#ev:youtube|g7jBEU7CvL4}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Mountain Panic BBC B'''<br>early preview video<br>''Posted: 2010-08-02''
+|}
+
+=====Poster Artwork=====
+
+{| align=left
+|-
+|[[Image:MountainPanic_PosterArtwork.jpg|375px|'''Mountain Panic extended poster artwork '''<br>''Posted: 2013-10-27'']]&nbsp;&nbsp;&nbsp;<br>'''Mountain Panic extended poster artwork '''<br>''Posted: 2013-10-27''<br>
+|[[Image:MountainPanic_PaintedOut.jpg|375px|'''Mountain Panic poster artwork extended/no lettering '''<br>''Posted: 2013-10-27'']]<br>'''Mountain Panic extended poster artwork, no lettering '''<br>''Posted: 2013-10-27''<br>
+|}
+<br clear="all" />
+
+You can find out more about our own Dave J / Kecske Bak's conversion of the ''Mountain Panic'' cover art into the A2 poster displayed at ''Byte Back'' 2009 and the even more massive 3m x 2m artwork used in the Retro Arcade at ''Eurogamer Expo 2013'' (see photo above) [http://kecskebak.blogspot.co.uk/2009/09/mountain-panic-poster.html here].
+
+=====Packaging=====
+
+{| align=left
+|- valign="bottom"
+|[[Image:MountainPanic_BBC_Disc_525_1-Front.png|375px|'''Inlay for BBC Micro 5.25" Disc version (front)'''<br>''Posted: 2013-10-27'']]&nbsp;&nbsp;&nbsp;<br>'''Inlay for BBC Micro 5.25" Disc version (front)'''<br>''Posted: 2013-10-27''
+|<br>[[Image:MountainPanicRoughCoverInitialSketch.png|375px|'''Mountain Panic rough cover initial sketch by Chris Hogg '''<br>''Posted: 2013-10-28'']]<br>'''Mountain Panic rough cover initial sketch by Chris Hogg '''<br>''Posted: 2013-10-28''
+|- valign="bottom"
+|[[Image:MountainPanic_BBC_Disc_525_2-Back.png|375px|'''Inlay for BBC Micro 5.25" Disc version (back)'''<br>''Posted: 2013-10-27'']]<br>'''Inlay for BBC Micro 5.25" Disc version (back)'''<br>''Posted: 2013-10-27''
+|[[Image:MountainPanic_BBC_Disc_525_3-Disc.png|375px|'''Media for BBC Micro 5.25" Disc version'''<br>''Posted: 2013-10-27'']]<br>'''Media for BBC Micro 5.25" Disc version'''<br>''Posted: 2013-10-27''
+|}
+<br clear="all" />
+
+=====Reviews=====
+
+{|
+|-valign="top"
+|{{#ev:youtube|TT1dBmnUN0Q}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''MOUNTAIN PANIC REVIEW - RETRO SOFTWARE - TBR SEPT'''<br>Dave Edwards' AcornElectronTV video review of ''Mountain Panic''<br>''Posted: 2013-06-29''
+|{{#ev:youtube|hlOkaO0jdvg}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Homebrew RGVX Attempts : Mountain Panic, BBC Micro (Retro S'''<br>RetroGamerVX's independent video review of ''Mountain Panic''<br>''Posted: 2013-10-26''
+|}
+
+'''''2013-06-29: Dave Edwards' ''Acorn Electron World'' [http://www.acornelectron.co.uk/eug/revs/retrosoftware/Mountain_Panic_000.html BBC Micro 5.25" DFS disc review]'''''

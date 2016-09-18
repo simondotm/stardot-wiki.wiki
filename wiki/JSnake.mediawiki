@@ -1,0 +1,49 @@
+= JSnake by jbnbeeb =
+
+[[Image:Lsfinal2wiki.JPG|350px]]
+
+===Licence===
+
+[http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3]
+
+===Introduction===
+
+A proficient BASIC programmer from an early age, the author of ''JSnake'' has been inspired to give assembly language programming a go to create a "homebrew" game after getting into retro computing over the last couple of years.
+
+''JSnake'' is a simple Snake clone chosen as a good first project as it is one of the easiest games to code, rather than going for something too ambitious for an assembler beginner.  ''JSnake'' is intended to start off as a very simple game, and be expanded as the author learns.
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=94 Discuss JSnake]
+
+Click [[JSnakeDevDiary|here]] for a  [[JSnakeDevDiary|Development Diary]] recording the details of the game's development by the author.
+
+
+===Platforms===
+
+=====BBC B, B+, Master 128=====
+
+
+
+
+===Downloads===
+v1.03 Uploaded 22/08/14 : Fixed high score table and collision detection bugs <br>
+[http://retrosoftware.co.uk/wiki/images/0/01/Jsnake103.zip JSnake v1.03 ssd file]<br>
+[http://retrosoftware.co.uk/wiki/images/5/5a/Jsnake_sourcefiles.zip JSnake v1.03 source files] <br>
+
+
+=====Videos=====
+{|
+|-valign="top"
+|{{#ev:youtube|NqqqVCGdnlQ}}&nbsp;&nbsp;&nbsp;<br clear="all" />'''JSnake WIP'''<br />''Posted: April 28, 2012''<br /><br />
+|-
+|}
+
+
+
+=====Screenshots=====
+
+{| align=left
+|-
+|[[Image:Jsnake102 ingame.png|JSnake in-game screenshot|350px]]<br>'''''JSnake'' in-game screenshot'''<br>
+|[[Image:Jsnake102 hiscore.png|JSnake high score table screenshot|350px]]<br>'''''JSnake'' high score table screenshot'''<br>
+|}
+<br clear="all" />

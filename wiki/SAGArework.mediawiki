@@ -1,0 +1,52 @@
+= SAGA Adventure Engine Graphical Rework by tautology =
+
+
+===Licence===
+
+[http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]
+
+
+===Introduction===
+
+This project is a re-implementation of the engine for the ''[http://www.msadams.com/ Scott Adams]'' and ''Mysterious Adventures'' games, with the addition of the location graphics that were included with ports on other platforms.  Even though the BBC Micro was short of memory and only had a limited colour palette it should still be possible to supply some graphics; even mode 7 ones!
+
+The target platform is to run the games with the new engine on an unexpanded BBC Micro Model B with standard PAGE &1900 DFS to allow full saving. 
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=83 Discuss SAGA Adventure Engine Graphical Rework]<br />
+
+
+===Platforms===
+<br/>
+
+
+====BBC Micro====
+'''''Original by tautology'''''
+
+=====Downloads=====
+
+''[[Media:Lone_Survivor.zip|Lone Survivor]] SAGA rework beta'' - 14 Feb 2011<br>
+.ssd containing the data file ($.LS) and the reworked engine ($.ENGINE), plus the raw .dat file if you want to play it with ScottFree.
+
+''[[Media:Saga.zip|10 Little Indians, Perseus and Andromeda and Waxworks]] Master 128-only SAGA rework alpha'' - 08 Jun 2011<br>
+.ssd containing the game data file (G.FILE) and the line drawn graphics (L.FILE).  Warning: here be bugs!  To run a game, do:
+<pre>
+*LOAD G.FILE
+*LOAD L.FILE
+*ENGINE
+</pre>
+
+The development version of the SAGA rework engine is soon to be available from the RS Mercurial repository.  You will be able to download it with a Mercurial client from the read-only repository:
+
+http://www.retrosoftware.co.uk/hg/sagarework
+
+=====BBC Micro Development Diary=====
+
+A [[SAGADiary|Development Diary]] recording the details of the game's development by the author.
+
+=====Screenshots=====
+
+{| align=left
+|-
+|[[Image:sagagraphics.png|SAGA Adventure Engine Graphical Rework screenshot, Posted: Feb 20, 2011]]<br>'''SAGA Adventure Engine Graphical Rework screenshot'''<br>''Posted: Feb 20, 2011''
+|}
+<br clear="all" />

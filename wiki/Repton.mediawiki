@@ -1,0 +1,99 @@
+= Repton by Tim Tyler & Kees van Oss =
+
+
+===Licence===
+
+Freeware (source code included)
+
+''BBC Micro / Electron Repton &copy; 1985 Superior Software / Tim Tyler''<br/>
+''Acorn Atom Repton by Kees van Oss, 2013''
+
+
+===Introduction===
+
+''Repton'' is the best-selling gaming franchise available for all Acorn machines.  At least, it is now - never before available for the Acorn Atom, Kees van Oss was inspired by fellow RS coder David Boddie's [[ReverseEngineered Repton|reverse engineering of the Electron ''Repton'' level formats]]* and has successfully ported the original Electron release created by 15-year-old [http://timtyler.org/ Tim Tyler] and published by ''[http://www.superiorsoftware.co.uk/ Superior Software]'' in 1985.<br/><br/>
+<nowiki>*</nowiki> See more reverse engineered games on the [[UsefulDocs#Reverse_Engineered_Software|Useful Docs]] page.<br/><br/>
+N.B. The modern ''Repton'' series continues to be developed by ''[http://www.superiorinteractive.com/ Superior Interactive]'' for Windows and iOS platforms.
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=91 Discuss Repton]
+
+
+===Platforms===
+<br/>
+
+====Atom====
+'''''Port by Kees van Oss'''''
+
+The Electron version didn't use hardware scrolling so was a good candidate for porting to the Atom. It uses character scrolling so scrolling 8x8 bits.  The playfield screen had to be adjusted and the layout rearranged due to the resolution difference but because the playfield is 18x18 instead of 22x22 characters, it scrolls faster and is fast enough to play at 1 MHz.
+
+=====System Requirements=====
+
+* Standard Acorn Atom
+* 32 KB RAM (#0000-#7FFF)
+* 6 KB video RAM (#8000-#97FF)
+* VIA
+* Joystick (Optional)
+
+=====Joystick Connections=====
+
+An optional joystick can be connected to PORTB of the AtoMMC interface with software version 2.9.
+
+ AtoMMC  Joystick
+ -----------------
+  PB0  -  Right
+  PB1  -  Left
+  PB2  -  Down
+  PB3  -  Up
+  PB4  -  Jump
+  PB5  -  nc
+  PB6  -  nc
+  PB7  -  nc
+ 
+  GND  -  GND
+
+=====Downloads=====
+
+[[Media:repton.zip‎|Repton Acorn Atom disc/tape images]]
+
+This image archive includes both tape and disc versions of the game. Read the included Readme.txt file for more info.
+
+The sourcefiles are available on request and have to be compiled with the CC65 cross compiler.
+
+Type MAKE REPTON to compile the program.
+
+An assembler listing is created in the REPTON.LST file.
+
+=====Videos=====
+{|
+|-valign="top"
+|{{#ev:youtube|DjPzYFY1IkY}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Atomic Repton final version ''by Kees van Oss'''''<br/>''Posted: Mon Aug 19, 2013''
+|-
+|<br>
+|-
+|{{#ev:youtube|_ZhQzKTnAj8}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Preview Repton ''by Kees van Oss'''''<br/>''Posted: Sat July 13, 2013''
+|{{#ev:youtube|P8RF8baIzHQ}}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br clear="all" />'''Atomic Repton update ''by Kees van Oss'''''<br/>''Posted: Sat July 27, 2013''
+|}
+
+=====Screenshots=====
+
+{| align=left
+|-
+|[[Image:AtomicReptonKeys.png|Atom Repton keys screenshot]]<br>'''''Atom Repton'' keys screen'''<br>''Posted: 14:05, 06 Aug 2013''
+|[[Image:AtomicReptonLoading.png|Atom Repton loading screenshot]]<br>'''''Atom Repton'' loading screen'''<br>''Posted: 14:09, 06 Aug 2013''
+|[[Image:AtomicReptonTitle.png|Atom Repton title screenshot]]<br>'''''Atom Repton'' title screen'''<br>''Posted: 14:09, 06 Aug 2013''
+|-
+|[[Image:AtomicReptonInGame1.png|Atom Repton in-game screenshot #1]]<br>'''''Atom Repton'' in-game #1'''<br>''Posted: 14:10, 06 Aug 2013''
+|[[Image:AtomicReptonInGame2.png|Atom Repton in-game screenshot #2]]<br>'''''Atom Repton'' in-game #2'''<br>''Posted: 21:57, 06 Aug 2013''
+|[[Image:AtomicReptonInGame3.png|Atom Repton in-game screenshot #3]]<br>'''''Atom Repton'' in-game #3'''<br>''Posted: 21:57, 06 Aug 2013''
+|-
+|[[Image:AtomicReptonInGame4.png|Atom Repton in-game screenshot #4]]<br>'''''Atom Repton'' in-game #4'''<br>''Posted: 21:58, 06 Aug 2013''
+|[[Image:AtomicReptonInGame5.png|Atom Repton in-game screenshot #5]]<br>'''''Atom Repton'' in-game #5'''<br>''Posted: 21:58, 06 Aug 2013''
+|[[Image:AtomicReptonInGame6.png|Atom Repton in-game screenshot #6]]<br>'''''Atom Repton'' in-game #6'''<br>''Posted: 21:58, 06 Aug 2013''
+|-
+|[[Image:AtomicReptonInGame7.png|Atom Repton in-game screenshot #7]]<br>'''''Atom Repton'' in-game #7'''<br>''Posted: 21:58, 06 Aug 2013''
+|[[Image:AtomicReptonInGame8.png|Atom Repton in-game screenshot #8]]<br>'''''Atom Repton'' in-game #8'''<br>''Posted: 21:59, 06 Aug 2013''
+|[[Image:AtomicReptonInGame9.png|Atom Repton in-game screenshot #9]]<br>'''''Atom Repton'' in-game #9'''<br>''Posted: 21:59, 06 Aug 2013''
+|-
+|[[Image:AtomicReptonInGame10.png|Atom Repton in-game screenshot #10]]<br>'''''Atom Repton'' in-game #10'''<br>''Posted: 13:10, 06 Aug 2013''
+|}
+<br clear="all" />

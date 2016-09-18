@@ -1,5 +1,476 @@
-= Retro Releases =
+= Retro Software Releases =
 
-===There are currently no completed projects.===
+Read about the '''''[[Prices|Pricing Structure]]''''' for all commercial releases from Retro Software and for information on how to order Retro Software releases.
+<br><br>
 
-====Please check the [[ProjectsInDevelopment|Retro WIP]] page for progress information.====
+==Commercial - White Label==
+
+''All purchasers of our commercial physical releases can be provided with an emulator image, on request.''
+
+
+=== [[Repton: The Lost Realms]] by Paras Sidapara and Tom Walker ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/reptontlr http://www.retrosoftware.co.uk/wiki/images/thumb/c/cd/Repton-TheLostRealms_Screenshot.png/180px-Repton-TheLostRealms_Screenshot.png]</span></div>
+'''http://www.retrosoftware.co.uk/reptontlr'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' Non-Profit Commercial<br>
+''Release Date:'' 6 November 2010<br>
+''Developed in:'' [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (1 player, digital)<br>
+Revealed at Retro Fusion 08, a long-lost BBC Micro sequel to ''Repton 3'' that was shelved after the launch of ''Repton Infinity''.  After discovering some unfixable bugs due to a lack of source code, Tom Walker has reimplemented the core engine, creating arguably the best ''Repton'' engine for the BBC Micro.  An Electron port including a Plus 3 enhanced version is also in development.  Four levelsets of six screens have been completed by a host of talented ''Repton'' famous faces - contributors include the author of ''Repton 3'', Matthew Atkinson, Superior Software head honcho Richard Hanson, PC ''Repton'' level designers, Michael S and Jonathan P as well as other RS team members.  In addition, Retro Software's graphical supremo [http://kecskebak.blogspot.com/2010/11/designing-reptons-lost-realms.html Dave Jeffery] has given the new game a complete, but traditional, graphical overhaul. The game was finally completed and launched on November 6th/7th at the huge R3PLAY gaming show in Blackpool.  See the forum below for the latest information.<br>N.B. The REPTON name is used with the kind permission of [http://www.superiorinteractive.com/ Superior Interactive].<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=32 Discuss Repton: The Lost Realms]
+<br style="clear:right;"/>
+
+
+=== [[Mountain Panic]] by ''[http://www.papasgong.com/ Papa's Gong]'' (programmer: Dave Footitt, artists: Roger Coe and Chris Hogg) ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/mountainpanic http://www.retrosoftware.co.uk/wiki/images/thumb/3/33/MountainPanicInGame1.png/180px-MountainPanicInGame1.png]</span></div>
+'''http://www.retrosoftware.co.uk/mountainpanic'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br />
+''Licence:'' Non-Profit Commercial<br />
+''Release Date:'' v1.0 - 12 October 2013 / '''<span style="color:#C00000">v1.2 - 15 November 2013</span><br>
+''Developed in:'' [[BeebAsm]] 6502 assembler<br />
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (1 player, digital)<br>
+'''<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [[ContactAndPress|on request]]</span>'''<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/mountainpanic#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>An original arcade adventure based on ''[http://en.wikipedia.org/wiki/Mountains_of_madness At the Mountains of Madness]'', a novella by H.P. Lovecraft.  Intrepid explorer Bill awakens to find all of his expedition teammates are missing ... Left with only a scrap from a colleague's notebook which mentions four pieces of a mysterious broken sign, Bill must navigate treacherous caverns to escape.  Mountain Panic features a rich set of screens, populated with enemies and items, an intriguing rope mechanism and some of the best graphics yet seen on the BBC Micro.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=34 Discuss Mountain Panic]
+<br style="clear:right;"/>
+
+<br>
+
+==Commercial - Blue Label==
+
+''All purchasers of our commercial physical releases can be provided with an emulator image, on request.''
+
+
+=== [[The Krystal Connection]] by Stephen Smith ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/krystal http://www.retrosoftware.co.uk/wiki/images/thumb/a/a7/TheKrystalConnection_Screenshot1.png/180px-TheKrystalConnection_Screenshot1.png]</span></div>
+'''http://www.retrosoftware.co.uk/krystal'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' Non-Profit Commercial<br>
+''Release Date:'' 12 September 2009<br>
+''Developed in:'' BBC BASIC 6502 assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+A classic single-screen platformer, originally scheduled to be published by Melbourne House in 1985/86.  ''The Krystal Connection'' was released at [http://www.acornworld.co.uk/ Acorn World 2009] on September 12th 2009 in Huddersfield.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=33 Discuss The Krystal Connection]
+<br style="clear:right;"/>
+
+
+=== [[Zap]] by Jamie Woodhouse ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/zap http://www.retrosoftware.co.uk/wiki/images/thumb/4/4f/Zap1.png/180px-Zap1.png]</span></div>
+'''http://www.retrosoftware.co.uk/zap'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' Non-Profit Commercial<br>
+''Release Date:'' 31 May 2009<br>
+''Developed in:'' BBC BASIC 6502 assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+From the author of ''[http://www.qwak.co.uk/ Qwak]'', comes a classic shoot 'em up in the style of Namco's classic arcade game, ''Galaga''. ''Zap'' was launched at the [http://www.retrocomputermuseum.co.uk/ Retro Computer Museum Open Day] on May 31st 2009.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=43 Discuss Zap]
+<br style="clear:right;"/>
+
+<br>
+
+==Freeware==
+
+''All of our freeware releases are available for free download, many including source code and a printable inlay cover design which can be used to make up your own physical copy.''
+
+
+=== [[AADK|The Arcade Adventure Design Kit]] by Christopher Dewhurst ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/aadk http://www.retrosoftware.co.uk/wiki/images/thumb/f/f9/AADKbbcelectronstd.png/180px-AADKbbcelectronstd.png]</span></div>
+'''http://www.retrosoftware.co.uk/aadk'''<br />
+''Target Systems:'' '''BBC Microcomputer, Electron, Archimedes, Risc PC, Iyonix'''<br>
+''Licence:'' Games created with this product may be freely distributed but you must not make copies of the product itself, other than for personal use.<br>
+''Release Date:'' 14 September 2011<br>
+''Developed in:'' BBC BASIC<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/aadk#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>''The Arcade Adventure Design Kit'' is a comprehensive games designer for creating Acorn graphical arcade adventures and comes complete with a full example adventure: ''Castle Blacknight''.<br><br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=48 Discuss The Arcade Adventure Design Kit]
+<br style="clear:right;"/>
+
+
+===[[Atomic Chuckie Egg]] by Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/atomicce http://www.retrosoftware.co.uk/wiki/images/thumb/f/f2/AtomicChuckieEggLevel1.png/180px-AtomicChuckieEggLevel1.png]</span></div>
+'''http://www.retrosoftware.co.uk/atomicce'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code included)<br>
+''Spectrum Chuckie Egg &copy; 1983 A&F Software / Nigel Alderton''<br/>
+''BBC Micro / Electron Chuckie Egg &copy; 1983 A&F Software / Doug Anderson''<br/>
+''Atomic Chuckie Egg &copy; 2012 Kees van Oss''<br/>
+''Release Date:'' 4 November 2012<br>
+''Developed in:'' 2500AD cross compiler 6502 version assembler<br>
+''Number of Players:'' 4 (turn-based multiplayer) <br>
+''Joystick Support?:'' Yes (AtoMMC, 1 player, digital)<br>
+Strikingly faithful and long-awaited new port of the 80s classic platformer to the only Acorn home computer that has never before seen a release.<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/atomicce#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>This new release is an accurate version of the original Electron title..<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=76 Discuss Atomic Chuckie Egg]<br>
+<br style="clear:right;"/>
+
+===[[Carnivale]] by Richard Broadhurst===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/Carnivale http://www.retrosoftware.co.uk/wiki/images/e/ef/Carnivale_thumbnail.png]</span></div>
+'''http://www.retrosoftware.co.uk/carnivale'''<br />
+''Target Systems:'' '''BBC Model B'''<br>
+''Licence:'' ?<br>
+''Release Date:'' 27 April 2014<br>
+''Developed in:'' beebasm<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/Carnivale#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>New port of Carnival to the BBC Micro.<br>
+[http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=877 Discuss Carnivale]
+<br style="clear:right;"/>
+
+
+===[[Castle Raider]] by David Boddie===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/castleraider http://www.retrosoftware.co.uk/wiki/images/5/5b/2014-12-13-Castle-Raider-action.png]</span></div>
+'''http://www.retrosoftware.co.uk/castleraider'''<br />
+''Target Systems:'' '''Electron'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Developed in:'' 6502 assembler<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/castleraider#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A side-on castle storming platformer using similar scrolling techniques to [[wikipedia:Micro_Power|Micro Power]]'s ''Moon Raider'' for the Electron and inspired by [[wikipedia:Program_Power|Program Power]]'s ''Castle Quest'' for the BBC Micro, which never reached the Electron.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=88 Discuss Castle Raider]
+<br style="clear:right;"/>
+
+
+===[[Tomcat]] by Adam Polanski & Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=Tomcat http://www.retrosoftware.co.uk/wiki/images/b/b8/F14-play180x180.png]</span></div>
+'''http://www.retrosoftware.co.uk/wiki/index.php?title=Tomcat'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code [mailto:contact@retrosoftware.co.uk available on request], subject to copyright holders' permission)<br>
+''BBC Micro / Electron F14 Tomcat (c) Players software/D'N'A conversions by Adam Polanski''<br/>
+''F14 Tomcat by Kees van Oss, 2015''
+''Release Date:'' 13 December 2015 (Atom)<br>
+''Developed in:'' CC65 cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (AtoMMC, Keyboard matrix 1 player, digital)<br>
+Port of the original arcade adventure from the 1989 Electron version.<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=Tomcat#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div> This new release is an accurate version of the original Electron title..<br><br>
+<br style="clear:right;"/>
+
+===[[Galaforce]] by Kevin Edwards and Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/galaforce http://www.retrosoftware.co.uk/wiki/images/thumb/f/f4/AtomGalaforceZone1.png/180px-AtomGalaforceZone1.png]</span></div>
+'''http://www.retrosoftware.co.uk/galaforce'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code [mailto:contact@retrosoftware.co.uk available on request], subject to copyright holders' permission)<br>
+''BBC Micro / Electron Galaforce &copy; 1986 Superior Software / Kevin Edwards''<br/>
+''Atomic Galaforce &copy; 2012 Kees van Oss''<br>
+''Release Date:'' 4 November 2012<br>
+''Developed in:'' 2500AD cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (AtoMMC, 1 player, digital)<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/galaforce#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>New port of the 80s classic alien invader shoot-'em-up from ''Superior Software'', originally created by legendary Acorn coder, Kevin Edwards.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=78 Discuss Galaforce]
+<br style="clear:right;"/>
+
+
+===[[Hard Hat Harry]] by Tom Walker===
+'''''Ports: Kees van Oss (Atom)'''''
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/hardhatharry http://www.retrosoftware.co.uk/wiki/images/thumb/6/62/HHH_game_kong.png/180px-HHH_game_kong.png]</span></div>
+'''http://www.retrosoftware.co.uk/hardhatharry'''<br />
+'''http://www.retrosoftware.co.uk/hardhatharry#Atom'''<br />
+''Target Systems:'' '''BBC Microcomputer, Electron, Atom'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 22 January 2011 (BBC Microcomputer), 23 January 2011 (Electron), 2 February 2012 (Atom)<br>
+''Developed in:'' BBC/Electron: [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler, Atom: 2500AD cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (1 player, digital) (BBC Micro, Electron), No (Atom)<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/hardhatharry#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>An 8-bit platform game specifically designed to be started and finished within the month or so of the holiday period over Christmas and New Year 2010/2011, whilst university is out.  The design is therefore purposely modest in scope - the game is intended to resemble a release from 1983, including graphics by the programmer that he himself describes as "terrible".  As ''Hard Hat Harry'', the player must collect all the workmens' stolen mugs of tea from the animals which have taken over the building site of RS Tower.<br>
+'''''Update:''''' Now ported to the Acorn Atom by Kees van Oss.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=66 Discuss Hard Hat Harry]
+<br style="clear:right;"/>
+
+
+===[[Hard Hat Harry 2]] by Tom Walker===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/hardhatharry2 http://www.retrosoftware.co.uk/wiki/images/thumb/2/2f/Hhh2-game2.png/180px-Hhh2-game2.png]</span></div>
+'''http://www.retrosoftware.co.uk/hardhatharry2'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 30 January 2012<br>
+''Developed in:'' [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (1 player, digital)<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/hardhatharry2#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A full 62 screen arcade adventure sequel to the [[Hard_Hat_Harry|original 1983-inspired platformer]], released a year ago.  Set 28 years after the previous game, Hard Hat Harry Jr. follows in his famous father's footsteps and enters the caverns beneath a new arts centre as another work experience kid, but things go awry when a stray spanner flies towards our unwitting hero.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=81 Discuss Hard Hat Harry 2]
+<br style="clear:right;"/>
+
+
+===[[HyperViper|Hyper Viper]] by Kenton Price===
+'''''Ports: Kees van Oss (Atom)'''''
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/hyperviper http://www.retrosoftware.co.uk/wiki/images/thumb/2/27/HyperViper_Level_4.png/180px-HyperViper_Level_4.png]</span></div>
+'''http://www.retrosoftware.co.uk/hyperviper'''<br />
+'''http://www.retrosoftware.co.uk/hyperviper#Atom'''<br />
+''Target Systems:'' '''BBC Microcomputer/Electron, Atom'''<br>
+''Licence:'' [http://creativecommons.org/licenses/by-nc-sa/3.0/ Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License]<br>
+''Release Date:'' 29 January 2011 (BBC Micro/Electron), 2 February 2012 (Atom)<br>
+''Developed in:'' BBC Micro/Electron: BBC BASIC assembler originally, converted to [[BeebAsm]] assembler, Atom: 2500AD cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' BBC Micro/Electron: Yes (1 player, digital), Atom: No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/hyperviper#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A challenging and previously unreleased port of the classic snake game - a descendant of the first arcade game in the genre, UPL's ''[http://www.arcade-museum.com/game_detail.php?game_id=7160 Blockade (1976)]''.  The author can't remember writing it, but based on a friend's recollection it was probably written in a couple of days in 1986 between two of his other games, ''Ripton'' and ''Starquake''.  The name is a homage to Barcrest's ''[http://www.youtube.com/watch?v=3Ae7WxWJb4Q Hyper Viper (1983)]'', Kenton's favourite fruit machine.  For its official release, Paul Davis has tweaked the sound to work on the Electron, added a high score table and reduced the chance of a random re-spawning rock killing you instantly without warning.<br>
+'''''Update:''''' Pitfall Jones has added joystick support for new release v1.1, which also includes a Plus 1 compatibility fix from Paul Davis.<br>
+'''''Update:''''' Now ported to the Acorn Atom by Kees van Oss.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=68 Discuss Hyper Viper]
+<br style="clear:right;"/>
+
+
+===[[jbiplane|jBiplane]] by jbnbeeb ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/Jbiplane http://www.retrosoftware.co.uk/wiki/images/c/c1/Jbipwipscreenshot180.png]</span></div>
+'''http://www.retrosoftware.co.uk/wiki/index.php/Jbiplane'''<br />
+
+''Target Systems:'' '''BBC B, B+ and Master'''<br>
+''Licence:'' GPL v3<br>
+''Release Date:'' 16th June 2015<br>
+''Developed in:'' Beebasm 6502 assembler<br>
+''Number of Players:'' 2<br>
+''Joystick Support?:'' Yes<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/hyperviper#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>
+This is a BBC Micro homage to Bip, the popular two player public domain game released for the Commodore Amiga in the early 90s.  In turn, the Amiga game has it's heritage in Combat, released on Atari 2600 in 1977.
+
+[http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=905 Discuss jBiplane]
+<br style="clear:right;"/>
+
+
+===[[Jet Set Miner]] by Tom Walker===
+'''''Ports: Kees van Oss (Atom)'''''
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/jetsetminer http://www.retrosoftware.co.uk/wiki/images/thumb/0/09/Plat3064Screenshot.png/180px-Plat3064Screenshot.png]</span></div>
+'''http://www.retrosoftware.co.uk/jetsetminer'''<br />
+'''http://www.retrosoftware.co.uk/jetsetminer#BBC_Micro_.2F_Electron'''<br />
+'''http://www.retrosoftware.co.uk/jetsetminer#Atom'''<br />
+''Target Systems:'' '''Commodore 64, BBC Microcomputer/Electron, Atom'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 21 June 2009 (Commodore 64, BBC Microcomputer, Electron), 16 August 2011 (Atom)<br>
+''Developed in:'' C64: c64asm assembler, BBC Micro/Electron: [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler, Atom: 2500AD cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' C64: Yes (1 player, digital), BBC Micro/Electron: No, Atom: No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/jetsetminer#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A 'highly original' platform game originally coded for the C64 for the 2003 Minigame competition (entered under the name of ''Plat 3064'') and subsequently ported to the BBC Micro and Electron.  Due to the size limitations of the competition, the game is a bit 'lightweight' but can very easily be expanded should anyone wish to build on it.<br/>
+'''''Update:''''' Now ported to the Acorn Atom by Kees van Oss, including a brand-new level editor.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=82 Discuss Jet Set Miner]
+<br style="clear:right;"/>
+
+
+===[[JetSetWilly|Jet Set Willy]] by Matthew Smith & Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly  http://www.retrosoftware.co.uk/wiki/images/0/0d/JSW-play180x180.png]</span></div>
+'''http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code [mailto:contact@retrosoftware.co.uk available on request], subject to copyright holders' permission)<br>
+''BBC Micro / Electron Jet Set Willy © 1985 Tynesoft (C) Software Projects / Chris Robson & Matthew Smith''<br/>
+''Atomic Jet Set Willy by Kees van Oss, 2015''<br/>
+''Release Date:'' 09 December 2015 (Atom)<br>
+''Developed in:'' CC65 cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (AtoMMC, Keyboard matrix 1 player, digital)<br>
+Port of the original arcade adventure from the 1985 Electron version.<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div> This new release is an accurate version of the original Electron title..<br>
+<br style="clear:right;"/>
+
+
+===[[JetSetWilly2|Jet Set Willy 2]] by Matthew Smith & Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly2  http://www.retrosoftware.co.uk/wiki/images/3/34/JSW2-play180x180.png]</span></div>
+'''http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly2'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code [mailto:contact@retrosoftware.co.uk available on request], subject to copyright holders' permission)<br>
+''BBC Micro / Electron Jet Set Willy 2 © 1986 Tynesoft (C) Software Projects / Chris Robson & Matthew Smith''<br/>
+''Atomic Jet Set Willy 2 by Kees van Oss, 2015''<br/>
+''Release Date:'' 13 December 2015 (Atom)<br>
+''Developed in:'' CC65 cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (AtoMMC, Keyboard matrix 1 player, digital)<br>
+Port of the original arcade adventure from the 1986 Electron version.<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly2#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div> This new release is an accurate version of the original Electron title..<br>
+<br style="clear:right;"/>
+
+
+===[[JoeBlade|Joe Blade]] by Wayne Dobson & Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/joeblade http://www.retrosoftware.co.uk/wiki/images/d/d5/JoeBladePlay3-180x180.PNG]</span></div>
+'''http://www.retrosoftware.co.uk/joeblade'''<br />
+''Target Systems:'' '''Atom'''<br>
+''Licence:'' Freeware (source code [mailto:contact@retrosoftware.co.uk available on request], subject to copyright holders' permission)<br>
+''BBC Micro / Electron Joe Blade &copy; 1988 Players / Wayne Dobson''<br/>
+''Atomic Joe Blade by Kees van Oss, 2014''<br/>
+''Release Date:'' 15 June 2014 (Atom)<br>
+''Developed in:'' CC65 cross compiler 6502 version assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes (AtoMMC, 1 player, digital)<br>
+Port of the original arcade adventure from the 1988 Electron version.<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/joeblade#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>This new release is an accurate version of the original Electron title..<br>
+[http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=889 Discuss Atomic Joe Blade]<br>
+<br style="clear:right;"/>
+
+===[[JSnake]] by jbnbeeb===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/jsnake http://www.retrosoftware.co.uk/wiki/images/thumb/7/7e/JSnake1.png/180px-JSnake1.png]</span></div>
+'''http://www.retrosoftware.co.uk/jsnake'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 14 September 2013<br>
+''Developed in:'' 6502 assembler<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Yes<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/jsnake#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A simple implementation of the classic Snake game, this project is the author's first foray into assembly language games programming on the Beeb.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=94 Discuss JSnake]
+<br style="clear:right;"/>
+
+
+===[[Jungle Journey]] by David Boddie===
+'''''Ports: Kees van Oss (Atom)'''''
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/junglejourney http://www.retrosoftware.co.uk/wiki/images/thumb/7/73/JungleJourneyScreenshot1.png/180px-JungleJourneyScreenshot1.png]</span></div>
+'''http://www.retrosoftware.co.uk/junglejourney'''<br />
+'''http://www.retrosoftware.co.uk/junglejourney#Atom'''<br />
+''Target Systems:'' '''Electron, Atom'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 8 October 2011 (Electron), 4 November 2012 (Atom)<br>
+''Developed in:'' Electron: [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler, Atom: [http://www.cc65.org/ cc65 C compiler for 6502 based systems]<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' Electron: Yes (1 player, analogue), Atom: Yes (AtoMMC, 1 player, digital)<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/junglejourney#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>An attempt to bring a ''Sabre Wulf''-type jungle exploration and escape game to the Electron inspired by games like [[wikipedia:Bug-Byte|Bug-Byte]]'s ''[[wikipedia:Dunjunz|Dunjunz]]'' and [[wikipedia:Ultimate Play The Game|Ultimate Play The Game]] titles such as ''[[wikipedia:Sabre Wulf|Sabre Wulf]]'' and ''[[wikipedia:Atic Atac|Atic Atac]]''.<br>
+'''''Update:''''' Now ported to the Acorn Atom by Kees van Oss.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=84 Discuss Jungle Journey]
+<br style="clear:right;"/>
+
+
+===[[MazezaM]] by Kian Vincent===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/mazezam http://www.retrosoftware.co.uk/wiki/images/thumb/b/bf/Mazezam-ingame1.png/180px-Mazezam-ingame1.png]</span></div>
+'''http://www.retrosoftware.co.uk/mazezam'''<br />
+''Target Systems:'' '''BBC Microcomputer, Electron'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 12 April 2012<br>
+''Developed in:'' [[BeebAsm]] 6502 assembler, using [[SWIFT]]<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' BBC Microcomputer: Yes (1 player, digital), Electron: Yes (1 player, digital), 
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/MazezaM#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>Port of Malcolm Tyrrell's 2002 ZX Spectrum block-sliding puzzle game with three new additional head-scratching level sets. Both the BBC and Electron versions also contain a level designer which will produce a full, standalone version of the game.<br><br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=75 Discuss MazezaM]
+<br style="clear:right;"/>
+
+
+===[[Mixed Grill March]] by Jools Henn===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/mixedgrillmarch http://www.retrosoftware.co.uk/wiki/images/thumb/b/ba/Mgm_level_1.png/180px-Mgm_level_1.png]</span></div>
+'''http://www.retrosoftware.co.uk/mixedgrillmarch'''<br />
+''Target Systems:'' '''BBC Microcomputer, Electron (unofficial)'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 19 May 2012<br>
+''Developed in:'' [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler, using [[SWIFT]]<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/mixedgrillmarch#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A BBC Micro homage to Namco Bandai Games' eccentric WiiWare title ''[[wikipedia:Muscle March|Muscle March]]'', a grey import of which proved particularly popular at ''[http://www.retrovision.org.uk/ Retrovision] 2010''.  As Markie, Retrovision organiser, in his full ''Ming the Merciless'' TV animated character costume, you must chase and match the pose of Bane who has stolen your mixed grill, as he bashes his way through walls which have inexplicably been built in the way.  At the end of each of four levels, the player must alternate key tapping rapidly to catch up and tackle the thief.<br>
+'''''Update:''''' An unofficial lazy port to the Acorn Electron is available [http://www.retrosoftware.co.uk/forum/viewtopic.php?f=69&t=811 in the forum]<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=69 Discuss Mixed Grill March]
+<br style="clear:right;"/>
+
+
+===[[Nyan SID]] by Pitfall Jones===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/nyansid http://www.retrosoftware.co.uk/wiki/images/thumb/4/45/Nyansid.jpg/180px-Nyansid.jpg]</span></div>
+'''http://www.retrosoftware.co.uk/nyansid'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' Freeware, but you must not make copies of the product itself, other than for personal use, or re-distribute it.<br>
+''Release Date:'' 29 April 2012<br>
+''Developed in:''  [[BeebAsm]] 6502 assembler and a custom version of [http://www.mkw.me.uk/beebem/ BeebEm] that saves out the 6502 registers etc.<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/nyansid#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>A MODE 2 ''Acornsoft''-style arcade game inspired by CRTC's ''[http://www.pouet.net/prod.php?which=57734 beebnyan]'' demo, a BBC Micro implementation of the ''[https://en.wikipedia.org/wiki/Nyan_Cat Nyan Cat]'' internet meme.  Uploaded in April 2011, the original [http://www.youtube.com/watch?v=QH2-TGUlwu4 ''Nyan Cat'' YouTube video] merged a Japanese pop song with an animated cartoon cat that has the body of a [[wikipedia:Pop-Tarts|Pop-Tart]], flying through space and leaving a rainbow trail behind it. To date, it has received over 70 million views in total.  ''Nyan SID'' fully supports the ''[[BeebSID]]'' add-on and, if one is connected, will run with an optional enhanced SID soundtrack.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=90 Discuss Nyan SID]
+<br style="clear:right;"/>
+
+
+===[[Repton]] by Tim Tyler & Kees van Oss===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/repton http://www.retrosoftware.co.uk/wiki/images/thumb/d/d8/AtomicReptonInGame1.png/180px-AtomicReptonInGame1.png]</span></div>
+'''http://www.retrosoftware.co.uk/repton'''<br />
+''Target Systems:'' '''Atom'''<br/>
+''Licence:'' Freeware (source code included)<br/>
+''Release Date:'' 17 September 2013<br>
+''Developed in:'' [http://www.cc65.org/ cc65 C compiler for 6502 based systems]<br/>
+''Number of Players:'' 1<br/>
+''Joystick Support?:'' Yes (AtoMMC, 1 player, digital)<br/>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/repton#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>Faithful new port of [http://www.superiorsoftware.co.uk/ ''Superior Software'']'s classic 1985 Acorn puzzle game by 15-year-old [http://timtyler.org/ Tim Tyler] to the only Acorn home computer that has never before seen a Repton release.<br/>
+N.B. The modern ''Repton'' series continues to be developed by ''[http://www.superiorinteractive.com/ Superior Interactive]'' for Windows and iOS platforms.<br/>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=91 Discuss Repton]
+<br style="clear:right;"/>
+
+
+=== [[Sparse Invaders]] by Neil Beresford ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/sparseinvaders http://www.retrosoftware.co.uk/wiki/images/thumb/5/56/Invadersv04_03.jpg/180px-Invadersv04_03.jpg]</span></div>
+'''http://www.retrosoftware.co.uk/sparseinvaders'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 7 November 2009<br>
+''Developed in:'' [https://hkn.eecs.berkeley.edu/~mcmartin/ophis/ Ophis] 6502 assembler, using [[SWIFT]]<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/Sparse_Invaders#Playable_Game http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>For a time known as ''Pants Invaders'', this work is described by the author as a naff version of Taito's Space Invaders.  Includes fully commented GPL source code for this simple P65 assembler arcade clone, which is designed for use with the SWIFT IDE as an extensible base for further projects.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=42 Discuss Sparse Invaders]
+<br style="clear:right;"/>
+
+
+===[[SGAP|System-Generated Adventures and Ports]] by Andy Ford===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/SGAP http://www.retrosoftware.co.uk/wiki/images/thumb/9/94/G1.jpg/180px-G1.jpg]</span></div>
+'''http://www.retrosoftware.co.uk/SGAP'''<br />
+''Target Systems:'' '''BBC Micro'''<br>
+''Licence:'' Freeware (game database sources included)<br>
+''Release Date:'' ''Galaxias'' - 01 November 2011, ''Project-X: The Micro Man'' - 15 November 2011<br>
+''Developed in:'' ''[[wikipedia:The Quill|The Quill]]''<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' No<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/SGAP#Downloads_2 http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>An on-going project to bring a selection of new adventures to the BBC Micro, including some conversions of games originally released for the Spectrum.  Each title will either be ported directly, or re-implemented using a suitable adventure creation system, such as ''[[wikipedia:The Quill|The Quill]]'' or ''[[wikipedia:Graphic_Adventure_Creator|Graphic Adventure Creator]]'', as appropriate.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=89 Discuss System-Generated Adventures and Ports]
+<br style="clear:right;"/>
+
+
+=== [[Farmyard Fun]] by Mark W ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/farmyardfun http://www.retrosoftware.co.uk/wiki/images/thumb/0/0f/FarmyardFun2008.png/180px-FarmyardFun2008.png]</span></div>
+'''http://www.retrosoftware.co.uk/farmyardfun'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' [http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]<br>
+''Release Date:'' 3 May 2008<br>
+''Developed in:'' BBC BASIC<br>
+''Number of Players:'' 1<br>
+''Joystick Support?:'' N/A<br>
+<div class="floatleft"><span class="plainlinks">[http://www.retrosoftware.co.uk/wiki/index.php/Farmyard_Fun#Downloads http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png]</span></div>MODE 7 text adventure, originally written in 1989.  You start in your farmhouse with a Filofax, a box of matches and a choice of wellington boots.  What will you do today?<br>
+[http://www.retrosoftware.co.uk/jbeebapplet/ Play Farmyard Fun Online]<br>
+[http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=91 Discuss Farmyard Fun]
+<br style="clear:right;"/>
+
+==Hardware==
+
+
+=== [[BeebSID]] by Martin Barr and Tom Walker ===
+<div class="floatright"><span class="plainlinks">[http://www.retrosoftware.co.uk/beebsid http://www.retrosoftware.co.uk/wiki/images/thumb/d/d5/BeebSID_complete.JPG/180px-BeebSID_complete.JPG]</span></div>
+'''http://www.retrosoftware.co.uk/beebsid'''<br />
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Licence:'' Non-Profit Commercial<br>
+''Release Date:'' 8 Dec 2009<br>
+''Developed in:'' (Software) BBC BASIC / Assembler<br>
+A 1 MHz bus add-on for the BBC Micro that exposes a Commodore 64 SID chip.<br>
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=62 Discuss BeebSID]
+
+<br style="clear:right;"/>
+<br>
+
+= Non-Retro Software Post-Millennium 8-bit Acorn Computer Releases =
+
+
+=== [http://aw.drobe.co.uk/ Dominion] by Andrew Weston ===
+''Target Systems:'' '''BBC Microcomputer''' and '''Risc OS'''<br>
+''Original Release Date:'' 2004<br>
+MODE 7 text adventure.  Take the role of Squire Knightson, the Lord of Rhodas manor in Midshire, the central region of the land of Dominion which is under threat from a powerful Emperor.
+
+
+=== [http://www.mkw.me.uk/beebem/software.html OddJob] by Mike Wyatt ===
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Original Release Date:'' 2004<br>
+Multi-screen platformer, originally written in 1986 but only released over the web 18 years later.  Avoid the giblets et al to progress.  If you manage to get through all eight levels including the monster level seven, a cool animated finale awaits.
+
+
+===[http://www.acornelectron.co.uk/eug/66/a-yap.html You're Alan Partridge] by Dave Edwards===
+''Target Systems:'' '''Acorn Electron'''<br>
+''Original Release Date:'' January 2006<br>
+Quiz show game, based on "Anglian Lives" - a DVD extra from Series 2 of I'm Alan Partridge, created for use with the Millsgrade VOXBOX speech synthesis system and intended to be unveiled at the unfortunately non-existent CGE UK 2006 show.<br>
+
+
+=== [http://www.brahms.demon.co.uk/software/bbc/index.html Ball Game] by Dominic Beesley ===
+''Target Systems:'' '''BBC Microcomputer'''<br>
+''Original Release Date:'' 11th November, 2006<br>
+A puzzle game written for the BBC Micro in assembler as a Christmas present for the BBC-Micro mailing list admins, contributors and "leeches" alike!
+
+
+=== [http://www.phlamethrower.co.uk/riscos/batr.php Bob and Trev: Resurrection] by Jeffrey Lee ===
+''Target Systems:'' '''BBC Microcomputer''' Model B and above<br>
+''Original Release Date:'' 17th March 2007<br>
+A new, complete, playable, rogue-like BASIC game created for the [http://roguebasin.roguelikedevelopment.org/index.php?title=7DRL_Contest_2007 2007 7-day roguelike contest] in the scary span of just 168 hours.  Based on an idea from the fictional letters written by Bob to his friend Trev, published in The Micro User (later Acorn Computing) magazine.

@@ -1,0 +1,48 @@
+= Flood-It! by Michael Firth =
+
+
+===Licence===
+
+[http://en.wikipedia.org/wiki/GNU_General_Public_License GNU GPLv3 license]
+
+
+===Introduction===
+
+This BBC BASIC port is the result of spending a frustrating period playing the fun colour puzzle game ''Flood-It!'' ([http://cdn.labpixies.com/campaigns/flood/flood.html play online]) from Google's [http://www.labpixies.com/ LabPixies] on PC and iPod [http://www.labpixies.com/iphone/ iOS].  Also available on [http://www.google.com/ig/directory?q=labpixies iGoogle] and [http://www.labpixies.com/android?id=10 Android].  It's a simple yet addictive strategy game in which you have to flood the whole game board with one colour in less than 21 steps. Try to flood-it in the least amount of steps!
+
+A perfect example of thinking "This should be easy to implement on the BBC Micro".  Press the number associated with the colour you want the squares to change colour to, starting at the top left corner.  As the game is written in BBC BASIC it should work on other platforms with BBC BASIC - Archimedes, RISC PC, Iyonix, PC etc.
+
+Many thanks to LabPixies for creating such an enjoyable game originally, and all the *./STH forum members who contributed feedback, code and ideas to improve this port.
+
+[http://www.retrosoftware.co.uk/forum/viewforum.php?f=85 Discuss ''Flood-It!'']<br />
+
+
+===Platforms===
+<br/>
+
+====BBC Microcomputer / Electron / Archimedes / RiscPC / PC (BBC BASIC for Windows)====
+'''''Port by Michael Firth'''''
+
+=====Downloads=====
+
+Further unofficial improvements have been discussed and posted [http://stardot.org.uk/forums/viewtopic.php?f=1&t=3849 here], which will feed into the next release.
+
+BBC<br/>
+
+[[Media:Flood-it-v095.zip|Flood-It! v0.95]] - DFS disc image<br/>
+[[Media:Flood-it-v09.zip‎|Flood-It! v0.9]] - DFS disc image<br/>
+[[Media:Flood-it.zip‎|Flood-It! v0.7 alpha]] - DFS disc image<br/>
+
+PC<br/>
+[http://firths.org/bbc/FloodItM2.zip Flood-It! v0.95] - Zipped EXE ([[Media:Flood-it-v095-PC.zip|local mirror]])<br/>
+
+=====Screenshots=====
+
+{| align=left
+|-
+|[[Image:Flood-It!-loadingscreen.png|400px|Flood-It! loading screen screenshot - BBC Micro]]<br>'''''Flood-It!'' loading screen screenshot - BBC Micro'''<br>''Posted: 14:27, 25 Feb 2012''
+|[[Image:Flood-It!.png|400px|Flood-It! in-game screenshot - BBC Micro]]<br>'''''Flood-It!'' in-game screenshot - BBC Micro'''<br>''Posted: 22:14, 11 Oct 2011''
+|-
+|[[Image:Flood-It!_endgame.png|400px|Flood-It! end game screenshot - BBC Micro]]<br>'''''Flood-It!'' end game screenshot - BBC Micro'''<br>''Posted: 22:15, 11 Oct 2011''
+|}
+<br clear="all" />
