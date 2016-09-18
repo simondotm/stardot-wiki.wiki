@@ -8,7 +8,7 @@ SWIFT
 
 
 
-![Forgot password layout diagram](./images/02-21-tue.png)
+![Forgot password layout diagram](https://cloud.githubusercontent.com/assets/7404321/18618965/fb9f779e-7de8-11e6-88f6-3ceb39895188.jpg)
 
 ![](images/Swift-v4.2 ScreenShotThumb.png "Swift-v4.2_ScreenShotThumb.png")
 
