@@ -1,7 +1,7 @@
 JSnake Dev Diary 29/02/2012
 ---------------------------
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 OK, at this point, I had a moving snake, a yellow square of food and some rudimentary collision detection. What next? Well.. the food didn't even get replotted on screen once eaten, and it was plotted to the same place everytime.
 
@@ -35,6 +35,6 @@ Lives at the moment is simply the in-game loop (following a collision that is no
 
 And that's where I'm currently at!
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 ![](snakeandfood.png "snakeandfood.png")

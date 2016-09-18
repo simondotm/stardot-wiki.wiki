@@ -39,14 +39,14 @@ Previously, I mentioned that I was giving myself a budget of 1k for the in-game 
 
 Anyway, that brings all the sound stuff to a close for now. Now I can get on with writing the game!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101102 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101110 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101102 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101110 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

@@ -19,7 +19,7 @@ One of the biggest limitations of fitting an interpreter for the larger v4 and v
 
 [Discuss BBC Micro Z-Machine Interpreter](http://www.retrosoftware.co.uk/forum/viewforum.php?f=30)
 
-*Use Inform 6.15 and the BBC Micro Z-Machine Interpreter in the complete [Inform / Z-Machine v1.1 (Infocom v3) Development Environment](/wiki/BBC_Micro_Z-Machine_Interpreter_informz3 "wikilink") to develop games for the BBC Micro/GameBoy/C64/Spectrum +3 etc.*
+*Use Inform 6.15 and the BBC Micro Z-Machine Interpreter in the complete [Inform / Z-Machine v1.1 (Infocom v3) Development Environment](BBC_Micro_Z-Machine_Interpreter_informz3 "wikilink") to develop games for the BBC Micro/GameBoy/C64/Spectrum +3 etc.*
 
 #### Potential Feature Support
 
@@ -76,15 +76,15 @@ in BBC interpreter?</p></th>
 ***BBC Micro Z-Machine Interpreter alpha - BASIC program on disk image***
 *(BBC BASIC, requires ARM co-processor to run)*
 Latest "unofficial" release.
-<http://www.g7jjf.com/progs/zmach.zip> ([local mirror](/wiki/Media:Zmach.zip "wikilink"))
+<http://www.g7jjf.com/progs/zmach.zip> ([local mirror](Media:Zmach.zip "wikilink"))
 
 ***BBC Micro Z-Machine Interpreter beta - prototype combined ROM image on disk image***
 *(6502 assembled machine code, all V3 opcodes implemented)*
-<http://www.g7jjf.com/progs/zcode.zip> ([local mirror](/wiki/Media:Zcode.zip "wikilink"))
+<http://www.g7jjf.com/progs/zcode.zip> ([local mirror](Media:Zcode.zip "wikilink"))
 
 ***BBC Micro Z-Machine Interpreter - v1.0 GPL source code and binary executables for v3 and v5 ROMs***
 Latest release.
-([v1.0 release zip archive](/wiki/Media:Bbcmicroz-machineinterpreter-1.0.zip "wikilink"))
+([v1.0 release zip archive](Media:Bbcmicroz-machineinterpreter-1.0.zip "wikilink"))
 
 ### Sample Screenshots
 

@@ -23,7 +23,7 @@ When your project finally reaches fruition, you can then decide how to release i
 
 ### How do I get started programming for the BBC Micro?
 
-The BBC Micro itself provides a simple language for writing programs called BBC BASIC, and you can get started with it using an emulator like [BeebEm](http://www.mkw.me.uk/beebem/) and the original [BBC Microcomputer User Guide](http://www.retrosoftware.co.uk/wiki/index.php/UsefulDocs#User_Guides). The BBC Micro also has a built-in assembler which can be used to write 6502 machine code - this is more complex than writing a typical BASIC program but it allows you much greater control over the machine and can run significantly faster. If you want to jump straight into assembler, you can browse the resources on the [Useful Docs](/wiki/UsefulDocs "wikilink") page and then start by downloading the SWIFT IDE from the [Dev Tools](DevelopmentTools "wikilink") page. The SWIFT page contains a number of video tutorials and the IDE provides the game [Sparse Invaders](Sparse_Invaders "wikilink") as a sample project to help you get started. Of course, feel free to post any questions you may have in the [Programming Discussion](http://www.retrosoftware.co.uk/forum/viewforum.php?f=11) forum.
+The BBC Micro itself provides a simple language for writing programs called BBC BASIC, and you can get started with it using an emulator like [BeebEm](http://www.mkw.me.uk/beebem/) and the original [BBC Microcomputer User Guide](http://www.retrosoftware.co.uk/wiki/index.php/UsefulDocs#User_Guides). The BBC Micro also has a built-in assembler which can be used to write 6502 machine code - this is more complex than writing a typical BASIC program but it allows you much greater control over the machine and can run significantly faster. If you want to jump straight into assembler, you can browse the resources on the [Useful Docs](UsefulDocs "wikilink") page and then start by downloading the SWIFT IDE from the [Dev Tools](DevelopmentTools "wikilink") page. The SWIFT page contains a number of video tutorials and the IDE provides the game [Sparse Invaders](Sparse_Invaders "wikilink") as a sample project to help you get started. Of course, feel free to post any questions you may have in the [Programming Discussion](http://www.retrosoftware.co.uk/forum/viewforum.php?f=11) forum.
 
 ### Why isn't my forum post/wiki entry picked up by the search function?
 
@@ -71,10 +71,10 @@ Where:
 
 ### How can I create a video review of Retro Software games like the ones I've seen on YouTube?
 
-We have a wiki tutorial on just that topic, [How To: Create BeebEm Video Reviews](/wiki/HowToCreateBeebEmVideoReviews "wikilink").
+We have a wiki tutorial on just that topic, [How To: Create BeebEm Video Reviews](HowToCreateBeebEmVideoReviews "wikilink").
 
 ### How can I format code snippets on the wiki so they are displayed in a monospace-spaced font?
 
-This isn't quite as easy to achieve as we might hope, but you can use the &lt;code&gt; tag, &nbsp; and &lt;br/&gt; tags to achieve monospacing. Complete examples of some options are available on the [Test Monospace](/wiki/Test_Monospace "wikilink") page.
+This isn't quite as easy to achieve as we might hope, but you can use the &lt;code&gt; tag, &nbsp; and &lt;br/&gt; tags to achieve monospacing. Complete examples of some options are available on the [Test Monospace](Test_Monospace "wikilink") page.
 
 

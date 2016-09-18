@@ -46,4 +46,4 @@ Christmas 2013 was approaching. I scratched my head even more (I was probably we
 
 On Christmas Eve I [posted](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=73&t=881) a message saying I was still having problems improving efficiency. Tricky gave me some more hints and mentioned creating an 8k screen mode – on Christmas Day!!! I was very grateful; I was round at my in laws and this revelation gave me a much needed distraction. A dim light bulb sputtered in to life in my brain. An 8k screen would make the maths of plotting very easy – and quick. Why? Because then everything fits neatly into 8 bits – very handy for an 8 bit processor. In an 8k version of Mode 5, the screen size = 128x256. This results in 1 char row being 256 bytes in length, with 32 character rows on the screen.
 
-[ JBiplane Dev Diary Continued ---&gt; ](/wiki/JBiplane_Dev_Diary_Continued "wikilink")
+[ JBiplane Dev Diary Continued ---&gt; ](JBiplane_Dev_Diary_Continued "wikilink")

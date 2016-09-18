@@ -41,7 +41,7 @@ Latest Releases
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/7/70/MountainPanicPlayExpo2013.jpg/320px-MountainPanicPlayExpo2013.jpg>](http://www.retrosoftware.co.uk/wiki/index.php/RetroReleases)</span>
 
 </div>
-*'[Mountain Panic](/wiki/RetroReleases "wikilink")
+*'[Mountain Panic](RetroReleases "wikilink")
 (launched and on sale at Play Expo 2013) **
 *Posted: 2013-10-27 12:54* |**Retro Software*' is both:
 
@@ -50,16 +50,16 @@ Latest Releases
 
 We provide information on projects currently in development, a forum for programmers and gamers alike to gather opinion and ask questions, as well as a knowledge-base that experts can use to document coding principles, best practices etc. Also available are a number of tools for modern systems, which are intended to make it easier to develop software for such classic machines.
 
-The first commercial release by **Retro Software** was *[ZAP!](/wiki/Zap "wikilink")* for the BBC Micro in May 2009. This was followed up in September 2009 by *[The Krystal Connection](The_Krystal_Connection "wikilink")*. These mid-range Blue Label titles were joined by our eagerly-awaited first premium White Label release, *[Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink")* at R3PLAY in November 2010. *[Mountain Panic](/wiki/Mountain_Panic "wikilink")*, our first wholly original title, was launched at Play Expo in October 2013. All four are available on floppy disc (incl. a free emulator image with each physical purchase) and supplied in a jewel case complete with colour inlay and printed labels.
+The first commercial release by **Retro Software** was *[ZAP!](Zap "wikilink")* for the BBC Micro in May 2009. This was followed up in September 2009 by *[The Krystal Connection](The_Krystal_Connection "wikilink")*. These mid-range Blue Label titles were joined by our eagerly-awaited first premium White Label release, *[Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink")* at R3PLAY in November 2010. *[Mountain Panic](Mountain_Panic "wikilink")*, our first wholly original title, was launched at Play Expo in October 2013. All four are available on floppy disc (incl. a free emulator image with each physical purchase) and supplied in a jewel case complete with colour inlay and printed labels.
 
-Alongside these commercial titles, the **Retro Software** community has continued to produce a steady stream of quality freeware titles, available for download direct from this site. Some of our latest releases are linked above, but there are many more available from our [Releases](/wiki/RetroReleases "wikilink") page.
+Alongside these commercial titles, the **Retro Software** community has continued to produce a steady stream of quality freeware titles, available for download direct from this site. Some of our latest releases are linked above, but there are many more available from our [Releases](RetroReleases "wikilink") page.
 
 Please note, **Retro Software** is and will always be a non-profit initiative and all revenue goes towards the cost of materials and promotion.
-Want to know how to [get started with Retro Software?](/wiki/Faq#How_do_I_get_started_in_this_community.3F "wikilink") or just check out our [Works In Progress (WIP), including playable demos?](ProjectsInDevelopment "wikilink") |}
+Want to know how to [get started with Retro Software?](Faq#How_do_I_get_started_in_this_community.3F "wikilink") or just check out our [Works In Progress (WIP), including playable demos?](ProjectsInDevelopment "wikilink") |}
 {| |-valign="top" |{{\#ev:youtube|1fYjYsTnoXk}}                 
-**[Mountain Panic](/wiki/Mountain_Panic "wikilink") Preview** *(FULL GAME NOW RELEASED!)*
+**[Mountain Panic](Mountain_Panic "wikilink") Preview** *(FULL GAME NOW RELEASED!)*
 Trailer for *Retro Software* and *Papa's Gong*'s 8-bit winter blockbuster!
 *Posted: 2013-05-02* |{{\#ev:youtube|lRI-o4SOtnw}}                 
-**[Blurp](/wiki/Blurp "wikilink")**
+**[Blurp](Blurp "wikilink")**
 (video preview)
 *Posted: 2011-07-27* |}

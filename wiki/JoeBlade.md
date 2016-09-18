@@ -47,7 +47,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Joe Blade Acorn Atom disc/tape images](/wiki/Media:JOEBLADE.zip "wikilink")
+[Joe Blade Acorn Atom disc/tape images](Media:JOEBLADE.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game. Read the included Readme.txt file for more info.
 

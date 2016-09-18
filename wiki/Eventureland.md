@@ -80,8 +80,8 @@ Have fun... it's one of the more frantic Spectrum games you'll play. I hope you 
 
 #### Downloads
 
-[Byte Me](/wiki/Media:Eventureland-Level_1-Byte_Me.zip "wikilink") - .tap ZX Spectrum cassette tape image
-[Byte Me source code](/wiki/Media:Eventureland-Level_1-Byte_Me-src.zip "wikilink") - ZX SPIN emulator's built-in assembler [GNU GPLv3 licensed](http://en.wikipedia.org/wiki/GNU_General_Public_License) source code
+[Byte Me](Media:Eventureland-Level_1-Byte_Me.zip "wikilink") - .tap ZX Spectrum cassette tape image
+[Byte Me source code](Media:Eventureland-Level_1-Byte_Me-src.zip "wikilink") - ZX SPIN emulator's built-in assembler [GNU GPLv3 licensed](http://en.wikipedia.org/wiki/GNU_General_Public_License) source code
 
 ### Level 2 - Console Combat \[Commodore 64, Jason Kelk\]
 
@@ -185,16 +185,16 @@ There are eight different venues to choose from and in each the arrangement of t
 
 #### Downloads
 
-[The Attic Bug in 'SameGame' v1.21](/wiki/Media:AtticBugSameGame1_21.zip "wikilink") - .ssd BBC Micro DFS disc image
+[The Attic Bug in 'SameGame' v1.21](Media:AtticBugSameGame1_21.zip "wikilink") - .ssd BBC Micro DFS disc image
 That joystick thing again. After rewriting the keyboard/joystick routines for MazezaM I changed them for 'AtticBug' as well. The same problems had not occurred in this game but . . . just in case. Many thanks to RichTW for his sage advice. Added RS freeware loading screen.
 
-[The Attic Bug in 'SameGame' v1.2](/wiki/Media:AtticBugSameGame1_2.zip "wikilink") - .ssd BBC Micro DFS disc image
+[The Attic Bug in 'SameGame' v1.2](Media:AtticBugSameGame1_2.zip "wikilink") - .ssd BBC Micro DFS disc image
 Thanks to Samwise's keen eye it was noted that there was a problem with the joystick support - (aside from the fact that there was no mention of it on the title screen). After a little to-and-fro this problem has now been fixed.
 
-[The Attic Bug in 'SameGame' v1.1](/wiki/Media:Attic1_1.zip "wikilink") - .ssd BBC Micro DFS disc image
+[The Attic Bug in 'SameGame' v1.1](Media:Attic1_1.zip "wikilink") - .ssd BBC Micro DFS disc image
 Different box graphics and the level select screen now shows which levels you have completed.
 
-[The Attic Bug in 'SameGame'](/wiki/Media:Attic.zip "wikilink") - .ssd BBC Micro DFS disc image
+[The Attic Bug in 'SameGame'](Media:Attic.zip "wikilink") - .ssd BBC Micro DFS disc image
 The version ready in time for Replay Expo 2011. A few bits of tinkering left to do.
 
 ### Original Request For Ideas Form

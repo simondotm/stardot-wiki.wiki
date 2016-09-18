@@ -295,4 +295,4 @@ If you want to test the above code add the following code above the Screen Start
 Downloads
 ---------
 
-[ LookUpTable640](/wiki/Media:Swift_SpritePlotter_LookUpTable640.zip "wikilink") ( 640 times look up table)
+[ LookUpTable640](Media:Swift_SpritePlotter_LookUpTable640.zip "wikilink") ( 640 times look up table)

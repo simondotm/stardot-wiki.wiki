@@ -10,7 +10,7 @@ Freeware (source code [available on request](mailto:contact@retrosoftware.co.uk)
 
 ### Introduction
 
-The classic shoot-'em-up *[Galaforce](/wiki/Galaforce "wikilink")* was originally released on the BBC Micro and Electron in 1986 by Superior Software. Coded by legendary Acorn programmer Kevin Edwards, he has unearthed and generously shared the source code of the original BBC Micro version with RS and the first attempt to port the game is by our talented Atom coder Kees van Oss.
+The classic shoot-'em-up *[Galaforce](Galaforce "wikilink")* was originally released on the BBC Micro and Electron in 1986 by Superior Software. Coded by legendary Acorn programmer Kevin Edwards, he has unearthed and generously shared the source code of the original BBC Micro version with RS and the first attempt to port the game is by our talented Atom coder Kees van Oss.
 
 <img src="GALAFORCE_BBC_DISC.jpg" title="fig:Galaforce BBC Micro disc cover scan, courtesy of 8bs.com" alt="Galaforce BBC Micro disc cover scan, courtesy of 8bs.com" width="600" />
 ***Galaforce* BBC Micro disc cover scan, courtesy of [8bs.com](http://www.8bs.com/scans/games/disc/GALAFORCE_BBC_DISC.jpg)**   
@@ -63,13 +63,13 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Download
 
-[Galaforce Acorn Atom disc/tape images](/wiki/Media:Atom_Galaforce.zip "wikilink")
+[Galaforce Acorn Atom disc/tape images](Media:Atom_Galaforce.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game, in colour and monochrome. Read the included Readme.txt file for more info.
 
 ##### Atom Development Diary
 
-A [Development Diary](/wiki/GalaforceAtomDevDiary "wikilink") recording the details of the game's development by the author.
+A [Development Diary](GalaforceAtomDevDiary "wikilink") recording the details of the game's development by the author.
 
 ##### Screenshots
 

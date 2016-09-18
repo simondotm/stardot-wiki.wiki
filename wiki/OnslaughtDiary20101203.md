@@ -9,14 +9,14 @@ Onslaught effectively treats the monster sprites as an immense 12 pixel wide blo
 
 The scenery editor is going to be closely based on this code - then all that remains is a map editor, which is going to be the most complicated, but also the one which'll be most fun to use!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101201 "wikilink")* --- *[Next entry &gt;&gt;](OnslaughtDiary20110527 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101201 "wikilink")* --- *[Next entry &gt;&gt;](OnslaughtDiary20110527 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 17:36, 3 December 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 17:36, 3 December 2010 (GMT)
 

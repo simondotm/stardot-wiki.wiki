@@ -101,24 +101,24 @@ Thus 2 more cycles are saved, per 8 bytes, which has no space impact (in fact, i
 
 Well that's all for today. Tomorrow, I've got to start porting the code over to BeebAsm so that I can finally wave goodbye to slow build times and clunky editing. Adiós!
 
-*[Next entry &gt;&gt;](/wiki/OnslaughtDiary20101031 "wikilink")*
+*[Next entry &gt;&gt;](OnslaughtDiary20101031 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   Thought I'd add a place where people can add comments if they're so inclined. It's a bit DIY, but it'll have to do for now.
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 
 <!-- -->
 
 -   Totally awesome and cunning use of both self-modifying code and the zero page to store it in! Nice one mate :)
-    -   [Mattg](/wiki/User%3AMattg "wikilink") 22:40, 19 December 2013 (GMT)
+    -   [Mattg](User%3AMattg "wikilink") 22:40, 19 December 2013 (GMT)
 
 <!-- -->
 
 -   Use the sequence `**~~~~` to automatically add a timestamped signature to the bottom of the comment. (This gets expanded by MediaWiki to the full text when submitted.)
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

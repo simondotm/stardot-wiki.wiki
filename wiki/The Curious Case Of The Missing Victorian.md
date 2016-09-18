@@ -21,11 +21,11 @@ Written using *[The Quill](wikipedia:The_Quill "wikilink")* Adventure Writing Sy
 
 ##### Downloads
 
-[The Curious Case Of The Missing Victorian beta \#3 - .ssd Acorn DFS disc image](/wiki/Media:TCCOTMV_150314.zip "wikilink") - 2014-03-15
-[The Curious Case Of The Missing Victorian beta \#2.2 - .ssd Acorn DFS disc image](/wiki/Media:TCCOTMV_040314.zip "wikilink") - 2014-03-04
-[The Curious Case Of The Missing Victorian beta \#2.1 - .ssd Acorn DFS disc image](/wiki/Media:TCCOTMV_020314.zip "wikilink") - 2014-03-02
-[The Curious Case Of The Missing Victorian beta \#2 - .ssd Acorn DFS disc image](/wiki/Media:TCCOTMV_221113.zip "wikilink") - 2013-11-22
-[The Curious Case Of The Missing Victorian beta \#1 - .ssd Acorn DFS disc image](/wiki/Media:TCCOTMV.zip "wikilink") - 2013-11-10
+[The Curious Case Of The Missing Victorian beta \#3 - .ssd Acorn DFS disc image](Media:TCCOTMV_150314.zip "wikilink") - 2014-03-15
+[The Curious Case Of The Missing Victorian beta \#2.2 - .ssd Acorn DFS disc image](Media:TCCOTMV_040314.zip "wikilink") - 2014-03-04
+[The Curious Case Of The Missing Victorian beta \#2.1 - .ssd Acorn DFS disc image](Media:TCCOTMV_020314.zip "wikilink") - 2014-03-02
+[The Curious Case Of The Missing Victorian beta \#2 - .ssd Acorn DFS disc image](Media:TCCOTMV_221113.zip "wikilink") - 2013-11-22
+[The Curious Case Of The Missing Victorian beta \#1 - .ssd Acorn DFS disc image](Media:TCCOTMV.zip "wikilink") - 2013-11-10
 
 ##### Screenshots
 

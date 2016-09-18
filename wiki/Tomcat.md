@@ -59,8 +59,8 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[F14 Tomcat AtoMMC images](/wiki/Media:F14Tomcat.zip "wikilink")
-[F14 Tomcat AtoMMC images with SID music](/wiki/Media:F14Tomcat-SID.zip "wikilink")
+[F14 Tomcat AtoMMC images](Media:F14Tomcat.zip "wikilink")
+[F14 Tomcat AtoMMC images with SID music](Media:F14Tomcat-SID.zip "wikilink")
 This image archive includes tape, disc and AtoMMC versions of the game. Read the included Readme.txt file for more info.
 
 The sourcefiles are available on request and have to be compiled with the CC65 cross compiler.

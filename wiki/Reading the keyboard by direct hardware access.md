@@ -1,4 +1,4 @@
-*[Sample Code Library](/wiki/SampleCodeLibrary "wikilink") &gt; Reading the keyboard by direct hardware access*
+*[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Reading the keyboard by direct hardware access*
 
 Reading the keyboard by direct hardware access
 ==============================================

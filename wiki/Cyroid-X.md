@@ -7,9 +7,9 @@ TBC
 
 ### Introduction
 
-Revealed at Retro Fusion 08, a long-lost BBC Micro puzzler that evolved from *[Repton: The Lost Realms](/wiki/Repton:_The_Lost_Realms "wikilink")* but was never released.
+Revealed at Retro Fusion 08, a long-lost BBC Micro puzzler that evolved from *[Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink")* but was never released.
 
-Currently, only one levelset exists; however, as the layouts of four of the six screens are very similar to those contained within 'SET A' of *[Repton: The Lost Realms](/wiki/Repton:_The_Lost_Realms "wikilink")* these are to be discarded and instead, 22 brand new screens need to be designed from scratch.
+Currently, only one levelset exists; however, as the layouts of four of the six screens are very similar to those contained within 'SET A' of *[Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink")* these are to be discarded and instead, 22 brand new screens need to be designed from scratch.
 
 Current status:
 

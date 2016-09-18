@@ -15,7 +15,7 @@ Revealed at Retro Fusion 08 and demonstrated a year later at Byte Back, *Repton:
 
 *Repton: The Lost Realms* is a white label Retro Software title.
 
-Formats, price and ordering details are available on the [Pricing Structure](/wiki/Prices "wikilink") page.
+Formats, price and ordering details are available on the [Pricing Structure](Prices "wikilink") page.
 
 *Note: the emulator CD-ROMs are not yet available but, until they are, anyone ordering one of the other physical releases can request an emulator image to be emailed to them, when placing their order*
 
@@ -37,7 +37,7 @@ There are six levels in a set instead of eight as there was in *Repton 3*. Some 
 **[GameCast](http://tech.uk.msn.com/gaming/podcasts.aspx), MSN Tech & Gadgets' regular video games podcast: [Episode \#28 - October 2010, MP3 audio](http://msnvideouk.vo.llnwd.net/d1/msnpodcasts/Tech/MSN_Gamecast_Oct2010.mp3).**
 ''Iain Lee on *Repton: The Lost Realms* and *R3PLAY*, from 48:43.''
 
-**Leila Johnston - [Final Bullet: Iain Lee interview at R3play conference (November 2010)](http://finalbullet.com/) ([WAV audio: 114 MB](http://lei.la/Iain%20Lee%20audio.wav)) ([local MP3 audio: 10.3 MB](/wiki/Media:Shiftrunstop_-_Iain_Lee.mp3 "wikilink"))**
+**Leila Johnston - [Final Bullet: Iain Lee interview at R3play conference (November 2010)](http://finalbullet.com/) ([WAV audio: 114 MB](http://lei.la/Iain%20Lee%20audio.wav)) ([local MP3 audio: 10.3 MB](Media:Shiftrunstop_-_Iain_Lee.mp3 "wikilink"))**
 ''Recorded 6/11/2010 at [R3PLAY](http://www.r3play.info/), Norbreck Castle, Blackpool, UK. *Repton: The Lost Realms* coverage starts at 0:43 and 04:00.''
 
 {{\#ev:vimeo|16592199}}

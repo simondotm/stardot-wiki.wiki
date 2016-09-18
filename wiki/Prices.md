@@ -2,12 +2,12 @@ Retro Software Pricing Structure
 ================================
 
 Titles released in the **Blue Label** range:
-*[Zap!](/wiki/Zap "wikilink")* by Jamie Woodhouse
-*[The Krystal Connection](/wiki/The_Krystal_Connection "wikilink")* by Stephen Smith
+*[Zap!](Zap "wikilink")* by Jamie Woodhouse
+*[The Krystal Connection](The_Krystal_Connection "wikilink")* by Stephen Smith
 
 Titles released in the **White Label** range:
-*[Repton: The Lost Realms](/wiki/Repton:_The_Lost_Realms "wikilink")* by Paras Sidapara & Tom Walker
-[Mountain Panic](/wiki/Mountain_Panic "wikilink") by Dave Footitt
+*[Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink")* by Paras Sidapara & Tom Walker
+[Mountain Panic](Mountain_Panic "wikilink") by Dave Footitt
 
 <table>
 <caption><strong>BBC Micro / Electron Pricing Structure</strong></caption>
@@ -128,5 +128,5 @@ ROW postage &amp; packing<br />
 </tbody>
 </table>
 
-Periodically, batches of our releases are made [available](http://shop.ebay.co.uk/merchant/dllm) by eBay. Please [email](/wiki/ContactAndPress "wikilink") us if you would like to place an order directly.
+Periodically, batches of our releases are made [available](http://shop.ebay.co.uk/merchant/dllm) by eBay. Please [email](ContactAndPress "wikilink") us if you would like to place an order directly.
 

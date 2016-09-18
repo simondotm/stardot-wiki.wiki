@@ -1,14 +1,14 @@
 Retro Software Releases
 =======================
 
-Read about the ***[Pricing Structure](/wiki/Prices "wikilink")*** for all commercial releases from Retro Software and for information on how to order Retro Software releases.
+Read about the ***[Pricing Structure](Prices "wikilink")*** for all commercial releases from Retro Software and for information on how to order Retro Software releases.
 
 Commercial - White Label
 ------------------------
 
 *All purchasers of our commercial physical releases can be provided with an emulator image, on request.*
 
-### [Repton: The Lost Realms](/wiki/Repton:_The_Lost_Realms "wikilink") by Paras Sidapara and Tom Walker
+### [Repton: The Lost Realms](Repton:_The_Lost_Realms "wikilink") by Paras Sidapara and Tom Walker
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/c/cd/Repton-TheLostRealms_Screenshot.png/180px-Repton-TheLostRealms_Screenshot.png>](http://www.retrosoftware.co.uk/reptontlr)</span>
@@ -25,7 +25,7 @@ Revealed at Retro Fusion 08, a long-lost BBC Micro sequel to *Repton 3* that was
 N.B. The REPTON name is used with the kind permission of [Superior Interactive](http://www.superiorinteractive.com/).
 [Discuss Repton: The Lost Realms](http://www.retrosoftware.co.uk/forum/viewforum.php?f=32)
 
-### [Mountain Panic](/wiki/Mountain_Panic "wikilink") by *[Papa's Gong](http://www.papasgong.com/)* (programmer: Dave Footitt, artists: Roger Coe and Chris Hogg)
+### [Mountain Panic](Mountain_Panic "wikilink") by *[Papa's Gong](http://www.papasgong.com/)* (programmer: Dave Footitt, artists: Roger Coe and Chris Hogg)
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/3/33/MountainPanicInGame1.png/180px-MountainPanicInGame1.png>](http://www.retrosoftware.co.uk/mountainpanic)</span>
@@ -35,10 +35,10 @@ N.B. The REPTON name is used with the kind permission of [Superior Interactive](
 *Target Systems:* **BBC Microcomputer**
 *Licence:* Non-Profit Commercial
 *Release Date:* v1.0 - 12 October 2013 / **<span style="color:#C00000">v1.2 - 15 November 2013</span>
-*Developed in:* [BeebAsm](/wiki/BeebAsm "wikilink") 6502 assembler
+*Developed in:* [BeebAsm](BeebAsm "wikilink") 6502 assembler
 *Number of Players:* 1
 *Joystick Support?:* Yes (1 player, digital)
-**<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [on request](/wiki/ContactAndPress "wikilink")</span>'''
+**<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [on request](ContactAndPress "wikilink")</span>'''
 
 <div class="floatleft">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png>](http://www.retrosoftware.co.uk/mountainpanic#Downloads)</span>
@@ -52,7 +52,7 @@ Commercial - Blue Label
 
 *All purchasers of our commercial physical releases can be provided with an emulator image, on request.*
 
-### [The Krystal Connection](/wiki/The_Krystal_Connection "wikilink") by Stephen Smith
+### [The Krystal Connection](The_Krystal_Connection "wikilink") by Stephen Smith
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/a/a7/TheKrystalConnection_Screenshot1.png/180px-TheKrystalConnection_Screenshot1.png>](http://www.retrosoftware.co.uk/krystal)</span>
@@ -68,7 +68,7 @@ Commercial - Blue Label
 A classic single-screen platformer, originally scheduled to be published by Melbourne House in 1985/86. *The Krystal Connection* was released at [Acorn World 2009](http://www.acornworld.co.uk/) on September 12th 2009 in Huddersfield.
 [Discuss The Krystal Connection](http://www.retrosoftware.co.uk/forum/viewforum.php?f=33)
 
-### [Zap](/wiki/Zap "wikilink") by Jamie Woodhouse
+### [Zap](Zap "wikilink") by Jamie Woodhouse
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/4/4f/Zap1.png/180px-Zap1.png>](http://www.retrosoftware.co.uk/zap)</span>
@@ -89,7 +89,7 @@ Freeware
 
 *All of our freeware releases are available for free download, many including source code and a printable inlay cover design which can be used to make up your own physical copy.*
 
-### [The Arcade Adventure Design Kit](/wiki/AADK "wikilink") by Christopher Dewhurst
+### [The Arcade Adventure Design Kit](AADK "wikilink") by Christopher Dewhurst
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/f/f9/AADKbbcelectronstd.png/180px-AADKbbcelectronstd.png>](http://www.retrosoftware.co.uk/aadk)</span>
@@ -110,7 +110,7 @@ Freeware
 *The Arcade Adventure Design Kit* is a comprehensive games designer for creating Acorn graphical arcade adventures and comes complete with a full example adventure: *Castle Blacknight*.
 [Discuss The Arcade Adventure Design Kit](http://www.retrosoftware.co.uk/forum/viewforum.php?f=48)
 
-### [Atomic Chuckie Egg](/wiki/Atomic_Chuckie_Egg "wikilink") by Kees van Oss
+### [Atomic Chuckie Egg](Atomic_Chuckie_Egg "wikilink") by Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/f/f2/AtomicChuckieEggLevel1.png/180px-AtomicChuckieEggLevel1.png>](http://www.retrosoftware.co.uk/atomicce)</span>
@@ -135,7 +135,7 @@ Strikingly faithful and long-awaited new port of the 80s classic platformer to t
 This new release is an accurate version of the original Electron title..
 [Discuss Atomic Chuckie Egg](http://www.retrosoftware.co.uk/forum/viewforum.php?f=76)
 
-### [Carnivale](/wiki/Carnivale "wikilink") by Richard Broadhurst
+### [Carnivale](Carnivale "wikilink") by Richard Broadhurst
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/e/ef/Carnivale_thumbnail.png>](http://www.retrosoftware.co.uk/wiki/index.php/Carnivale)</span>
@@ -156,7 +156,7 @@ This new release is an accurate version of the original Electron title..
 New port of Carnival to the BBC Micro.
 [Discuss Carnivale](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=877)
 
-### [Castle Raider](/wiki/Castle_Raider "wikilink") by David Boddie
+### [Castle Raider](Castle_Raider "wikilink") by David Boddie
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/5/5b/2014-12-13-Castle-Raider-action.png>](http://www.retrosoftware.co.uk/castleraider)</span>
@@ -174,7 +174,7 @@ New port of Carnival to the BBC Micro.
 A side-on castle storming platformer using similar scrolling techniques to [Micro Power](wikipedia:Micro_Power "wikilink")'s *Moon Raider* for the Electron and inspired by [Program Power](wikipedia:Program_Power "wikilink")'s *Castle Quest* for the BBC Micro, which never reached the Electron.
 [Discuss Castle Raider](http://www.retrosoftware.co.uk/forum/viewforum.php?f=88)
 
-### [Tomcat](/wiki/Tomcat "wikilink") by Adam Polanski & Kees van Oss
+### [Tomcat](Tomcat "wikilink") by Adam Polanski & Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/b/b8/F14-play180x180.png>](http://www.retrosoftware.co.uk/wiki/index.php?title=Tomcat)</span>
@@ -196,7 +196,7 @@ Port of the original arcade adventure from the 1989 Electron version.
 </div>
 This new release is an accurate version of the original Electron title..
 
-### [Galaforce](/wiki/Galaforce "wikilink") by Kevin Edwards and Kees van Oss
+### [Galaforce](Galaforce "wikilink") by Kevin Edwards and Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/f/f4/AtomGalaforceZone1.png/180px-AtomGalaforceZone1.png>](http://www.retrosoftware.co.uk/galaforce)</span>
@@ -219,7 +219,7 @@ This new release is an accurate version of the original Electron title..
 New port of the 80s classic alien invader shoot-'em-up from *Superior Software*, originally created by legendary Acorn coder, Kevin Edwards.
 [Discuss Galaforce](http://www.retrosoftware.co.uk/forum/viewforum.php?f=78)
 
-### [Hard Hat Harry](/wiki/Hard_Hat_Harry "wikilink") by Tom Walker
+### [Hard Hat Harry](Hard_Hat_Harry "wikilink") by Tom Walker
 
 ***Ports: Kees van Oss (Atom)***
 
@@ -244,7 +244,7 @@ An 8-bit platform game specifically designed to be started and finished within t
 ***Update:*** Now ported to the Acorn Atom by Kees van Oss.
 [Discuss Hard Hat Harry](http://www.retrosoftware.co.uk/forum/viewforum.php?f=66)
 
-### [Hard Hat Harry 2](/wiki/Hard_Hat_Harry_2 "wikilink") by Tom Walker
+### [Hard Hat Harry 2](Hard_Hat_Harry_2 "wikilink") by Tom Walker
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/2/2f/Hhh2-game2.png/180px-Hhh2-game2.png>](http://www.retrosoftware.co.uk/hardhatharry2)</span>
@@ -262,10 +262,10 @@ An 8-bit platform game specifically designed to be started and finished within t
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png>](http://www.retrosoftware.co.uk/hardhatharry2#Downloads)</span>
 
 </div>
-A full 62 screen arcade adventure sequel to the [original 1983-inspired platformer](/wiki/Hard_Hat_Harry "wikilink"), released a year ago. Set 28 years after the previous game, Hard Hat Harry Jr. follows in his famous father's footsteps and enters the caverns beneath a new arts centre as another work experience kid, but things go awry when a stray spanner flies towards our unwitting hero.
+A full 62 screen arcade adventure sequel to the [original 1983-inspired platformer](Hard_Hat_Harry "wikilink"), released a year ago. Set 28 years after the previous game, Hard Hat Harry Jr. follows in his famous father's footsteps and enters the caverns beneath a new arts centre as another work experience kid, but things go awry when a stray spanner flies towards our unwitting hero.
 [Discuss Hard Hat Harry 2](http://www.retrosoftware.co.uk/forum/viewforum.php?f=81)
 
-### [Hyper Viper](/wiki/HyperViper "wikilink") by Kenton Price
+### [Hyper Viper](HyperViper "wikilink") by Kenton Price
 
 ***Ports: Kees van Oss (Atom)***
 
@@ -278,7 +278,7 @@ A full 62 screen arcade adventure sequel to the [original 1983-inspired platform
 *Target Systems:* **BBC Microcomputer/Electron, Atom**
 *Licence:* [Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-nc-sa/3.0/)
 *Release Date:* 29 January 2011 (BBC Micro/Electron), 2 February 2012 (Atom)
-*Developed in:* BBC Micro/Electron: BBC BASIC assembler originally, converted to [BeebAsm](/wiki/BeebAsm "wikilink") assembler, Atom: 2500AD cross compiler 6502 version assembler
+*Developed in:* BBC Micro/Electron: BBC BASIC assembler originally, converted to [BeebAsm](BeebAsm "wikilink") assembler, Atom: 2500AD cross compiler 6502 version assembler
 *Number of Players:* 1
 *Joystick Support?:* BBC Micro/Electron: Yes (1 player, digital), Atom: No
 
@@ -313,7 +313,7 @@ This is a BBC Micro homage to Bip, the popular two player public domain game rel
 
 [Discuss jBiplane](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=905)
 
-### [Jet Set Miner](/wiki/Jet_Set_Miner "wikilink") by Tom Walker
+### [Jet Set Miner](Jet_Set_Miner "wikilink") by Tom Walker
 
 ***Ports: Kees van Oss (Atom)***
 
@@ -339,7 +339,7 @@ A 'highly original' platform game originally coded for the C64 for the 2003 Mini
 ***Update:*** Now ported to the Acorn Atom by Kees van Oss, including a brand-new level editor.
 [Discuss Jet Set Miner](http://www.retrosoftware.co.uk/forum/viewforum.php?f=82)
 
-### [Jet Set Willy](/wiki/JetSetWilly "wikilink") by Matthew Smith & Kees van Oss
+### [Jet Set Willy](JetSetWilly "wikilink") by Matthew Smith & Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/0/0d/JSW-play180x180.png>](http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly)</span>
@@ -362,7 +362,7 @@ Port of the original arcade adventure from the 1985 Electron version.
 </div>
 This new release is an accurate version of the original Electron title..
 
-### [Jet Set Willy 2](/wiki/JetSetWilly2 "wikilink") by Matthew Smith & Kees van Oss
+### [Jet Set Willy 2](JetSetWilly2 "wikilink") by Matthew Smith & Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/3/34/JSW2-play180x180.png>](http://www.retrosoftware.co.uk/wiki/index.php?title=JetSetWilly2)</span>
@@ -385,7 +385,7 @@ Port of the original arcade adventure from the 1986 Electron version.
 </div>
 This new release is an accurate version of the original Electron title..
 
-### [Joe Blade](/wiki/JoeBlade "wikilink") by Wayne Dobson & Kees van Oss
+### [Joe Blade](JoeBlade "wikilink") by Wayne Dobson & Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/d/d5/JoeBladePlay3-180x180.PNG>](http://www.retrosoftware.co.uk/joeblade)</span>
@@ -409,7 +409,7 @@ Port of the original arcade adventure from the 1988 Electron version.
 This new release is an accurate version of the original Electron title..
 [Discuss Atomic Joe Blade](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=889)
 
-### [JSnake](/wiki/JSnake "wikilink") by jbnbeeb
+### [JSnake](JSnake "wikilink") by jbnbeeb
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/7/7e/JSnake1.png/180px-JSnake1.png>](http://www.retrosoftware.co.uk/jsnake)</span>
@@ -430,7 +430,7 @@ This new release is an accurate version of the original Electron title..
 A simple implementation of the classic Snake game, this project is the author's first foray into assembly language games programming on the Beeb.
 [Discuss JSnake](http://www.retrosoftware.co.uk/forum/viewforum.php?f=94)
 
-### [Jungle Journey](/wiki/Jungle_Journey "wikilink") by David Boddie
+### [Jungle Journey](Jungle_Journey "wikilink") by David Boddie
 
 ***Ports: Kees van Oss (Atom)***
 
@@ -455,7 +455,7 @@ An attempt to bring a *Sabre Wulf*-type jungle exploration and escape game to th
 ***Update:*** Now ported to the Acorn Atom by Kees van Oss.
 [Discuss Jungle Journey](http://www.retrosoftware.co.uk/forum/viewforum.php?f=84)
 
-### [MazezaM](/wiki/MazezaM "wikilink") by Kian Vincent
+### [MazezaM](MazezaM "wikilink") by Kian Vincent
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/b/bf/Mazezam-ingame1.png/180px-Mazezam-ingame1.png>](http://www.retrosoftware.co.uk/mazezam)</span>
@@ -465,7 +465,7 @@ An attempt to bring a *Sabre Wulf*-type jungle exploration and escape game to th
 *Target Systems:* **BBC Microcomputer, Electron**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)
 *Release Date:* 12 April 2012
-*Developed in:* [BeebAsm](/wiki/BeebAsm "wikilink") 6502 assembler, using [SWIFT](/wiki/SWIFT "wikilink")
+*Developed in:* [BeebAsm](BeebAsm "wikilink") 6502 assembler, using [SWIFT](SWIFT "wikilink")
 *Number of Players:* 1
 *Joystick Support?:* BBC Microcomputer: Yes (1 player, digital), Electron: Yes (1 player, digital),
 
@@ -476,7 +476,7 @@ An attempt to bring a *Sabre Wulf*-type jungle exploration and escape game to th
 Port of Malcolm Tyrrell's 2002 ZX Spectrum block-sliding puzzle game with three new additional head-scratching level sets. Both the BBC and Electron versions also contain a level designer which will produce a full, standalone version of the game.
 [Discuss MazezaM](http://www.retrosoftware.co.uk/forum/viewforum.php?f=75)
 
-### [Mixed Grill March](/wiki/Mixed_Grill_March "wikilink") by Jools Henn
+### [Mixed Grill March](Mixed_Grill_March "wikilink") by Jools Henn
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/b/ba/Mgm_level_1.png/180px-Mgm_level_1.png>](http://www.retrosoftware.co.uk/mixedgrillmarch)</span>
@@ -486,7 +486,7 @@ Port of Malcolm Tyrrell's 2002 ZX Spectrum block-sliding puzzle game with three 
 *Target Systems:* **BBC Microcomputer, Electron (unofficial)**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)
 *Release Date:* 19 May 2012
-*Developed in:* [Ophis](https://hkn.eecs.berkeley.edu/~mcmartin/ophis/) 6502 assembler, using [SWIFT](/wiki/SWIFT "wikilink")
+*Developed in:* [Ophis](https://hkn.eecs.berkeley.edu/~mcmartin/ophis/) 6502 assembler, using [SWIFT](SWIFT "wikilink")
 *Number of Players:* 1
 *Joystick Support?:* No
 
@@ -498,7 +498,7 @@ A BBC Micro homage to Namco Bandai Games' eccentric WiiWare title *[Muscle March
 ***Update:*** An unofficial lazy port to the Acorn Electron is available [in the forum](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=69&t=811)
 [Discuss Mixed Grill March](http://www.retrosoftware.co.uk/forum/viewforum.php?f=69)
 
-### [Nyan SID](/wiki/Nyan_SID "wikilink") by Pitfall Jones
+### [Nyan SID](Nyan_SID "wikilink") by Pitfall Jones
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/4/45/Nyansid.jpg/180px-Nyansid.jpg>](http://www.retrosoftware.co.uk/nyansid)</span>
@@ -508,7 +508,7 @@ A BBC Micro homage to Namco Bandai Games' eccentric WiiWare title *[Muscle March
 *Target Systems:* **BBC Microcomputer**
 *Licence:* Freeware, but you must not make copies of the product itself, other than for personal use, or re-distribute it.
 *Release Date:* 29 April 2012
-*Developed in:* [BeebAsm](/wiki/BeebAsm "wikilink") 6502 assembler and a custom version of [BeebEm](http://www.mkw.me.uk/beebem/) that saves out the 6502 registers etc.
+*Developed in:* [BeebAsm](BeebAsm "wikilink") 6502 assembler and a custom version of [BeebEm](http://www.mkw.me.uk/beebem/) that saves out the 6502 registers etc.
 *Number of Players:* 1
 *Joystick Support?:* No
 
@@ -516,10 +516,10 @@ A BBC Micro homage to Namco Bandai Games' eccentric WiiWare title *[Muscle March
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/2/24/Demodlavailable.png/40px-Demodlavailable.png>](http://www.retrosoftware.co.uk/nyansid#Downloads)</span>
 
 </div>
-A MODE 2 *Acornsoft*-style arcade game inspired by CRTC's *[beebnyan](http://www.pouet.net/prod.php?which=57734)* demo, a BBC Micro implementation of the *[Nyan Cat](https://en.wikipedia.org/wiki/Nyan_Cat)* internet meme. Uploaded in April 2011, the original [*Nyan Cat* YouTube video](http://www.youtube.com/watch?v=QH2-TGUlwu4) merged a Japanese pop song with an animated cartoon cat that has the body of a [Pop-Tart](wikipedia:Pop-Tarts "wikilink"), flying through space and leaving a rainbow trail behind it. To date, it has received over 70 million views in total. *Nyan SID* fully supports the *[BeebSID](/wiki/BeebSID "wikilink")* add-on and, if one is connected, will run with an optional enhanced SID soundtrack.
+A MODE 2 *Acornsoft*-style arcade game inspired by CRTC's *[beebnyan](http://www.pouet.net/prod.php?which=57734)* demo, a BBC Micro implementation of the *[Nyan Cat](https://en.wikipedia.org/wiki/Nyan_Cat)* internet meme. Uploaded in April 2011, the original [*Nyan Cat* YouTube video](http://www.youtube.com/watch?v=QH2-TGUlwu4) merged a Japanese pop song with an animated cartoon cat that has the body of a [Pop-Tart](wikipedia:Pop-Tarts "wikilink"), flying through space and leaving a rainbow trail behind it. To date, it has received over 70 million views in total. *Nyan SID* fully supports the *[BeebSID](BeebSID "wikilink")* add-on and, if one is connected, will run with an optional enhanced SID soundtrack.
 [Discuss Nyan SID](http://www.retrosoftware.co.uk/forum/viewforum.php?f=90)
 
-### [Repton](/wiki/Repton "wikilink") by Tim Tyler & Kees van Oss
+### [Repton](Repton "wikilink") by Tim Tyler & Kees van Oss
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/d/d8/AtomicReptonInGame1.png/180px-AtomicReptonInGame1.png>](http://www.retrosoftware.co.uk/repton)</span>
@@ -541,7 +541,7 @@ Faithful new port of [*Superior Software*](http://www.superiorsoftware.co.uk/)'s
 N.B. The modern *Repton* series continues to be developed by *[Superior Interactive](http://www.superiorinteractive.com/)* for Windows and iOS platforms.
 [Discuss Repton](http://www.retrosoftware.co.uk/forum/viewforum.php?f=91)
 
-### [Sparse Invaders](/wiki/Sparse_Invaders "wikilink") by Neil Beresford
+### [Sparse Invaders](Sparse_Invaders "wikilink") by Neil Beresford
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/5/56/Invadersv04_03.jpg/180px-Invadersv04_03.jpg>](http://www.retrosoftware.co.uk/sparseinvaders)</span>
@@ -551,7 +551,7 @@ N.B. The modern *Repton* series continues to be developed by *[Superior Interact
 *Target Systems:* **BBC Microcomputer**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)
 *Release Date:* 7 November 2009
-*Developed in:* [Ophis](https://hkn.eecs.berkeley.edu/~mcmartin/ophis/) 6502 assembler, using [SWIFT](/wiki/SWIFT "wikilink")
+*Developed in:* [Ophis](https://hkn.eecs.berkeley.edu/~mcmartin/ophis/) 6502 assembler, using [SWIFT](SWIFT "wikilink")
 *Number of Players:* 1
 *Joystick Support?:* No
 
@@ -562,7 +562,7 @@ N.B. The modern *Repton* series continues to be developed by *[Superior Interact
 For a time known as *Pants Invaders*, this work is described by the author as a naff version of Taito's Space Invaders. Includes fully commented GPL source code for this simple P65 assembler arcade clone, which is designed for use with the SWIFT IDE as an extensible base for further projects.
 [Discuss Sparse Invaders](http://www.retrosoftware.co.uk/forum/viewforum.php?f=42)
 
-### [System-Generated Adventures and Ports](/wiki/SGAP "wikilink") by Andy Ford
+### [System-Generated Adventures and Ports](SGAP "wikilink") by Andy Ford
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/9/94/G1.jpg/180px-G1.jpg>](http://www.retrosoftware.co.uk/SGAP)</span>
@@ -583,7 +583,7 @@ For a time known as *Pants Invaders*, this work is described by the author as a 
 An on-going project to bring a selection of new adventures to the BBC Micro, including some conversions of games originally released for the Spectrum. Each title will either be ported directly, or re-implemented using a suitable adventure creation system, such as *[The Quill](wikipedia:The_Quill "wikilink")* or *[Graphic Adventure Creator](wikipedia:Graphic_Adventure_Creator "wikilink")*, as appropriate.
 [Discuss System-Generated Adventures and Ports](http://www.retrosoftware.co.uk/forum/viewforum.php?f=89)
 
-### [Farmyard Fun](/wiki/Farmyard_Fun "wikilink") by Mark W
+### [Farmyard Fun](Farmyard_Fun "wikilink") by Mark W
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/0/0f/FarmyardFun2008.png/180px-FarmyardFun2008.png>](http://www.retrosoftware.co.uk/farmyardfun)</span>
@@ -608,7 +608,7 @@ MODE 7 text adventure, originally written in 1989. You start in your farmhouse w
 Hardware
 --------
 
-### [BeebSID](/wiki/BeebSID "wikilink") by Martin Barr and Tom Walker
+### [BeebSID](BeebSID "wikilink") by Martin Barr and Tom Walker
 
 <div class="floatright">
 <span class="plainlinks">[<http://www.retrosoftware.co.uk/wiki/images/thumb/d/d5/BeebSID_complete.JPG/180px-BeebSID_complete.JPG>](http://www.retrosoftware.co.uk/beebsid)</span>

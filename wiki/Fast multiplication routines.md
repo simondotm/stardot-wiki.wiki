@@ -1,4 +1,4 @@
-*[Sample Code Library](/wiki/SampleCodeLibrary "wikilink") &gt; Fast multiplication routines*
+*[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Fast multiplication routines*
 
 Fast multiplication routines in 6502
 ====================================

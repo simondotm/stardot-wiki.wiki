@@ -87,17 +87,17 @@ These are its main features:
 
 ### Swift Books
 
-Swift supports books in PDF format. **[Click here for a demonstration](/wiki/Media:BooksDemo.zip "wikilink")** of how books can be used.
+Swift supports books in PDF format. **[Click here for a demonstration](Media:BooksDemo.zip "wikilink")** of how books can be used.
 
 **Important : You need at least version 7 of Adobe PDF Reader to use the books facility.**
 
 If you want to add your own books please examine the "definition.txt" file that accompanies each book. Here are the currently available books.
 
-[Advanced user guide](/wiki/Media:BBC_Microcomputer_Advanced_User_Guide.zip "wikilink") Suitable only for Version 4.2 beta 2 and above of Swift
+[Advanced user guide](Media:BBC_Microcomputer_Advanced_User_Guide.zip "wikilink") Suitable only for Version 4.2 beta 2 and above of Swift
 
-[Master Advanced user guide](/wiki/Media:MasterAdvRef.zip "wikilink") (Note, this file has been altered slightly from the original to maintain correct page order, if the original creator objects please contact me.) (Version 4.2 beta 2 and above)
+[Master Advanced user guide](Media:MasterAdvRef.zip "wikilink") (Note, this file has been altered slightly from the original to maintain correct page order, if the original creator objects please contact me.) (Version 4.2 beta 2 and above)
 
-[Swift Sprite Data Formats](/wiki/Media:Sprite_Data_Formats.zip "wikilink") Explanation of how sprites are stored by Swift (Version 4.1 beta 5 and above)
+[Swift Sprite Data Formats](Media:Sprite_Data_Formats.zip "wikilink") Explanation of how sprites are stored by Swift (Version 4.1 beta 5 and above)
 
 ------------------------------------------------------------------------
 
@@ -133,13 +133,13 @@ Several tutorial videos are available to guide you through the Swift set up and 
 
 It is recommended that you download the P65 assembler documentation from <http://hkn.berkeley.edu/~mcmartin/P65> as the videos are not really a tutorial in P65 6502 assembler; rather a tutorial in the use of Swift (although some areas of P65 are highlighted).
 
--   **[FirstRun](/wiki/Media:SwiftFirstRun.zip "wikilink") (3.5mb zipped)**
+-   **[FirstRun](Media:SwiftFirstRun.zip "wikilink") (3.5mb zipped)**
       
     How to set up Swift when you run it for the very first time
 
 <!-- -->
 
--   **[Tutorial 1](/wiki/Media:SwiftTutorial1.zip "wikilink") (10mb zipped)**
+-   **[Tutorial 1](Media:SwiftTutorial1.zip "wikilink") (10mb zipped)**
       
     Creating a new project.
 
@@ -151,7 +151,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 2](/wiki/Media:SwiftTutorial2.zip "wikilink") (16mb zipped)**
+-   **[Tutorial 2](Media:SwiftTutorial2.zip "wikilink") (16mb zipped)**
       
     Copying existings files into your project
 
@@ -161,7 +161,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 3](/wiki/Media:SwiftTutorial3.zip "wikilink") (15mb zipped)**
+-   **[Tutorial 3](Media:SwiftTutorial3.zip "wikilink") (15mb zipped)**
       
     Error Throwback
 
@@ -171,7 +171,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 4](/wiki/Media:Swifttutorial4.zip "wikilink") (25mb zipped)**
+-   **[Tutorial 4](Media:Swifttutorial4.zip "wikilink") (25mb zipped)**
       
     More on writing modular code using extra Swift facilities
 
@@ -191,7 +191,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 5](/wiki/Media:SwiftTutorial5.zip "wikilink") (21mb zipped)**
+-   **[Tutorial 5](Media:SwiftTutorial5.zip "wikilink") (21mb zipped)**
       
     Macros
 
@@ -199,7 +199,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 6](/wiki/Media:SwiftTutorial6.zip "wikilink") (22mb zipped)**
+-   **[Tutorial 6](Media:SwiftTutorial6.zip "wikilink") (22mb zipped)**
       
     Including Binary (raw data) files in a project
 
@@ -207,7 +207,7 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 7](/wiki/Media:SwiftTutorial7.zip "wikilink") (23mb zipped)**
+-   **[Tutorial 7](Media:SwiftTutorial7.zip "wikilink") (23mb zipped)**
       
     New Project manager window in Swift Ver. 2.0
 
@@ -217,19 +217,19 @@ It is recommended that you download the P65 assembler documentation from <http:/
 
 <!-- -->
 
--   **[Tutorial 8](/wiki/Media:SwiftTutorial8.zip "wikilink") (23mb zipped)**
+-   **[Tutorial 8](Media:SwiftTutorial8.zip "wikilink") (23mb zipped)**
       
     Using the Sprite Editor
 
 <!-- -->
 
--   **[Tutorial 9](/wiki/Media:SwiftTutorial9.zip "wikilink") (23mb zipped)**
+-   **[Tutorial 9](Media:SwiftTutorial9.zip "wikilink") (23mb zipped)**
       
     Using the animation facilities. Other new sprite editing additions.
 
 <!-- -->
 
--   **[Tutorial 10](/wiki/Media:SwiftTutorial10.zip "wikilink") (696K zipped)**
+-   **[Tutorial 10](Media:SwiftTutorial10.zip "wikilink") (696K zipped)**
       
     Writing BASIC programs and running in emulator.
 

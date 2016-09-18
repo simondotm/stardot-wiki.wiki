@@ -15,7 +15,7 @@ A proficient BASIC programmer from an early age, the author of *JSnake* has been
 
 [Discuss JSnake](http://www.retrosoftware.co.uk/forum/viewforum.php?f=94)
 
-Click [here](/wiki/JSnakeDevDiary "wikilink") for a [Development Diary](JSnakeDevDiary "wikilink") recording the details of the game's development by the author.
+Click [here](JSnakeDevDiary "wikilink") for a [Development Diary](JSnakeDevDiary "wikilink") recording the details of the game's development by the author.
 
 ### Platforms
 

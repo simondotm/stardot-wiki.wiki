@@ -1,1 +1,1 @@
-You should automatically be redirected to [Sparse Invaders](/wiki/Sparse_Invaders/)
+You should automatically be redirected to [Sparse Invaders](/wiki/Sparse Invaders/)

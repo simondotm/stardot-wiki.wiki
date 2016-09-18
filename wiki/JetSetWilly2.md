@@ -58,7 +58,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Jet Set Willy 2 tape/disc/AtoMMC images](/wiki/Media:JSW2.zip "wikilink")
+[Jet Set Willy 2 tape/disc/AtoMMC images](Media:JSW2.zip "wikilink")
 
 This image archive includes tape, disc and AtoMMC versions of the game. Read the included Readme.txt file for more info.
 

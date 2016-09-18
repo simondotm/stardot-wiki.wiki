@@ -1,4 +1,4 @@
-*[Sample Code Library](/wiki/SampleCodeLibrary "wikilink") &gt; Linear time bucket sort*
+*[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Linear time bucket sort*
 
 Linear time bucket sort
 =======================

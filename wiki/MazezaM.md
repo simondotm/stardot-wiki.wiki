@@ -62,41 +62,41 @@ The archives for the BBC & Electron versions contain full instructions for the l
 
 The disc image will autoboot or can be run using ' CH."LOADER" '.
 
-<span style="font-variant:small-caps">BBC Micro Model B/Master 128:</span> [MazezaM Complete v1.0](/wiki/Media:MazezaM_Complete_v1.0_BBC.zip "wikilink") - *Contains 4 level sets and level designer. The archive also contains separate tape images of the 4 level sets, plus artwork for both disk and tape versions and an 'Instructions' insert. Finally, after being thoroughly inspired by Jason Kelk's type-in game in Retro Gamer \#100, I have also thrown in a type-in listing for them, although I don't expect anyone to be foolhardy enough to ever use them.*
+<span style="font-variant:small-caps">BBC Micro Model B/Master 128:</span> [MazezaM Complete v1.0](Media:MazezaM_Complete_v1.0_BBC.zip "wikilink") - *Contains 4 level sets and level designer. The archive also contains separate tape images of the 4 level sets, plus artwork for both disk and tape versions and an 'Instructions' insert. Finally, after being thoroughly inspired by Jason Kelk's type-in game in Retro Gamer \#100, I have also thrown in a type-in listing for them, although I don't expect anyone to be foolhardy enough to ever use them.*
 
-<span style="font-variant:small-caps">Electron:</span> [MazezaM\_Elk\_Complete\_v1.0](/wiki/Media:MazezaM_Elk_Complete_v1.0.zip "wikilink") - *Now with designer, joystick support and nicer selection screen too.*
+<span style="font-variant:small-caps">Electron:</span> [MazezaM\_Elk\_Complete\_v1.0](Media:MazezaM_Elk_Complete_v1.0.zip "wikilink") - *Now with designer, joystick support and nicer selection screen too.*
 
-<span style="font-variant:small-caps">Source code:</span> [MazezaM source files](/wiki/Media:MazezaM_sources_BBC_%26_Elk.zip "wikilink") - *Complete source files for both BBC & Electron versions*
+<span style="font-variant:small-caps">Source code:</span> [MazezaM source files](Media:MazezaM_sources_BBC_%26_Elk.zip "wikilink") - *Complete source files for both BBC & Electron versions*
 
 ###### Older versions
 
 <span style="font-variant:small-caps">BBC Micro Model B/Master 128</span>
 The disc image will autoboot or can be run using ' CH."MENU" '.
 
-[MazezaM v2.1](/wiki/Media:MazezaMGemini_2_1.zip "wikilink") - *A couple of levels shifted about for a steadier learning curve and level 10 made a wee bit sneakier.*
-[MazezaM v2.0](/wiki/Media:MazezaMGemini.zip "wikilink") - *Version 2 includes another 39 levels to make your brain ache just a little bit more.*
+[MazezaM v2.1](Media:MazezaMGemini_2_1.zip "wikilink") - *A couple of levels shifted about for a steadier learning curve and level 10 made a wee bit sneakier.*
+[MazezaM v2.0](Media:MazezaMGemini.zip "wikilink") - *Version 2 includes another 39 levels to make your brain ache just a little bit more.*
 
 'The disc image will autoboot or can be run using ' CH."LOADER" '.
 
-[MazezaM v1.33](/wiki/Media:MazezaM_BBC_v1_33.zip "wikilink") - ''Another improvement inspired by work on the Electron version. The ghosting effect was much less noticeable on the Beeb but, once you know it's there ... ''
-[MazezaM v1.32](/wiki/Media:MazezaM_BBC_v1_32.zip "wikilink") - ''While working on the Electron version I had to come up with a faster routine for drawing the background bricks. This new routine was subsequently used in the Beeb version too. ''
-[MazezaM v1.31](/wiki/Media:MazezaM_BBC_v1_31.zip "wikilink") - ''Found the bug preventing the game from running on the Master. ''
-[MazezaM v1.3](/wiki/Media:MazezaM_BBC_v1_3.zip "wikilink") - *I have moved the code down 1 page to &1800 to make room for my 'The Wumpus Room' level and a little bit of future tinkering. This also entailed a small amount of recoding as it is wider than all the other levels. So long as I haven't made any calamatous mistakes and this survives the no doubt vigorous play-testing that it will receive, then it should be the version promoted to 'release' status.*
-[MazezaM v1.2](/wiki/Media:MazezaM_BBC_v1_2.zip "wikilink") - *Just a few minor tweaks this one. Moved some storage into zero page for added oomph and also saved a few bytes in the process.*
-[MazezaM v1.1](/wiki/Media:MazezaM_BBC_v1_1.zip "wikilink") - *Thanks to Pitfall and Dave M, the 'Up' and 'Down' keys have now been remapped to make them more Beeb-like, as has the 'Restart' function which is now via the 'Esc' key. Added spanky new 'Retro Software' loading screen. Saved a few bytes. Added a few more. Now have 15 bytes free.*
-[MazezaM v1.0](/wiki/Media:MazezaM_BBC.zip "wikilink")
+[MazezaM v1.33](Media:MazezaM_BBC_v1_33.zip "wikilink") - ''Another improvement inspired by work on the Electron version. The ghosting effect was much less noticeable on the Beeb but, once you know it's there ... ''
+[MazezaM v1.32](Media:MazezaM_BBC_v1_32.zip "wikilink") - ''While working on the Electron version I had to come up with a faster routine for drawing the background bricks. This new routine was subsequently used in the Beeb version too. ''
+[MazezaM v1.31](Media:MazezaM_BBC_v1_31.zip "wikilink") - ''Found the bug preventing the game from running on the Master. ''
+[MazezaM v1.3](Media:MazezaM_BBC_v1_3.zip "wikilink") - *I have moved the code down 1 page to &1800 to make room for my 'The Wumpus Room' level and a little bit of future tinkering. This also entailed a small amount of recoding as it is wider than all the other levels. So long as I haven't made any calamatous mistakes and this survives the no doubt vigorous play-testing that it will receive, then it should be the version promoted to 'release' status.*
+[MazezaM v1.2](Media:MazezaM_BBC_v1_2.zip "wikilink") - *Just a few minor tweaks this one. Moved some storage into zero page for added oomph and also saved a few bytes in the process.*
+[MazezaM v1.1](Media:MazezaM_BBC_v1_1.zip "wikilink") - *Thanks to Pitfall and Dave M, the 'Up' and 'Down' keys have now been remapped to make them more Beeb-like, as has the 'Restart' function which is now via the 'Esc' key. Added spanky new 'Retro Software' loading screen. Saved a few bytes. Added a few more. Now have 15 bytes free.*
+[MazezaM v1.0](Media:MazezaM_BBC.zip "wikilink")
 
-[MazezaM In Da 80s](/wiki/Media:MazezaMInDa80s.zip "wikilink") - *A special set created in honour of the 2011 event.*
+[MazezaM In Da 80s](Media:MazezaMInDa80s.zip "wikilink") - *A special set created in honour of the 2011 event.*
 
 <span style="font-variant:small-caps">Electron</span>
-[MazezaM\_All-In-One\_Elk v1.0](/wiki/Media:MazezaM_All-In-One_Elk_v1.0.zip "wikilink") - *All 4 level sets from the Beeb version in one place plus tape images and tape artwork.*
+[MazezaM\_All-In-One\_Elk v1.0](Media:MazezaM_All-In-One_Elk_v1.0.zip "wikilink") - *All 4 level sets from the Beeb version in one place plus tape images and tape artwork.*
 
-[MazezaM\_Elk v2.1](/wiki/Media:MazezaMElk_2_1.zip "wikilink") - *The levels in set 1 have now been adjusted in line with the Beeb version.*
-[MazezaM\_Elk v2.0](/wiki/Media:MazezaMElk_2_0.zip "wikilink") - ''Now comes with MazezaM II - Monstrous MazezaM ''
-[MazezaM\_Elk v1.21](/wiki/Media:MazezaMElk_1_21.zip "wikilink") - ''Put back the missing !BOOT file. ''
-[MazezaM\_Elk v1.2](/wiki/Media:MazezaMElk_1_2.zip "wikilink") - ''Got rid of the nasty ghosting which occurred during scrolling. ''
-[MazezaM\_Elk v1.1](/wiki/Media:MazezaMElk_1_1.zip "wikilink") - ''Prettier title screen, more consistent movement speed and less hanging around at the end of a level. ''
-[MazezaM\_Elk v1.0](/wiki/Media:MazezaMElk.zip "wikilink") - ''A little rougher round the edges, but working. ''
+[MazezaM\_Elk v2.1](Media:MazezaMElk_2_1.zip "wikilink") - *The levels in set 1 have now been adjusted in line with the Beeb version.*
+[MazezaM\_Elk v2.0](Media:MazezaMElk_2_0.zip "wikilink") - ''Now comes with MazezaM II - Monstrous MazezaM ''
+[MazezaM\_Elk v1.21](Media:MazezaMElk_1_21.zip "wikilink") - ''Put back the missing !BOOT file. ''
+[MazezaM\_Elk v1.2](Media:MazezaMElk_1_2.zip "wikilink") - ''Got rid of the nasty ghosting which occurred during scrolling. ''
+[MazezaM\_Elk v1.1](Media:MazezaMElk_1_1.zip "wikilink") - ''Prettier title screen, more consistent movement speed and less hanging around at the end of a level. ''
+[MazezaM\_Elk v1.0](Media:MazezaMElk.zip "wikilink") - ''A little rougher round the edges, but working. ''
 
 ##### Screenshots
 

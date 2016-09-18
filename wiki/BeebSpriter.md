@@ -6,7 +6,7 @@ BeebSpriter
 Introduction
 ------------
 
-While working on [Onslaught](/wiki/OnslaughtDiary "wikilink"), I realised that I no longer had a good way of designing all my in-game graphics. Back in the day, when coding was painstakingly done on a real Beeb, I used to use the Acornsoft Sprite Rom to design my graphics, with a Basic program to convert them into binary form and test their animations.
+While working on [Onslaught](OnslaughtDiary "wikilink"), I realised that I no longer had a good way of designing all my in-game graphics. Back in the day, when coding was painstakingly done on a real Beeb, I used to use the Acornsoft Sprite Rom to design my graphics, with a Basic program to convert them into binary form and test their animations.
 
 Well, that's all a bit 'last century', and hence BeebSpriter was born: a super-duper 21st century way of designing sets of BBC graphics for any screen mode, with a bunch of useful facilities to help make life easier. Read on if you're interested...
 
@@ -99,4 +99,4 @@ Older versions are available here:
 
 It's been developed and tested on Windows 7, running .NET framework 4.0 - I have no guarantee or even idea if it'll run on earlier .NET frameworks. However, the source code is included so it should be possible to build for your system if you wish. It also *ought* to be possible to compile it for Mono, thus opening it up to Linux / Mac OS X. However, [DaveJ](http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=62) has been busy recently porting an early version of this sprite editor to run natively in Linux, using [Vala](http://en.wikipedia.org/wiki/Vala_%28programming_language%29), and it's looking great so far! (So watch this space...)
 
---[Richtw](/wiki/User%3ARichtw "wikilink") 19:17, 26 December 2010 (GMT)
+--[Richtw](User%3ARichtw "wikilink") 19:17, 26 December 2010 (GMT)

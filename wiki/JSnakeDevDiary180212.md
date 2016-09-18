@@ -1,7 +1,7 @@
 JSnake Dev Diary 18/02/2012
 ---------------------------
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 I started from scratch a couple of weeks back. This first entry is a review of where I've got to thus far. I daresay subsequent entries may be more brief as the changes will likely be smaller, incremental steps.
 
@@ -224,4 +224,4 @@ At this point, I thought I'd better plan the rest of the routines I'd be needing
 
 </tt>
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")

@@ -53,7 +53,7 @@ At last the v1.0 source is here! Once you have SWIFT setup, just open the Sparse
 
 -   THE v1.0 SOURCE \* \\/ \\/ \\/ \\/ \\/
 
-[Sparse Invaders v1.0 Source](/wiki/Media:SparseInvaders_Source.zip "wikilink")
+[Sparse Invaders v1.0 Source](Media:SparseInvaders_Source.zip "wikilink")
 
 -   THE v1.0 SOURCE \* /\\ /\\ /\\ /\\ /\\
 
@@ -72,7 +72,7 @@ Description
 </tr>
 <tr>
 <td>
-[**Main.txt**](/wiki/Sparse_Invaders_Source_-_Main.txt "wikilink")
+[**Main.txt**](Sparse_Invaders_Source_-_Main.txt "wikilink")
 
 </td>
 <td>
@@ -82,7 +82,7 @@ Starting point, main setup and control loop for game
 </tr>
 <tr>
 <td>
-[**BlockDrawer.txt**](/wiki/Sparse_Invaders_Source_-_BlockDrawer.txt "wikilink")
+[**BlockDrawer.txt**](Sparse_Invaders_Source_-_BlockDrawer.txt "wikilink")
 
 </td>
 <td>
@@ -92,7 +92,7 @@ Basic Block drawer
 </tr>
 <tr>
 <td>
-[**Keyboard.txt**](/wiki/Sparse_Invaders_Source_-_Keyboard.txt "wikilink")
+[**Keyboard.txt**](Sparse_Invaders_Source_-_Keyboard.txt "wikilink")
 
 </td>
 <td>
@@ -102,7 +102,7 @@ Keyboard handler
 </tr>
 <tr>
 <td>
-[**Screen.txt**](/wiki/Sparse_Invaders_Source_-_Screen.txt "wikilink")
+[**Screen.txt**](Sparse_Invaders_Source_-_Screen.txt "wikilink")
 
 </td>
 <td>
@@ -112,7 +112,7 @@ Screen drawing functionality
 </tr>
 <tr>
 <td>
-[**Sound.txt**](/wiki/Sparse_Invaders_Source_-_Sound.txt "wikilink")
+[**Sound.txt**](Sparse_Invaders_Source_-_Sound.txt "wikilink")
 
 </td>
 <td>
@@ -122,7 +122,7 @@ Sound initialization and generation
 </tr>
 <tr>
 <td>
-[**Timer.txt**](/wiki/Sparse_Invaders_Soruce_-_Timer.txt "wikilink")
+[**Timer.txt**](Sparse_Invaders_Soruce_-_Timer.txt "wikilink")
 
 </td>
 <td>
@@ -132,7 +132,7 @@ Timer interrupt
 </tr>
 <tr>
 <td>
-[**SpriteController.txt**](/wiki/Sparse_Invaders_Source_-_SpriteControllert.txt "wikilink")
+[**SpriteController.txt**](Sparse_Invaders_Source_-_SpriteControllert.txt "wikilink")
 
 </td>
 <td>
@@ -142,7 +142,7 @@ Sprite Controller (Over complex)
 </tr>
 <tr>
 <td>
-[**Invaders\_Baddies.txt**](/wiki/Sparse_Invaders_Source_-_Invaders_Baddies.txt "wikilink")
+[**Invaders\_Baddies.txt**](Sparse_Invaders_Source_-_Invaders_Baddies.txt "wikilink")
 
 </td>
 <td>
@@ -152,7 +152,7 @@ Setup,draw and control for invaders and mother ship
 </tr>
 <tr>
 <td>
-[**Invaders\_Bases.txt**](/wiki/Sparse_Invaders_Source_-_Invaders_Bases.txt "wikilink")
+[**Invaders\_Bases.txt**](Sparse_Invaders_Source_-_Invaders_Bases.txt "wikilink")
 
 </td>
 <td>
@@ -162,7 +162,7 @@ Setup, draw and control for the three bases
 </tr>
 <tr>
 <td>
-[**Invaders\_Bullets.txt**](/wiki/Sparse_Invaders_Source_-_Invaders_Bullets.txt "wikilink")
+[**Invaders\_Bullets.txt**](Sparse_Invaders_Source_-_Invaders_Bullets.txt "wikilink")
 
 </td>
 <td>
@@ -172,7 +172,7 @@ Bullet control.
 </tr>
 <tr>
 <td>
-[**Invaders\_Hiscore.txt**](/wiki/Sparse_Invaders_Source_-_Invaders_Hiscore.txt "wikilink")
+[**Invaders\_Hiscore.txt**](Sparse_Invaders_Source_-_Invaders_Hiscore.txt "wikilink")
 
 </td>
 <td>
@@ -182,7 +182,7 @@ Hiscore calculations and display
 </tr>
 <tr>
 <td>
-[**Invaders\_Player.txt**](/wiki/Sparse_Invaders_Source_-_Invaders_Player.txt "wikilink")
+[**Invaders\_Player.txt**](Sparse_Invaders_Source_-_Invaders_Player.txt "wikilink")
 
 </td>
 <td>
@@ -192,7 +192,7 @@ Player control
 </tr>
 <tr>
 <td>
-[ **Constants.txt**](/wiki/Sparse_Invaders_Source_-_Constants.txt "wikilink")
+[ **Constants.txt**](Sparse_Invaders_Source_-_Constants.txt "wikilink")
 
 </td>
 <td>
@@ -202,7 +202,7 @@ Constants used throughout the game
 </tr>
 <tr>
 <td>
-[ **Macros.txt**](/wiki/Sparse_Invaders_Source_-_Macros.txt "wikilink")
+[ **Macros.txt**](Sparse_Invaders_Source_-_Macros.txt "wikilink")
 
 </td>
 <td>
@@ -252,7 +252,7 @@ Main sprites (not really test)
 </tr>
 <tr>
 <td>
-[ **Relocate.txt**](/wiki/Sparse_Invaders_Source_-_Relocate.txt "wikilink")
+[ **Relocate.txt**](Sparse_Invaders_Source_-_Relocate.txt "wikilink")
 
 </td>
 <td>
@@ -296,6 +296,6 @@ The Shell (stripped bare project for starting that new game)
 
 UPDATE: **THE SHELL**
 
-[Shell Source v1.0 Source](/wiki/Media:Shell_Source.zip "wikilink")
+[Shell Source v1.0 Source](Media:Shell_Source.zip "wikilink")
 
 This is the invaders source stripped leaving a basic shell. It does show text display, sprite creation and moving in a good documented effort. Please download and use the shell to create your game, using Sparse Invader source as a working example.

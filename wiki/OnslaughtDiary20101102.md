@@ -87,14 +87,14 @@ Finally the code to calculate the sound chip frequency from the note looks like 
 
 For me, it was important to implement this sound code early, as it's far too easy to overlook sound until the end, and then realise there's not enough memory for the code or its data, or that there's not enough CPU time to accommodate it. Since I want to make sure the sound is an important component of the game, I decided to get this system in place more or less from that start. Now all I have to do is get that music written... For the moment, I'm giving myself a budget of 1k for the music data (the memory I liberated from the status area of the screen!) - let's see if it'll fit ok...
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101031 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101108 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101031 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101108 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

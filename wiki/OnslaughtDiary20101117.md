@@ -26,14 +26,14 @@ Then they are plotted column-by-column, using a pixel plotter to write a single 
 
 I'm quite happy with this little diversion - it adds a little bit more identity to the game, and at least it's not the standard Beeb font, or the ubiquitous 4x8 one found in Repton and all the rest.
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101112 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101128 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101112 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101128 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

@@ -29,17 +29,17 @@ Sun June 8, 2014 9:32 pm: <http://www.dfstudios.co.uk/?dl_id=36>
 
 ***BBC Micro Image Converter for Windows 0.20 beta***
 Latest "unofficial" release. See change log below.
-Fri Jun 15, 2007 1:42 pm: <http://www.dfstudios.co.uk/?dl_id=5> ([local mirror](/wiki/Media:Image2BBC.zip "wikilink"))
+Fri Jun 15, 2007 1:42 pm: <http://www.dfstudios.co.uk/?dl_id=5> ([local mirror](Media:Image2BBC.zip "wikilink"))
 
 ![](Bbcimagecon0772.png "Bbcimagecon0772.png")
 
 ***BBC Micro Image Converter for Windows 0.7.7.2 beta***
 Last official release. Only converts from BBC Micro screen dumps to BMP.
-Thu Dec 29, 2005 11:46 am: <http://www.dfstudios.co.uk/?dl_id=4> ([local mirror](/wiki/Media:BBCmicroimageconverter.zip "wikilink"))
+Thu Dec 29, 2005 11:46 am: <http://www.dfstudios.co.uk/?dl_id=4> ([local mirror](Media:BBCmicroimageconverter.zip "wikilink"))
 
 ***Slideshow DFS disc images*** Based on images that have been converted using early, pre-0.8, releases of Image2BBC converter.
-Sat Feb 10, 2007 9:11 pm: <http://www.dfstudios.co.uk/?dl_id=2> ([local mirror](/wiki/Media:Converted_images.zip "wikilink"))
-Fri Jan 05, 2007 9:30 am: <http://www.dfstudios.co.uk/?dl_id=3> ([local mirror](/wiki/Media:Gallery.zip "wikilink"))
+Sat Feb 10, 2007 9:11 pm: <http://www.dfstudios.co.uk/?dl_id=2> ([local mirror](Media:Converted_images.zip "wikilink"))
+Fri Jan 05, 2007 9:30 am: <http://www.dfstudios.co.uk/?dl_id=3> ([local mirror](Media:Gallery.zip "wikilink"))
 
 Just load either of the disc images into your favourite emulator and press Shift-Break to run it.
 

@@ -10,8 +10,8 @@ Freeware (source code included)
 
 ### Introduction
 
-*Repton* is the best-selling gaming franchise available for all Acorn machines. At least, it is now - never before available for the Acorn Atom, Kees van Oss was inspired by fellow RS coder David Boddie's [reverse engineering of the Electron *Repton* level formats](/wiki/ReverseEngineered_Repton "wikilink")\* and has successfully ported the original Electron release created by 15-year-old [Tim Tyler](http://timtyler.org/) and published by *[Superior Software](http://www.superiorsoftware.co.uk/)* in 1985.
-\* See more reverse engineered games on the [Useful Docs](/wiki/UsefulDocs#Reverse_Engineered_Software "wikilink") page.
+*Repton* is the best-selling gaming franchise available for all Acorn machines. At least, it is now - never before available for the Acorn Atom, Kees van Oss was inspired by fellow RS coder David Boddie's [reverse engineering of the Electron *Repton* level formats](ReverseEngineered_Repton "wikilink")\* and has successfully ported the original Electron release created by 15-year-old [Tim Tyler](http://timtyler.org/) and published by *[Superior Software](http://www.superiorsoftware.co.uk/)* in 1985.
+\* See more reverse engineered games on the [Useful Docs](UsefulDocs#Reverse_Engineered_Software "wikilink") page.
 N.B. The modern *Repton* series continues to be developed by *[Superior Interactive](http://www.superiorinteractive.com/)* for Windows and iOS platforms.
 
 [Discuss Repton](http://www.retrosoftware.co.uk/forum/viewforum.php?f=91)
@@ -50,7 +50,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Repton Acorn Atom disc/tape images](/wiki/Media:repton.zip "wikilink")
+[Repton Acorn Atom disc/tape images](Media:repton.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game. Read the included Readme.txt file for more info.
 

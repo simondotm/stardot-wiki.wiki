@@ -1,9 +1,9 @@
-*[Sample Code Library](/wiki/SampleCodeLibrary "wikilink") &gt; Fast fixed-point multiplication library*
+*[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Fast fixed-point multiplication library*
 
 Fast fixed-point multiplication library in 6502, using base 127 fixed-point values
 ==================================================================================
 
-Beebs don't multiply numbers very well. Even with the kind of routine I demonstrated [here](/wiki/Fast_multiplication_routines "wikilink"), we're still limited to multiplying unsigned numbers and getting an unsigned result.
+Beebs don't multiply numbers very well. Even with the kind of routine I demonstrated [here](Fast_multiplication_routines "wikilink"), we're still limited to multiplying unsigned numbers and getting an unsigned result.
 
 Now, there are many occasions (e.g. in a 3D game) where you want to be able to do the equivalent of:
 

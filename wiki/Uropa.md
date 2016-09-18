@@ -7,7 +7,7 @@ Software licence TBC
 
 ### Introduction
 
-*Uropa* is the second game for the BBC worked on by Stephen, author of *[The Krystal Connection](/wiki/The_Krystal_Connection "wikilink")*, around 1988 and is a 2D/3D game with split screen modes inspired by *[Battlezone](wikipedia:Battlezone_(1980_video_game) "wikilink")* and titles from *[Ultimate: Play The Game](wikipedia:Ultimate_Play_the_Game "wikilink")*.
+*Uropa* is the second game for the BBC worked on by Stephen, author of *[The Krystal Connection](The_Krystal_Connection "wikilink")*, around 1988 and is a 2D/3D game with split screen modes inspired by *[Battlezone](wikipedia:Battlezone_(1980_video_game) "wikilink")* and titles from *[Ultimate: Play The Game](wikipedia:Ultimate_Play_the_Game "wikilink")*.
 
 The basic idea of the game is to complete missions which are played out on the surface of Uropa (ex-Europa), the re-built moon of Jupiter and within the colonist base stations (isometric).
 
@@ -44,8 +44,8 @@ The game was originally being developed in assembler (BBC Basic), however I had 
 
 ### Downloads
 
-[DDFS Uropa Demo](/wiki/Media:Uropademo.zip "wikilink") (Watford Electronics DDFS 5.25" SSD image)
-[DFS Uropa Demo](/wiki/Media:UropaDemoDFS.zip "wikilink") (Acorn DFS 5.25" SSD images)
+[DDFS Uropa Demo](Media:Uropademo.zip "wikilink") (Watford Electronics DDFS 5.25" SSD image)
+[DFS Uropa Demo](Media:UropaDemoDFS.zip "wikilink") (Acorn DFS 5.25" SSD images)
 
 To run the DDFS SSD, you need to use the Watford Electronics DDFS since there are more than 31 files on the disc. At the demo boot menu it will ask for "City or Surface" where you can enter "C" or "S", however if you enter "T" it will show the original starting title (unfortunately it crashes if you press space to start).
 

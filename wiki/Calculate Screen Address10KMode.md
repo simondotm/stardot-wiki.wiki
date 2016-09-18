@@ -262,6 +262,6 @@ LookUpTable320 (download below if required)
 Downloads
 ---------
 
-[ Swift project](/wiki/Media:CalculatingScreenStartAddress10KMode.zip "wikilink") (Just load into Swift and run)
+[ Swift project](Media:CalculatingScreenStartAddress10KMode.zip "wikilink") (Just load into Swift and run)
 
-[ LookUpTable320](/wiki/Media:LookUpTable320.zip "wikilink") ( 320 times look up table)
+[ LookUpTable320](Media:LookUpTable320.zip "wikilink") ( 320 times look up table)

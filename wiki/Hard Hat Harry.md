@@ -57,17 +57,17 @@ Stripey Paint - This elusive object grants Harry invincibility and impressive sk
 
 ##### Downloads
 
-[Hard Hat Harry - BBC Disc version](/wiki/Media:HardHatHarry-Disc.zip "wikilink")
-[Hard Hat Harry - BBC Tape version](/wiki/Media:HardHatHarry-Tape.zip "wikilink")
-[Hard Hat Harry - BBC version P65/Ophis GPL'd source code](/wiki/Media:HardHatHarry-Source.zip "wikilink")
-[Hard Hat Harry - Electron Tape version](/wiki/Media:HardHatHarry-ElectronTape.zip "wikilink")
-[Hard Hat Harry - Electron DFS version](/wiki/Media:HardHatHarry-ElectronDFS.zip "wikilink")
-[Hard Hat Harry - Electron ADFS version](/wiki/Media:HardHatHarry-ElectronADFS.zip "wikilink")
-[Hard Hat Harry - Electron version P65/Ophis GPL'd source code](/wiki/Media:HardHatHarry-ElectronSource.zip "wikilink")
+[Hard Hat Harry - BBC Disc version](Media:HardHatHarry-Disc.zip "wikilink")
+[Hard Hat Harry - BBC Tape version](Media:HardHatHarry-Tape.zip "wikilink")
+[Hard Hat Harry - BBC version P65/Ophis GPL'd source code](Media:HardHatHarry-Source.zip "wikilink")
+[Hard Hat Harry - Electron Tape version](Media:HardHatHarry-ElectronTape.zip "wikilink")
+[Hard Hat Harry - Electron DFS version](Media:HardHatHarry-ElectronDFS.zip "wikilink")
+[Hard Hat Harry - Electron ADFS version](Media:HardHatHarry-ElectronADFS.zip "wikilink")
+[Hard Hat Harry - Electron version P65/Ophis GPL'd source code](Media:HardHatHarry-ElectronSource.zip "wikilink")
 
 ##### BBC Micro / Electron Development Diary
 
-A [Development Diary](/wiki/HardHatHarryBBCMicroElectronDiary "wikilink") recording the details of the game's development by the author.
+A [Development Diary](HardHatHarryBBCMicroElectronDiary "wikilink") recording the details of the game's development by the author.
 
 ##### Screenshots
 
@@ -113,7 +113,7 @@ A [Development Diary](/wiki/HardHatHarryBBCMicroElectronDiary "wikilink") record
 
 ##### Downloads
 
-[`Hard` `Hat` `Harry` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](/wiki/Media:Atom_Hard_Hat_Harry.zip "wikilink")
+[`Hard` `Hat` `Harry` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](Media:Atom_Hard_Hat_Harry.zip "wikilink")
 
 ##### Port Details
 

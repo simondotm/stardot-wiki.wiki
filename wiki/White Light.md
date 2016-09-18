@@ -17,7 +17,7 @@ Software licence TBC
 -   Multi-loading - a new set of graphics and enemies for each level
 -   Weapons can be upgraded through four power-up levels (and will be increased from this!)
 -   [Parallax scrolling](http://en.wikipedia.org/wiki/Parallax_scrolling)
--   Supports full use of [BeebSID](/wiki/BeebSID "wikilink") add-on for background music
+-   Supports full use of [BeebSID](BeebSID "wikilink") add-on for background music
 
 ### Sample Screenshots
 
@@ -50,8 +50,8 @@ Software licence TBC
 
 ### Sample Video
 
-[`White` `Light` `AVI` `Video`](/wiki/Media:White_Light_preview_2.zip "wikilink")` (190 KB zipped, expands to 2.0 MB) (19 June 2009)`
-[`White` `Light` `AVI` `Video`](/wiki/Media:White_Light_preview.zip "wikilink")` (261 KB zipped, expands to 3.2 MB) (28 April 2009)`
+[`White` `Light` `AVI` `Video`](Media:White_Light_preview_2.zip "wikilink")` (190 KB zipped, expands to 2.0 MB) (19 June 2009)`
+[`White` `Light` `AVI` `Video`](Media:White_Light_preview.zip "wikilink")` (261 KB zipped, expands to 3.2 MB) (28 April 2009)`
 [`White` `Light` `Wakefield` `2016` `demo`](http://www.youtube.com/watch?v=rUPjLI-KeOg)` (17th April 2016)`
 
 ### Development Diary

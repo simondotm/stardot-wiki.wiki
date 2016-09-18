@@ -5,14 +5,14 @@ Trying to think of a new name! *Onslaught* just seems wrong for this game, it's 
 
 Watch this space!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101110 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101117 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101110 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101117 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

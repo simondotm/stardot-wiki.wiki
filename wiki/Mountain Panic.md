@@ -33,11 +33,11 @@ With a rich set of screens to explore, there are eerie creatures to avoid and pl
 
 *Mountain Panic* is a white label *Retro Software* title.
 
-Formats, price and ordering details are available on the [Pricing Structure](/wiki/Prices "wikilink") page.
+Formats, price and ordering details are available on the [Pricing Structure](Prices "wikilink") page.
 
 *Note: anyone ordering any of the physical releases can request an emulator image to be emailed to them, when placing their order*
 
-**<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [on request](/wiki/ContactAndPress "wikilink")</span>**
+**<span style="color:#C00000;font-variant:small-caps">v1.2 joystick/keyboard handling bug-fix release now available [on request](ContactAndPress "wikilink")</span>**
 
 [Discuss Mountain Panic](http://www.retrosoftware.co.uk/forum/viewforum.php?f=34)
 
@@ -51,8 +51,8 @@ Artists: Roger Coe and Chris Hogg
 
 ##### Downloads
 
-[Mountain Panic early work-in-progress Demo \#1 - .ssd Acorn DFS disc image](/wiki/Media:Mountainpanicdemo1.zip "wikilink") - 2009-09-18
-[Mountain Panic early work-in-progress Demo \#2 - .ssd Acorn DFS disc image](/wiki/Media:Mountainpanicdemo2.zip "wikilink") - 2009-09-18
+[Mountain Panic early work-in-progress Demo \#1 - .ssd Acorn DFS disc image](Media:Mountainpanicdemo1.zip "wikilink") - 2009-09-18
+[Mountain Panic early work-in-progress Demo \#2 - .ssd Acorn DFS disc image](Media:Mountainpanicdemo2.zip "wikilink") - 2009-09-18
 
 ##### Development Environment
 

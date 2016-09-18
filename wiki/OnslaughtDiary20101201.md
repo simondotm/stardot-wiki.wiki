@@ -15,14 +15,14 @@ Finally, I need a couple of other tables which denote the start and end sprite i
 
 I went back to the collision code for bullets/monsters and, surprisingly, it didn't make my eyes bleed, so I left it exactly as it was. I've refactored the monster logic a little by identifying code which is quite common to many of them (for example, checking for falling). The result of this is I now have quite a few very handy high-level subroutines which make writing detailed AI much easier and more readable. Watch out for a new breed of clever creature, heading your way soon!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101129 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101203 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101129 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101203 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 10:03, 1 December 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 10:03, 1 December 2010 (GMT)
 

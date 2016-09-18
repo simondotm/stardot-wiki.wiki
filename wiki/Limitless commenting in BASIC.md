@@ -1,7 +1,7 @@
 Limitless commenting in BASIC
 =============================
 
-Recently picking up some work I did on a sequel to *[Dominion](/wiki/RetroReleases#Dominion_by_Andrew_Weston "wikilink")* a few years ago now I realised that it'd be necessary to comment it as I refamiliarised with the structure let alone get used to programming again not being a programmer by trade.
+Recently picking up some work I did on a sequel to *[Dominion](RetroReleases#Dominion_by_Andrew_Weston "wikilink")* a few years ago now I realised that it'd be necessary to comment it as I refamiliarised with the structure let alone get used to programming again not being a programmer by trade.
 
 So having heard of the crunching utilities for the Beeb as well as trying them a couple of times with RISC OS it seemed possible to make the listing as long as you liked in the RISC OS desktop (or potentially any other OS desktop) and then on runtime just have Crunch remove the REMs.
 
@@ -9,7 +9,7 @@ I haven't yet tested it with assembler comments although for Dominion I just \*L
 
 For RISC OS BBC emulators there are "scriptfiles" which provide information to the RISC OS environment that you're running a BBC program and a limited amount of instructions to emulator.
 
-So using [Toolkit+2](/wiki/Classic_Development_Tools#BeebugSoft.27s_Toolkit_Plus "wikilink") with Beebit (put the ROM in the ROMs directory first), the ROM is loaded followed by a series of command lines to crunch. The script is as follows and sits within the application directory:
+So using [Toolkit+2](Classic_Development_Tools#BeebugSoft.27s_Toolkit_Plus "wikilink") with Beebit (put the ROM in the ROMs directory first), the ROM is loaded followed by a series of command lines to crunch. The script is as follows and sits within the application directory:
 
     BBC Script
     Machine BBC B

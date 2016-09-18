@@ -20,7 +20,7 @@ The result is a simple but highly addictive game that sees you control Nyan Cat,
 
 When Nyan Cat is out of energy the game ends. The time you have survived is your score.
 
-*Nyan SID* fully supports the *[BeebSID](/wiki/BeebSID "wikilink")* add-on and, if one is connected, will run with an optional enhanced SID soundtrack. It was first publicly revealed at the 17th [Wakefield Acorn & RISC OS Computer Show](http://www.wakefieldshow.org.uk/) on Saturday, 28th April 2012, and released on Sunday 29th April.
+*Nyan SID* fully supports the *[BeebSID](BeebSID "wikilink")* add-on and, if one is connected, will run with an optional enhanced SID soundtrack. It was first publicly revealed at the 17th [Wakefield Acorn & RISC OS Computer Show](http://www.wakefieldshow.org.uk/) on Saturday, 28th April 2012, and released on Sunday 29th April.
 
 [Discuss Nyan SID](http://www.retrosoftware.co.uk/forum/viewforum.php?f=90)
 
@@ -33,7 +33,7 @@ When Nyan Cat is out of energy the game ends. The time you have survived is your
 ##### System Requirements
 
 -   Standard BBC Micro Model B or greater
--   [BeebSID](/wiki/BeebSID "wikilink") (optional)
+-   [BeebSID](BeebSID "wikilink") (optional)
 
 ##### Downloads
 
@@ -41,7 +41,7 @@ When Nyan Cat is out of energy the game ends. The time you have survived is your
 
 ##### BBC Micro Development Diary
 
-A [Development Diary](/wiki/NyanSIDBBCMicroDevDiary "wikilink") recording the details of the game's development by the author.
+A [Development Diary](NyanSIDBBCMicroDevDiary "wikilink") recording the details of the game's development by the author.
 
 ##### Screenshots
 

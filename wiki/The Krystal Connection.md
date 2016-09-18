@@ -23,7 +23,7 @@ It was released by Retro Software at [Acorn World 2009](http://www.acornworld.co
 
 The Krystal Connection is a blue label Retro Software title.
 
-Formats, price and ordering details are available on the [Pricing Structure](/wiki/Prices "wikilink") page.
+Formats, price and ordering details are available on the [Pricing Structure](Prices "wikilink") page.
 
 *Note: the emulator CD-ROMs are not yet available but, until they are, anyone ordering one of the other physical releases can request an emulator image to be emailed to them, when placing their order*
 

@@ -1,4 +1,4 @@
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 May-November 2012
 -----------------
@@ -29,4 +29,4 @@ It took me a long time to debug.
 
 I wanted this to be similar to old arcade games: only 3 characters are allowed for user initials in high score table. Logic was implemented to track cursor position, and prevent cursor moving too far to left or right. This felt very “professional” to me, very different from using the BASIC “INPUT” command.
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")

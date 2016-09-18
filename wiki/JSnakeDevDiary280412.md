@@ -1,7 +1,7 @@
 JSnake Dev Diary 28/04/2012
 ---------------------------
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 ### Update
 
@@ -95,4 +95,4 @@ The snake moves pretty smoothly at certain speeds (I can alter speed of snake mo
 </tbody>
 </table>
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")

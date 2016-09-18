@@ -11,14 +11,14 @@ Great to have some encouraging comments on the forum thread - it'll keep motivat
 
 Well, that's it, I'm knackered! 'Night all.
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101128 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101201 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101128 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101201 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 23:57, 29 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 23:57, 29 November 2010 (GMT)
 

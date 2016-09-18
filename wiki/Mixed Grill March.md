@@ -15,7 +15,7 @@ You play the role of Markie and have to chase him and get your mixed grill back!
 
 ### Introduction
 
-I've been experimenting with *[SWIFT](/wiki/SWIFT "wikilink")* lately - having previously only written Beeb games in BBC BASIC back in the day, I thought it would be fun (in a kind of masochistic way) to try writing a game to get myself used to coding in assembler.
+I've been experimenting with *[SWIFT](SWIFT "wikilink")* lately - having previously only written Beeb games in BBC BASIC back in the day, I thought it would be fun (in a kind of masochistic way) to try writing a game to get myself used to coding in assembler.
 
 The result is a BBC Micro homage to Namco Bandai Games' eccentric WiiWare title *[Muscle March](wikipedia:Muscle_March "wikilink")*, a grey import of which proved particularly popular at *[Retrovision](http://www.retrovision.org.uk/) 2010*. As Markie, Retrovision organiser, in his full *Ming the Merciless* TV animated character costume, you must chase and match the pose of Bane, AKA comic book supervillain Mixed Grill Man, as he tries to escape with your mixed grill, bashing his way through walls which have inexplicably been built in the way. At the end of each of four levels, the player must alternate key tapping rapidly to catch up and tackle the thief. The controls are A and Z to toggle your character's left hand, and \* and ? for your character's right hand.
 
@@ -41,20 +41,20 @@ The result is a BBC Micro homage to Namco Bandai Games' eccentric WiiWare title 
 
 ##### Downloads
 
-[Mixed Grill March v1.01 disc version (.ssd)](/wiki/Media:MixedGrillMarch_v1.01-ssd.zip "wikilink") - Zipped BBC Micro .ssd Acorn DFS disc image
-[Mixed Grill March v1.01 tape version (.uef)](/wiki/Media:MixedGrillMarch_v1.01-uef.zip "wikilink") - Zipped BBC Micro .uef cassette tape image
+[Mixed Grill March v1.01 disc version (.ssd)](Media:MixedGrillMarch_v1.01-ssd.zip "wikilink") - Zipped BBC Micro .ssd Acorn DFS disc image
+[Mixed Grill March v1.01 tape version (.uef)](Media:MixedGrillMarch_v1.01-uef.zip "wikilink") - Zipped BBC Micro .uef cassette tape image
 
 ...and as a special treat...
 
-[Mixed Grill March v1.01 tape version (.wav)](/wiki/Media:MixedGrillMarch_v1.01_turboload-wav.zip "wikilink") - Zipped BBC Micro .wav cassette tape image
+[Mixed Grill March v1.01 tape version (.wav)](Media:MixedGrillMarch_v1.01_turboload-wav.zip "wikilink") - Zipped BBC Micro .wav cassette tape image
 
 Not a FreeUEF version, this was recorded from a real Beeb :) - with the inter-block gaps reduced in an audio editor afterwards for faster loading (less than two minutes!)
 
-[Mixed Grill March v1.01 GPL'd source code](/wiki/Media:MixedGrillMarch_v1.01_source.zip "wikilink")
+[Mixed Grill March v1.01 GPL'd source code](Media:MixedGrillMarch_v1.01_source.zip "wikilink")
 
 *Older releases*
 [Mixed Grill March 0.9 demo](http://www.retrosoftware.co.uk/forum/download/file.php?id=570)
-[Mixed Grill March 0.1 early preview](/wiki/Media:MixedGrillMarch-0.1.zip "wikilink")
+[Mixed Grill March 0.1 early preview](Media:MixedGrillMarch-0.1.zip "wikilink")
 
 ##### Status
 
@@ -69,7 +69,7 @@ Nothing, it's all done :) - although if I were looking for things to do the foll
 
 ##### BBC Micro Development Diary
 
-A [Development Diary](/wiki/MixedGrillMarchBBCMicroDiary "wikilink") recording the details of the game's development by the author.
+A [Development Diary](MixedGrillMarchBBCMicroDiary "wikilink") recording the details of the game's development by the author.
 
 ##### Screenshots
 

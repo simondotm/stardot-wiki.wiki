@@ -7,14 +7,14 @@ The original code was hardcoded to deal only with 3x3 sprites - however I alread
 
 The results are to the left - I wrote a quick test which placed 64 monsters in the world, and moved them in random directions. On average there tends to be about 40% of them onscreen at any time, and the sprite engine ably plots all of them within the required frame rate! It's nice to know that, should I wish to, I'll be able to increase the maximum monster count from 16.
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101108 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101112 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101108 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101112 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

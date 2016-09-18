@@ -5,11 +5,11 @@ Castle Raider Development Diary
 
 ***by David Boddie***
 
-See the main [Castle Raider](/wiki/Castle_Raider "wikilink") page for information about the game itself.
+See the main [Castle Raider](Castle_Raider "wikilink") page for information about the game itself.
 
-I've split the diary into separate parts. See [Part 1](/wiki/Castle_Raider/DevelopmentDiary "wikilink"), [Part 2](Castle_Raider/DevelopmentDiary/Part2 "wikilink") and [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") for earlier entries.
+I've split the diary into separate parts. See [Part 1](Castle_Raider/DevelopmentDiary "wikilink"), [Part 2](Castle_Raider/DevelopmentDiary/Part2 "wikilink") and [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") for earlier entries.
 
-An overview of some of the development issues can be found on the [Thoughts](/wiki/Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
+An overview of some of the development issues can be found on the [Thoughts](Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
 
 #### Variations (2014-12-07)
 
@@ -25,11 +25,11 @@ An overview of some of the development issues can be found on the [Thoughts](/wi
 
 #### Release (2014-12-11)
 
-I've done the final tests, updated the README.txt file in the archive and uploaded it to [the main page](/wiki/Castle_Raider "wikilink"). Any fixes that are made now will cause the version number to increase by small increments. The cassette inlays will be uploaded in due course.
+I've done the final tests, updated the README.txt file in the archive and uploaded it to [the main page](Castle_Raider "wikilink"). Any fixes that are made now will cause the version number to increase by small increments. The cassette inlays will be uploaded in due course.
 
 #### Following Up (2014-12-13)
 
-We're getting to the end of this *development* diary. I've moved Castle Raider to the [Releases](/wiki/RetroReleases#Castle_Raider_by_David_Boddie "wikilink") page and added printable cassette inlays for the Electron and Beeb. The latter of these involved a lot of input from Arcadian, who really knows the Micro Power house style very well - that's the result of many years of collecting and preserving Acorn software for which many people are grateful.
+We're getting to the end of this *development* diary. I've moved Castle Raider to the [Releases](RetroReleases#Castle_Raider_by_David_Boddie "wikilink") page and added printable cassette inlays for the Electron and Beeb. The latter of these involved a lot of input from Arcadian, who really knows the Micro Power house style very well - that's the result of many years of collecting and preserving Acorn software for which many people are grateful.
 
 Although more entries may appear here, I'm considering starting a separate page that covers the game's development and talks about what went right and what went wrong. When writing this game, I realised that I could have fit more things into Jungle Journey, and I'm sure that Castle Raider could have been designed to include more features - the gameplay might even have turned out differently - had certain decisions been made to favour some features instead of others.
 
@@ -39,7 +39,7 @@ I have released version 1.0.2 which only updates the UEF files to contain chunks
 
 #### Following Up Again (2015-01-11)
 
-I started writing the [Thoughts](/wiki/Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page to discuss some of my thoughts about development of the game.
+I started writing the [Thoughts](Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page to discuss some of my thoughts about development of the game.
 
 #### Read Only Remix (2015-03-21)
 

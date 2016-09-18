@@ -80,24 +80,24 @@ According to *[Christopher Dewhurst](http://www.cdewhurst2010.btinternet.co.uk/b
 
 Some details of reverse engineering for various titles including file formats:
 
--   [Repton Infinity](/wiki/ReverseEngineered_Repton_Infinity "wikilink") by tautology
--   [Hobgoblin](/wiki/ReverseEngineered_Hobgoblin "wikilink") by Cybershark and tautology
--   [Shark](/wiki/ReverseEngineered_Shark "wikilink") by DavidB
--   [Epic Adventure](/wiki/ReverseEngineered_Epic_Adventure "wikilink") version 1 (Castle Frankenstein) by tautology (work in progress)
--   [Repton](/wiki/ReverseEngineered_Repton "wikilink") by DavidB
--   [Repton 2](/wiki/ReverseEngineered_Repton_2 "wikilink") by DavidB
--   [BoneCruncher](/wiki/ReverseEngineered_BoneCruncher "wikilink") by DavidB
--   [Icarus](/wiki/ReverseEngineered_Icarus "wikilink") by DavidB
--   [Survivors](/wiki/ReverseEngineered_Survivors "wikilink") by tautology
--   [Firetrack](/wiki/ReverseEngineered_Firetrack "wikilink") by DavidB
--   [Magic Mushrooms](/wiki/ReverseEngineered_Magic_Mushrooms "wikilink") by DavidB
--   [Moon Raider](/wiki/ReverseEngineered_Moon_Raider "wikilink") by DavidB
--   [Ravenskull](/wiki/ReverseEngineered_Ravenskull "wikilink") by DavidB
--   [Clogger](/wiki/ReverseEngineered_Clogger "wikilink") by DavidB
+-   [Repton Infinity](ReverseEngineered_Repton_Infinity "wikilink") by tautology
+-   [Hobgoblin](ReverseEngineered_Hobgoblin "wikilink") by Cybershark and tautology
+-   [Shark](ReverseEngineered_Shark "wikilink") by DavidB
+-   [Epic Adventure](ReverseEngineered_Epic_Adventure "wikilink") version 1 (Castle Frankenstein) by tautology (work in progress)
+-   [Repton](ReverseEngineered_Repton "wikilink") by DavidB
+-   [Repton 2](ReverseEngineered_Repton_2 "wikilink") by DavidB
+-   [BoneCruncher](ReverseEngineered_BoneCruncher "wikilink") by DavidB
+-   [Icarus](ReverseEngineered_Icarus "wikilink") by DavidB
+-   [Survivors](ReverseEngineered_Survivors "wikilink") by tautology
+-   [Firetrack](ReverseEngineered_Firetrack "wikilink") by DavidB
+-   [Magic Mushrooms](ReverseEngineered_Magic_Mushrooms "wikilink") by DavidB
+-   [Moon Raider](ReverseEngineered_Moon_Raider "wikilink") by DavidB
+-   [Ravenskull](ReverseEngineered_Ravenskull "wikilink") by DavidB
+-   [Clogger](ReverseEngineered_Clogger "wikilink") by DavidB
 -   [Decoding Repton](http://www.reptonresourcepage.co.uk/RepDownloads/DecodingRepton.pdf) compiled by Gerald J Holdsworth from various sources
 
 ### Games with Source Code
 
--   [Jet Set Miner](/wiki/Jet_Set_Miner "wikilink") by Tom Walker
--   [Sparse Invaders](/wiki/Sparse_Invaders "wikilink") by Neil Beresford - fully commented GPL source code of a simple P65 assembler Space Invaders clone designed for use with the SWIFT IDE as an extensible base for further projects.
+-   [Jet Set Miner](Jet_Set_Miner "wikilink") by Tom Walker
+-   [Sparse Invaders](Sparse_Invaders "wikilink") by Neil Beresford - fully commented GPL source code of a simple P65 assembler Space Invaders clone designed for use with the SWIFT IDE as an extensible base for further projects.
 

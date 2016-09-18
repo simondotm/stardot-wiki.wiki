@@ -16,8 +16,8 @@ The DFS image is intended for BBC B, B+ and Master users. It is also suitable fo
 
 The ADFS image is intended for Master Compact users and Electron users with a Plus 3 unit or equivalent. It is also suitable for a BBC B or B+ fitted with ADFS.
 
-[FreewareLoader\_DFS.zip](/wiki/Media:FreewareLoader_DFS.zip "wikilink")
-[FreewareLoader\_ADFS.zip](/wiki/Media:FreewareLoader_ADFS.zip "wikilink")
+[FreewareLoader\_DFS.zip](Media:FreewareLoader_DFS.zip "wikilink")
+[FreewareLoader\_ADFS.zip](Media:FreewareLoader_ADFS.zip "wikilink")
 
 How To Use
 ----------

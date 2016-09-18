@@ -5,15 +5,15 @@ Castle Raider Development Diary
 
 ***by David Boddie***
 
-See the main [Castle Raider](/wiki/Castle_Raider "wikilink") page for information about the game itself.
+See the main [Castle Raider](Castle_Raider "wikilink") page for information about the game itself.
 
-I've split the diary into separate parts. See [Part 2](/wiki/Castle_Raider/DevelopmentDiary/Part2 "wikilink"), [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") and [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later entries.
+I've split the diary into separate parts. See [Part 2](Castle_Raider/DevelopmentDiary/Part2 "wikilink"), [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") and [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later entries.
 
-An overview of some of the development issues can be found on the [Thoughts](/wiki/Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
+An overview of some of the development issues can be found on the [Thoughts](Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
 
 #### Laying Foundations (2012-01-07, 2012-01-08)
 
-Before I started writing [Jungle Journey](/wiki/Jungle_Journey "wikilink"), I had been looking at writing some sort of game for the Electron that used scrolling. Games with scrolling scenery were released for the Electron despite the lack of hardware support for it, but everything needed to be done in software. The results vary in quality, but some games stand out: [Firetrack](http://en.wikipedia.org/wiki/Firetrack) has excellent vertical scrolling, [Perplexity](http://en.wikipedia.org/wiki/Perplexity_(video_game)) has good horizontal and vertical scrolling, [Ravenskull](http://en.wikipedia.org/wiki/Ravenskull_(video_game)) has reasonable horizontal and vertical scrolling, [Moon Raider](http://www.acornelectron.co.uk/info/micropower/i-moon.html) has fast, smooth horizontal scrolling, [Ballistix](http://www.acornelectron.co.uk/info/superior_acornsoft/i-ball.html) has variable speed vertical scrolling, and [Predator](http://www.acornelectron.co.uk/info/superior_acornsoft/i-pred.html) has parallax horizontal scrolling. Although not quite like the others, [Thrust](http://en.wikipedia.org/wiki/Thrust_(video_game)) also features smooth, multi-directional scrolling.
+Before I started writing [Jungle Journey](Jungle_Journey "wikilink"), I had been looking at writing some sort of game for the Electron that used scrolling. Games with scrolling scenery were released for the Electron despite the lack of hardware support for it, but everything needed to be done in software. The results vary in quality, but some games stand out: [Firetrack](http://en.wikipedia.org/wiki/Firetrack) has excellent vertical scrolling, [Perplexity](http://en.wikipedia.org/wiki/Perplexity_(video_game)) has good horizontal and vertical scrolling, [Ravenskull](http://en.wikipedia.org/wiki/Ravenskull_(video_game)) has reasonable horizontal and vertical scrolling, [Moon Raider](http://www.acornelectron.co.uk/info/micropower/i-moon.html) has fast, smooth horizontal scrolling, [Ballistix](http://www.acornelectron.co.uk/info/superior_acornsoft/i-ball.html) has variable speed vertical scrolling, and [Predator](http://www.acornelectron.co.uk/info/superior_acornsoft/i-pred.html) has parallax horizontal scrolling. Although not quite like the others, [Thrust](http://en.wikipedia.org/wiki/Thrust_(video_game)) also features smooth, multi-directional scrolling.
 
 Of all these games, Moon Raider is the one that inspired the scrolling routine I decided to use. My impression is that the game only plots the differences in the scenery that are needed as it scrolls from right to left. The objects - missiles, fuel dumps, guns - require additional work, but there are at most one of these per column of scenery, so there isn't too much to plot every frame. The scrolling occurs in steps of two pixels and, because the ground is a single colour, you never notice that "real" scrolling is not occurring.
 
@@ -146,7 +146,7 @@ Where the visibility flag is the most significant bit. This makes it as easy (an
 | ![Exploring a cave.](CastleRaider-Cave.png "Exploring a cave.") |
 | **The player's quest currently involves cave exploration.**     |
 
-For those of you who are interested to see how the game plays so far, the first demo of Castle Raider is now available: [CastleRaider-demo1.zip](/wiki/Media:CastleRaider-demo1.zip "wikilink"). It is known to work in Elkulator, but may not work properly in BeebEm.
+For those of you who are interested to see how the game plays so far, the first demo of Castle Raider is now available: [CastleRaider-demo1.zip](Media:CastleRaider-demo1.zip "wikilink"). It is known to work in Elkulator, but may not work properly in BeebEm.
 
 #### Thinking about Monsters (2012-05-07)
 
@@ -197,4 +197,4 @@ Before loading starts, the routine runs without this overhead, so it's almost as
 
 #### Second Demo (2012-07-29)
 
-In preparation for the upcoming Homebrew Gaming Weekend, I've created a second demo of Castle Raider: [CastleRaider-demo2.zip](/wiki/Media:CastleRaider-demo2.zip "wikilink"). Hopefully someone will be able to transfer the files onto cassette/disk in time for next weekend. In the meantime, those of you who are interested to see the title screen in action can download it and try it out. Have fun!
+In preparation for the upcoming Homebrew Gaming Weekend, I've created a second demo of Castle Raider: [CastleRaider-demo2.zip](Media:CastleRaider-demo2.zip "wikilink"). Hopefully someone will be able to transfer the files onto cassette/disk in time for next weekend. In the meantime, those of you who are interested to see the title screen in action can download it and try it out. Have fun!

@@ -22,7 +22,7 @@ Thumbnail Sprites
 
 The file is used to contain the sprites for the editing tools. The game has a fixed number (48) of sprites. So there are 48 chunks of sprite data.
 
-Each chunk consists of 16 bytes in the mode 1 [BBC Micro sprite](/wiki/BBC_Micro_sprite "wikilink") format. This will make a 4 colour sprite of 8 x 8 pixels.
+Each chunk consists of 16 bytes in the mode 1 [BBC Micro sprite](BBC_Micro_sprite "wikilink") format. This will make a 4 colour sprite of 8 x 8 pixels.
 
 Linked Game File
 ----------------
@@ -330,11 +330,11 @@ Sprite File
 
 ### Map Sprite Chunk
 
-Each entry is 8 bytes in the mode 5 [BBC Micro sprite](/wiki/BBC_Micro_sprite "wikilink") format (2bpp = 4 ppB), rectangular pixels. The size of each image is 4 x 8.
+Each entry is 8 bytes in the mode 5 [BBC Micro sprite](BBC_Micro_sprite "wikilink") format (2bpp = 4 ppB), rectangular pixels. The size of each image is 4 x 8.
 
 ### Sprite chunk
 
-Each entry is 128 bytes in the mode 5 [BBC Micro sprite](/wiki/BBC_Micro_sprite "wikilink") format (2bpp = 4 ppB), rectangular pixels. The size of each image is 16 x 32.
+Each entry is 128 bytes in the mode 5 [BBC Micro sprite](BBC_Micro_sprite "wikilink") format (2bpp = 4 ppB), rectangular pixels. The size of each image is 16 x 32.
 
 Source Code
 -----------

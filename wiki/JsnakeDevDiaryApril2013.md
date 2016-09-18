@@ -1,4 +1,4 @@
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 
 Wakefield RISC OS Show – April 2013
 -----------------------------------
@@ -58,4 +58,4 @@ Jbnbeeb, September 14, 2013.
 
 Version 1.02 released with bugfixes and RS logo branded load screen following feedback from Samwise.
 
-[&lt;----Back to JSnake Dev Diary Index](/wiki/JSnakeDevDiary "wikilink")
+[&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")

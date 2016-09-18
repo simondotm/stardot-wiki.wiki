@@ -11,7 +11,7 @@ This project aims to port the Z-Machine Interpreter to the BBC Micro, allowing y
 
 [Discuss BBC Micro Z-Machine Interpreter or Inform / Z-Machine v1.1 (Infocom v3) Development Environment](http://www.retrosoftware.co.uk/forum/viewforum.php?f=30)
 ![](BBCModelBZMachineInterpreter-zorkIz3.png "fig:BBCModelBZMachineInterpreter-zorkIz3.png") <img src="z-machineinterpreterv3logo.png" title="fig:BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" alt="BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" width="400" height="94" />
-=== [BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter](/wiki/BBC_Micro_Z-Machine_Interpreter_v3 "wikilink") === *Target Systems:* **BBC Microcomputer**
+=== [BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter](BBC_Micro_Z-Machine_Interpreter_v3 "wikilink") === *Target Systems:* **BBC Microcomputer**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)
 *Developed in:* BBC BASIC (prototype), 6502 assembler
 Interactive fiction / text adventure interpreter for running Infocom v3-only Z-Code / Inform games
@@ -26,7 +26,7 @@ Interactive fiction / text adventure interpreter for running Infocom v3 - v5 Z-C
 including virtually all the *Infocom* catalogue such as *A Mind Forever Voyaging* and *Beyond Zork* as
 well as home-brew fan creations including many available from the [IF archive](http://mirror.ifarchive.org/if-archive/games/zcode/).
 <img src="informv3idelogo.png" title="fig:Inform / Z-Machine v1.1 (Infocom v3) Development Environment" alt="Inform / Z-Machine v1.1 (Infocom v3) Development Environment" width="550" height="70" />
-=== [Inform / Z-Machine v1.1 (Infocom v3) Development Environment](/wiki/BBC_Micro_Z-Machine_Interpreter_informz3 "wikilink") === *Target Systems:* **Windows**
+=== [Inform / Z-Machine v1.1 (Infocom v3) Development Environment](BBC_Micro_Z-Machine_Interpreter_informz3 "wikilink") === *Target Systems:* **Windows**
 (can be recreated on other platforms supported by *Inform* and *BeebEm*, e.g. Mac OS X or Linux)
 *BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter* distributed with [*Inform 6.15*](http://www.inform-fiction.org/inform6.html) for use as a
 complete Z-Machine v1.1 (Infocom v3) development environment to create new IF works / text

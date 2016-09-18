@@ -43,14 +43,14 @@ Looking at compressed data, it turns out that this is quite a good scheme. Not o
 
 In the end, it turns out that I usually get marginally better compression ratios than pucrunch - but occasionally it performs better. It really is very, very good! But for the smaller run-time code footprint, I'm happy to stick with my scheme.
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20110604 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20110604 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 09:23, 1 July 2011 (BST)
+    -   [Richtw](User%3ARichtw "wikilink") 09:23, 1 July 2011 (BST)
 

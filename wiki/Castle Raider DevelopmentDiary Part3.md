@@ -5,11 +5,11 @@ Castle Raider Development Diary
 
 ***by David Boddie***
 
-See the main [Castle Raider](/wiki/Castle_Raider "wikilink") page for information about the game itself.
+See the main [Castle Raider](Castle_Raider "wikilink") page for information about the game itself.
 
-I've split the diary into separate parts. See [Part 1](/wiki/Castle_Raider/DevelopmentDiary "wikilink") and [Part 2](Castle_Raider/DevelopmentDiary/Part2 "wikilink") for earlier entries. See [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later ones.
+I've split the diary into separate parts. See [Part 1](Castle_Raider/DevelopmentDiary "wikilink") and [Part 2](Castle_Raider/DevelopmentDiary/Part2 "wikilink") for earlier entries. See [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later ones.
 
-An overview of some of the development issues can be found on the [Thoughts](/wiki/Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
+An overview of some of the development issues can be found on the [Thoughts](Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
 
 #### Just Out of Sight (2014-02-06)
 
@@ -25,7 +25,7 @@ The previous fix for monsters sneaking past ceiling and floors didn't work. Hori
 
 I took the opportunity to expand the range of x coordinates that the monsters can occupy so that the player can't just "lose" monsters by making them go off-screen. This may yet cause problems if there are monsters with overlapping horizontal ranges, and may also reduce the number of monsters that will be seen together in high density areas if other monsters have already been placed. There is, after all, a limited number of monsters that can be active at any given time.
 
-Since I recently added support for palette changing on the Beeb, I've created a new demo to show the current state of the game: [CastleRaider-demo4.zip](/wiki/Media:CastleRaider-demo4.zip "wikilink").
+Since I recently added support for palette changing on the Beeb, I've created a new demo to show the current state of the game: [CastleRaider-demo4.zip](Media:CastleRaider-demo4.zip "wikilink").
 
 #### Making Things Coherent (2014-03-01)
 
@@ -103,7 +103,7 @@ I initially wanted to create a title screen that used normal level data so that 
 
 Before the Easter break, I started to focus on getting a demo together for the Wakefield show. Ideally, if someone wants to load up a demo on a real machine, they'll need something other than a UEF file, so I started looking at disk images again. Previously, when I created disk images for Jungle Journey, I created them by hand, loading files from UEF files in an emulator and saving them to pre-existing disk images. Since I don't want to do this for Castle Raider, I wanted a way to automate this process. As a result, I took some code from my ADFSlib Python module and started to create a single-purpose solution for creating images. However, after managing to create an ADFS image, I realised that the game won't run from a regular ADFS file system because PAGE is too high. A temporary solution is to create a DFS image that runs under from a PAGE E00 DFS file system and make people use DFS instead!
 
-The disk image [is available here](/wiki/Media:CastleRaider-demo-Wakefield-2014.ssd.zip "wikilink"). If anyone wants to try it out on a real or emulated Electron then please feel free to do so. It won't work on a BBC Micro because the bank switching code is machine specific. When I get closer to finishing the game, I'll create versions for the BBC and Electron for people to try.
+The disk image [is available here](Media:CastleRaider-demo-Wakefield-2014.ssd.zip "wikilink"). If anyone wants to try it out on a real or emulated Electron then please feel free to do so. It won't work on a BBC Micro because the bank switching code is machine specific. When I get closer to finishing the game, I'll create versions for the BBC and Electron for people to try.
 
 #### Feedback (2014-05-11)
 
@@ -176,7 +176,7 @@ Another issue that might also be worth looking at soon is the memory usage on th
 
 #### Platform Parity (2014-10-27)
 
-Rewriting the code to handle the Beeb's palette and screen banks, plus some general refactoring, reduced the code size enough to allow the Beeb version of the game to squeeze into the available memory. As a result, here's a pre-release version of the game for both platforms: [CastleRaider-prerelease1.zip](/wiki/Media:CastleRaider-prerelease1.zip "wikilink"). Note that it plays too quickly on the Beeb, so something will have to be done about that.
+Rewriting the code to handle the Beeb's palette and screen banks, plus some general refactoring, reduced the code size enough to allow the Beeb version of the game to squeeze into the available memory. As a result, here's a pre-release version of the game for both platforms: [CastleRaider-prerelease1.zip](Media:CastleRaider-prerelease1.zip "wikilink"). Note that it plays too quickly on the Beeb, so something will have to be done about that.
 
 #### Up and Down Again (2014-10-28)
 
@@ -188,13 +188,13 @@ I also recovered a few bytes by simplifying some cosmetic details in the caverns
 
 #### Finishing Touches (2014-11-09)
 
-Despite being off work for some days this week, and working from home on others, I didn't really get a chance to fix the remaining problems with music playback that I had found during tests of the disk-based versions of the game. During an unfocused evening at home, I tried to get stuck into development again and fixed a few annoying bugs, but didn't manage to maintain the momentum over the next few days. Today, however, I thought I'd at least try to sort out the music playback and managed to reduce the palette handling code on the Beeb to something sensible. It's now possible to create cassette and disk images for both the Beeb and Electron, so that means it's time to put out another release for play testing: [CastleRaider-prerelease2.zip](/wiki/Media:CastleRaider-prerelease2.zip "wikilink") - have fun!
+Despite being off work for some days this week, and working from home on others, I didn't really get a chance to fix the remaining problems with music playback that I had found during tests of the disk-based versions of the game. During an unfocused evening at home, I tried to get stuck into development again and fixed a few annoying bugs, but didn't manage to maintain the momentum over the next few days. Today, however, I thought I'd at least try to sort out the music playback and managed to reduce the palette handling code on the Beeb to something sensible. It's now possible to create cassette and disk images for both the Beeb and Electron, so that means it's time to put out another release for play testing: [CastleRaider-prerelease2.zip](Media:CastleRaider-prerelease2.zip "wikilink") - have fun!
 
 #### Materialism (2014-11-30)
 
-Following [some much appreciated feedback on the second pre-release](http://stardot.org.uk/forums/viewtopic.php?f=1&t=8883), I updated small parts of the game and its instructions to hopefully provide a better guide to playing the game. This culminated in [CastleRaider-prerelease3.zip](/wiki/Media:CastleRaider-prerelease3.zip "wikilink") which I've yet to announce.
+Following [some much appreciated feedback on the second pre-release](http://stardot.org.uk/forums/viewtopic.php?f=1&t=8883), I updated small parts of the game and its instructions to hopefully provide a better guide to playing the game. This culminated in [CastleRaider-prerelease3.zip](Media:CastleRaider-prerelease3.zip "wikilink") which I've yet to announce.
 
-As part of the process to create this pre-release, I started working on the materials to accompany the final release. These will be similar to the ones for [Jungle Journey](Jungle_Journey "wikilink") with perhaps a bit more work on combining the cassette inlay with the cover art, which has yet to be drawn. I've also updated the [Castle Raider](/wiki/Castle_Raider "wikilink") page with links to the three pre-releases so far and a collection of screenshots.
+As part of the process to create this pre-release, I started working on the materials to accompany the final release. These will be similar to the ones for [Jungle Journey](Jungle_Journey "wikilink") with perhaps a bit more work on combining the cassette inlay with the cover art, which has yet to be drawn. I've also updated the [Castle Raider](Castle_Raider "wikilink") page with links to the three pre-releases so far and a collection of screenshots.
 
 #### Cover Art (2014-12-06)
 

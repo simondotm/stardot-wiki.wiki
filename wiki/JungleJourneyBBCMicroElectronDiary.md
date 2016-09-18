@@ -159,7 +159,7 @@ I finally got around to drawing the sprites for the last two enemies. Testing th
 
 With pretty much everything in place, I can only think of luxury items to add to the game, so it's time to release it. The cassette inlay needed a bit of updating, but it wasn't much work to get it to look fairly reasonable. Ideally, I'd produce a PDF of the document. However, its dimensions are not standard and the tools I am using don't seem to like the file at all. I'll look into it a bit more, but I don't want to spend too much time on it now. Likewise, I'll do a disk image and a new inlay at some point in the future.
 
-The archive containing the release can be found on the main [Jungle Journey](/wiki/Jungle_Journey "wikilink") page.
+The archive containing the release can be found on the main [Jungle Journey](Jungle_Journey "wikilink") page.
 
 ### Post Development
 
@@ -185,14 +185,14 @@ It helps things if you remember that not all data stored with the program was in
 
 I got hold of a [Retro Adapter](http://keio.dk/retroadapter.html) and a convertor for use with the Voltmace joysticks that were waiting for the right hardware to be plugged into. Some experimentation was required to get things working - it seems that the *jscal* tool on Linux systems is the thing to use - but I finally got to try out joystick support for real. Unfortunately, it turned out that some alterations to the joystick code were needed because I'd overlooked some parts of the code where keyboard reading can still occur, and the gameplay experience with joysticks was quite frustrating.
 
-The end result is a new release (1.1) of both the tape/disk and ROM cartridge versions of the code. Check out the [Jungle Journey](/wiki/Jungle_Journey "wikilink") page for the archives.
+The end result is a new release (1.1) of both the tape/disk and ROM cartridge versions of the code. Check out the [Jungle Journey](Jungle_Journey "wikilink") page for the archives.
 
 #### Behind the Scenes (2012-02-05)
 
 As mentioned at the start of this diary, I experimented with a few map generation algorithms before finding one I liked. These were developed as programs written in the Python language that generate images of maps. As the game developed, I tried to update the program that generates the Jungle Journey maps in sync with the 6502 code, and I made it use the same sprites as the game itself. This means that it is possible to generate screenshot-style maps for all the levels without having to take screenshots in an emulator.
 
 ![Jungle Journey level 1](Jungle-Journey-Level-1-small.png "fig:Jungle Journey level 1")
-**Map of level 1. A [larger version](/wiki/Media:Jungle-Journey-Level-1.png "wikilink") is available.**
+**Map of level 1. A [larger version](Media:Jungle-Journey-Level-1.png "wikilink") is available.**
 
 The program to generate maps can be found inside the *tools/maps* directory, and must be run from that directory. It's slow because it does unnecessary things with images and palettes. If you examine the *make\_maps.py* program, you'll find that most of the constants that describe the levels are defined at the start of the file. If you've looked at the game code, you'll recognise some of these values; you can also see some of the other values I tried when searching for interesting maps to use.
 
@@ -200,7 +200,7 @@ Full size pictures for the levels can be found here: [level 1](http://www.flickr
 
 #### Accidents Will Happen (2012-10-11)
 
-While fixing a bug in his [Atom port of Jungle Journey](/wiki/Jungle_Journey#Atom "wikilink"), Kees discovered that I'd missed a bug of my own in the collision detection routines. I'd also forgotten to commit my notes about collision detection to the repository. With that in mind, I thought that perhaps I should write something about how collision detection is done.
+While fixing a bug in his [Atom port of Jungle Journey](Jungle_Journey#Atom "wikilink"), Kees discovered that I'd missed a bug of my own in the collision detection routines. I'd also forgotten to commit my notes about collision detection to the repository. With that in mind, I thought that perhaps I should write something about how collision detection is done.
 
 Initially, I wanted to use a simple set of bounding box checks to see if the player or projectile sprites overlapped with the monster sprites. This seemed to be a reasonable approach, but I found that I got confused about the way processor flags were set when subtracting and comparing positions and sizes of sprites. In addition, there seemed to be quite a few cases to consider, and the code seemed to be unnecessarily complex. After some thought, I realised that a simpler approach could be used that would take into account the sizes and relative positions of the sprites: the basic idea involves using a look-up table for relative positions of each pair of objects to see if they will overlap.
 

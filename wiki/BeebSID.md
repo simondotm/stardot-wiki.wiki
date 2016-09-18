@@ -9,7 +9,7 @@ Non-Profit Commercial
 
 ### Introduction
 
-*BeebSID* is an add-on for the BBC Micro that attaches via a ribbon cable to the 1 MHz Bus and exposes a SID chip as famously employed by the Commodore 64. It was conceived from an idea by Tom Walker, built by Martin Barr and first demonstrated playing stunning 8-Bit retro music on a Master 128 running an early version of [White Light](/wiki/White_Light "wikilink") at the [Retro Computer Museum Open Day](http://www.stairwaytohell.com/sthforums/viewforum.php?f=25) in Swannington, Leicestershire on the 31st May 2009.
+*BeebSID* is an add-on for the BBC Micro that attaches via a ribbon cable to the 1 MHz Bus and exposes a SID chip as famously employed by the Commodore 64. It was conceived from an idea by Tom Walker, built by Martin Barr and first demonstrated playing stunning 8-Bit retro music on a Master 128 running an early version of [White Light](White_Light "wikilink") at the [Retro Computer Museum Open Day](http://www.stairwaytohell.com/sthforums/viewforum.php?f=25) in Swannington, Leicestershire on the 31st May 2009.
 
 Martin has designed, developed and ordered 25 PCBs which he will be selling for the not-for-profit price of £7. This limited number are available for pre-order [now](http://www.stairwaytohell.com/sthforums/viewtopic.php?p=21406#p21406) and will certainly sell out very quickly.
 
@@ -141,7 +141,7 @@ I've put together a parts list for *BeebSID* which follows below. I'll itemise e
 ### Tom Walker's Disks
 
 ![](Sid_music1.jpg "fig:Sid_music1.jpg")
-**[*BeebSID* Demo](/wiki/Media:BeebSID_demo.zip "wikilink")** *- Tom Walker's conversion of Visage by Link/Vibrants*
+**[*BeebSID* Demo](Media:BeebSID_demo.zip "wikilink")** *- Tom Walker's conversion of Visage by Link/Vibrants*
  - for BBC Micro Model B and above, with *BeebSID*
 
 [Tom's BeebSID Music Disks 1 & 2](http://www.tommowalker.co.uk/music.html) For the BBC Master 128

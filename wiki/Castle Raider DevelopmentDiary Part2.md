@@ -5,11 +5,11 @@ Castle Raider Development Diary
 
 ***by David Boddie***
 
-See the main [Castle Raider](/wiki/Castle_Raider "wikilink") page for information about the game itself.
+See the main [Castle Raider](Castle_Raider "wikilink") page for information about the game itself.
 
-I've split the diary into separate parts. See [Part 1](/wiki/Castle_Raider/DevelopmentDiary "wikilink") for earlier entries. See [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") and [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later entries.
+I've split the diary into separate parts. See [Part 1](Castle_Raider/DevelopmentDiary "wikilink") for earlier entries. See [Part 3](Castle_Raider/DevelopmentDiary/Part3 "wikilink") and [Part 4](Castle_Raider/DevelopmentDiary/Part4 "wikilink") for later entries.
 
-An overview of some of the development issues can be found on the [Thoughts](/wiki/Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
+An overview of some of the development issues can be found on the [Thoughts](Castle_Raider/DevelopmentDiary/Thoughts "wikilink") page.
 
 #### Up and Running Again (2013-04-08)
 
@@ -136,7 +136,7 @@ Now that monsters enter and leave the screen cleanly, it is time to make them mo
 
 Since the scrolling code relied on the Electron's ULA, it wouldn't run on the BBC Micro. I wondered how much work it would be to do the same bank switching trick on the Beeb and it turned out to be easy to swap out the Electron code for some to access the 6845 registers via the SHEILA memory-mapped addresses. The game runs faster and more smoothly on the Beeb, as you might expect, but not *that* much faster. A diligent programmer would use the facilities provided by the 6845 in a more effective way for a Beeb version, of course.
 
-To demonstrate the current state of the game, I've made a new demo for people to try out: [CastleRaider-demo3.zip](/wiki/Media:CastleRaider-demo3.zip "wikilink"). It contains UEF files for both the Electron and BBC Micro versions of the game. I may merge these versions at some point in the future and do some run-time checks to see which machine the user is running the game on. We'll see.
+To demonstrate the current state of the game, I've made a new demo for people to try out: [CastleRaider-demo3.zip](Media:CastleRaider-demo3.zip "wikilink"). It contains UEF files for both the Electron and BBC Micro versions of the game. I may merge these versions at some point in the future and do some run-time checks to see which machine the user is running the game on. We'll see.
 
 #### Misbehaving Monsters (2013-05-23)
 

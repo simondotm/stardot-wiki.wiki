@@ -27,7 +27,7 @@ Due to the size limitations of the competition, the game is a bit 'lightweight'.
 
 ##### Downloads
 
-[`Plat` `3064` `C64` `binary` `and` `c64asm` `assembler` `source` `code`](/wiki/Media:Plat_3064.zip "wikilink")
+[`Plat` `3064` `C64` `binary` `and` `c64asm` `assembler` `source` `code`](Media:Plat_3064.zip "wikilink")
 
 ##### Port Details
 
@@ -62,8 +62,8 @@ The first version of the game which was submitted to the 2003 Minigame competiti
 
 ##### Downloads
 
-[`Jet` `Set` `Miner` `BBC` `Micro/Electron` `disc` `image` `and` `P65` `assembler` `source` `code`](/wiki/Media:Jet_Set_Miner.zip "wikilink")
-[`Updated` `Jet` `Set` `Miner` `BBC` `Micro/Electron` `disc` `image` `and` `P65` `assembler` `source` `code` `by` `MurrayCakaMuzer`](/wiki/Media:Jet_Set_Miner-MurrayCakaMuzer.zip "wikilink")
+[`Jet` `Set` `Miner` `BBC` `Micro/Electron` `disc` `image` `and` `P65` `assembler` `source` `code`](Media:Jet_Set_Miner.zip "wikilink")
+[`Updated` `Jet` `Set` `Miner` `BBC` `Micro/Electron` `disc` `image` `and` `P65` `assembler` `source` `code` `by` `MurrayCakaMuzer`](Media:Jet_Set_Miner-MurrayCakaMuzer.zip "wikilink")
 
 ##### Port Details
 
@@ -118,7 +118,7 @@ Updates to the BBC Micro / Electron port by Murray C (MurrayCakaMuzer) [in Augus
 
 ##### Downloads
 
-[`Jet` `Set` `Miner` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](/wiki/Media:Atom_Jet_Set_Miner.zip "wikilink")
+[`Jet` `Set` `Miner` `Acorn` `Atom` `disc/tape` `images` `and` `2500AD` `cross` `compiler` `6502` `version` `assembler` `source` `code`](Media:Atom_Jet_Set_Miner.zip "wikilink")
 
 ##### Port Details
 

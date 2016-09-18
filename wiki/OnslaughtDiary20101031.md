@@ -45,14 +45,14 @@ Also, I implemented my zero-page sprite routine, with automatic transparency, wh
 
 Tune in next time to see what happens next - porting the main routines I think...
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101030 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101102 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101030 "wikilink") --- [Next entry &gt;&gt;](OnslaughtDiary20101102 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
+    -   [Richtw](User%3ARichtw "wikilink") 08:33, 26 November 2010 (GMT)
 

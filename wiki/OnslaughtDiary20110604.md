@@ -1,7 +1,7 @@
 4th June 2011
 -------------
 
-One part of the development process I've not yet gone into much is the tools I wrote to help with the creation of assets. A little while ago, I talked about the [Onslaught Monster Designer](/wiki/OnslaughtDiary20101203 "wikilink"), which ended up evolving into [BeebSpriter](BeebSpriter "wikilink") - a nice generic sprite editor which I use for creating all the graphics in the game - monsters, scenery, and even incidental graphics like the time bar.
+One part of the development process I've not yet gone into much is the tools I wrote to help with the creation of assets. A little while ago, I talked about the [Onslaught Monster Designer](OnslaughtDiary20101203 "wikilink"), which ended up evolving into [BeebSpriter](BeebSpriter "wikilink") - a nice generic sprite editor which I use for creating all the graphics in the game - monsters, scenery, and even incidental graphics like the time bar.
 
 I decided that a Windows screen editor would be a good idea, as it beats drawing levels on graph paper, and entering their data meticulously by hand. Below you can see the results:
 
@@ -46,14 +46,14 @@ Anyway, today I finished off the map editor (meaning now I can replace the mappe
 
 Seems like there's hardly anything left to do!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20110527 "wikilink")* --- *[ Next entry &gt;&gt;](OnslaughtDiary20110701 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20110527 "wikilink")* --- *[ Next entry &gt;&gt;](OnslaughtDiary20110701 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 17:00, 4 June 2011 (BST)
+    -   [Richtw](User%3ARichtw "wikilink") 17:00, 4 June 2011 (BST)
 

@@ -5,7 +5,7 @@
 
 Please see the individual components' websites, as they are separately licensed. The Inform / Z-Machine v1.1 (Infocom v3) Development Environment consists of:
 
-[BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter](/wiki/BBC_Micro_Z-Machine_Interpreter "wikilink") by Jon Welch
+[BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter](BBC_Micro_Z-Machine_Interpreter "wikilink") by Jon Welch
 [BeebEm for Windows](http://www.mikebuk.dsl.pipex.com/beebem/) maintained by Mike Wyatt
 [Inform](http://www.inform-fiction.org/) 6.15 by Graham Nelson
 

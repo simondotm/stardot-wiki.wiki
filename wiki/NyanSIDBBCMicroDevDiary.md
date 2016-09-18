@@ -132,7 +132,7 @@ Another way to test sid envelopes. This time I create a C64 sid file directly th
 Finally I'm happy with all the envelopes so the BBC and SID tunes are finished!
 Now it's time to think about the graphics code.
 
-I use Francis G. Loch's [BBC Micro Image Converter](/wiki/BBC_Micro_Image_Converter "wikilink") to make a background picture from the original gif.
+I use Francis G. Loch's [BBC Micro Image Converter](BBC_Micro_Image_Converter "wikilink") to make a background picture from the original gif.
 
 Week 1: 14-19 Feb 2012 - "*Starting the Graphics*"
 --------------------------------------------------

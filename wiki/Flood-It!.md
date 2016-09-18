@@ -26,11 +26,11 @@ Many thanks to LabPixies for creating such an enjoyable game originally, and all
 Further unofficial improvements have been discussed and posted [here](http://stardot.org.uk/forums/viewtopic.php?f=1&t=3849), which will feed into the next release.
 
 BBC
-[Flood-It! v0.95](/wiki/Media:Flood-it-v095.zip "wikilink") - DFS disc image
-[Flood-It! v0.9](/wiki/Media:Flood-it-v09.zip "wikilink") - DFS disc image
-[Flood-It! v0.7 alpha](/wiki/Media:Flood-it.zip "wikilink") - DFS disc image
+[Flood-It! v0.95](Media:Flood-it-v095.zip "wikilink") - DFS disc image
+[Flood-It! v0.9](Media:Flood-it-v09.zip "wikilink") - DFS disc image
+[Flood-It! v0.7 alpha](Media:Flood-it.zip "wikilink") - DFS disc image
 PC
-[Flood-It! v0.95](http://firths.org/bbc/FloodItM2.zip) - Zipped EXE ([local mirror](/wiki/Media:Flood-it-v095-PC.zip "wikilink"))
+[Flood-It! v0.95](http://firths.org/bbc/FloodItM2.zip) - Zipped EXE ([local mirror](Media:Flood-it-v095-PC.zip "wikilink"))
 
 ##### Screenshots
 

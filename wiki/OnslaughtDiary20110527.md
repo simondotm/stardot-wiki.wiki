@@ -22,16 +22,16 @@ OK, pub quiz time: At the bottom of the screen is a time bar, and if you look ca
 
 See you next time!
 
-*[&lt;&lt; Previous entry](/wiki/OnslaughtDiary20101203 "wikilink")* --- *[Next entry &gt;&gt;](OnslaughtDiary20110604 "wikilink")*
+*[&lt;&lt; Previous entry](OnslaughtDiary20101203 "wikilink")* --- *[Next entry &gt;&gt;](OnslaughtDiary20110604 "wikilink")*
 
-*[Home](/wiki/OnslaughtDiary "wikilink")*
+*[Home](OnslaughtDiary "wikilink")*
 
 ------------------------------------------------------------------------
 
 ### Comments
 
 -   As the cyan is only at the start of the time bar, I'm guessing that this is some form of position based jiggery-pokery, such as poking the "duplicate" ULA colour registers.
-    -   [Tautology](/wiki/User%3ATautology "wikilink") 22:25, 27 May 2011 (BST)
+    -   [Tautology](User%3ATautology "wikilink") 22:25, 27 May 2011 (BST)
 -   (Example comment to demonstrate markup).
-    -   [Richtw](/wiki/User%3ARichtw "wikilink") 18:09, 27 May 2011 (BST)
+    -   [Richtw](User%3ARichtw "wikilink") 18:09, 27 May 2011 (BST)
 
