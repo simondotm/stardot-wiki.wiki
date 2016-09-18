@@ -1,9 +1,0 @@
-== Electron Version ==
-
-=== Code ===
-
-A map viewer for the game is available from the [https://bitbucket.org/dboddie/firetrackmaps FiretrackMaps repository at Bitbucket].
-
-=== Discussion ===
-
-A [http://stardot.org.uk/forums/viewtopic.php?f=1&t=3691&p=100956 stardot thread] followed the development of the above code and includes images of all the levels in the Electron version of the game.

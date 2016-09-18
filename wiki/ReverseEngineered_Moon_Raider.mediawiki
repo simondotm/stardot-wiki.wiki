@@ -1,9 +1,0 @@
-= Electron Version =
-
-== Code ==
-
-A utility to edit and create new sets of levels for the game is available from the [https://bitbucket.org/dboddie/moonmap MoonMap repository on Bitbucket].
-
-== Discussion ==
-
-The above code was re-announced in a [http://stardot.org.uk/forums/viewtopic.php?f=4&t=3552&p=30100 stardot thread].

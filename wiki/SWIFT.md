@@ -1,71 +1,48 @@
----
-title: SWIFT
-permalink: wiki/SWIFT/
-layout: wiki
----
-
 SWIFT
 =====
 
 ***A BBC Micro Integrated Development Environment, for Windows***
 
-![](Swift2_5_ScreenShotThumb.gif "Swift2_5_ScreenShotThumb.gif")
+![](Swift-v4.2_ScreenShotThumb.png "Swift-v4.2_ScreenShotThumb.png")
 
-[Click for larger
-picture](http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift2_5ScreenShot.gif)
+Video
+=====
 
-### License
+{{\#ev:youtube|MrvE6ewoN0E}}
 
-This software is copyrighted
-[freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for
-commercial or non-commercial purposes.
+[Click for larger picture](http://www.retrosoftware.co.uk/wiki/index.php/Image:Swift-v4.2_ScreenShot.gif)
+
+### Licence
+
+This software is copyrighted [freeware](http://en.wikipedia.org/wiki/Freeware) and can be used for commercial or non-commercial purposes.
 
 ### Introduction
 
-Swift is a Project Management tool for handling [BBC
-Micro](http://en.wikipedia.org/wiki/BBC_Micro) Machine Code.
+Swift is a Project Management tool for handling [BBC Micro](http://en.wikipedia.org/wiki/BBC_Micro) Machine Code.
 
 These are its main features:
 
--   Project based (you can have many sources files in your project,
-    assembler,sprite collections and raw binary data)
+-   Project based (you can have many sources files in your project, assembler,text,sprite collections and raw binary data)
 -   Built in code editor
 -   Built in Sprite Editor with animation facility
 -   Built in hex editor (for raw data files)
 -   As many code,sprite and hex windows open as you wish
--   Multiple assemblers can be installed into Swift, although at present
-    only the P65 is tested as working (and is the recommended install)
--   One click assembly (just click a button to get the assembler
-    associated with your project to assemble the source) with all errors
-    and reporting coming back into an error window within the IDE
--   Supports error throwback - double clicking an error opens the
-    appropriate code window and highlights the line
--   All project items have their own properties and you can assign notes
-    to them
--   Multiple emulators can be installed into Swift and each project you
-    have can have a different emulator assigned to it (although only
-    tested and guaranteed to work with BeebEm at present)
--   Assembled code can be written direct to a DFS disk image of your
-    choice (which can be set for individual projects)
--   One Click Testing: you can click one button that will assemble your
-    source code, write it to your projects DFS disk, auto launch the
-    emulator you've chosen for this project, load the disk and, if
-    required, make the emulator run your code ... all in one click from
-    the IDE!
--   Assembler editor windows can be configured for background colour and
-    font
--   Supports extra options for merging various files within your project
-    together to produce one object file, yet allowing you to keep
-    logical parts of your project in seperate files
--   Supports projects where code is placed in seperate areas of the
-    BBC's memory, allowing them to be easily referenced from other code
-    in your project via use of calling labels... no need to remember hex
-    addresses anymore!
--   Search facility for both assembler source and binary files. Allowing
-    searching of all files in project with an easy to access search
-    results window
--   Code Limits: allows you to set warnings if your grows in size beyond
-    a given memory address.
+-   Multiple assemblers can be installed into Swift, although at present only the P65 is tested as working (and is the recommended install)
+-   One click assembly (just click a button to get the assembler associated with your project to assemble the source) with all errors and reporting coming back into an error window within the IDE
+-   Supports error throwback - double clicking an error opens the appropriate code window and highlights the line
+-   All project items have their own properties and you can assign notes to them
+-   "Snippets" window to store useful snippets of code to be used across projects, dragging and dropping to/from this window.
+-   Multiple emulators can be installed into Swift and each project you have can have a different emulator assigned to it (although only tested and guaranteed to work with BeebEm at present)
+-   Assembled code can be written direct to a DFS disk image of your choice (which can be set for individual projects)
+-   One Click Testing: you can click one button that will assemble your source code, write it to your projects DFS disk, auto launch the emulator you've chosen for this project, load the disk and, if required, make the emulator run your code ... all in one click from the IDE!
+-   Assembler editor windows can be configured for background colour and font
+-   Supports extra options for merging various files within your project together to produce one object file, yet allowing you to keep logical parts of your project in seperate files
+-   Supports projects where code is placed in seperate areas of the BBC's memory, allowing them to be easily referenced from other code in your project via use of calling labels... no need to remember hex addresses anymore!
+-   Search facility for both assembler source and binary files. Allowing searching of all files in project with an easy to access search results window
+-   Code Limits: allows you to set warnings if your grows in size beyond a given memory address.
+-   Supporting windows can all be docked or undocked as required.
+-   Context sensitive editor pop up menu to allow you to quickly jump to label definitions or find all occurances of labels
+-   Supports context sensitive books in PDF format, allowing you to look up keywords from your code quickly in any of the manuals you've installed
 
 ------------------------------------------------------------------------
 
@@ -79,234 +56,82 @@ These are its main features:
 <thead>
 <tr class="header">
 <th><p>Date:</p></th>
-<th><p>24-Mar-2008</p></th>
+<th><p>19-October-2011</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v3.0_beta1.zip" title="wikilink">Swift-v3.0_beta1.zip</a></p></td>
+<td><p><a href="Media:Swift_4.2.5.zip" title="wikilink">Swift 4.2.5.zip</a> <strong>Important : You need at least version 7 of Adobe PDF Reader installed to use this version.</strong></p></td>
 </tr>
 <tr class="even">
 <td><p>Filesize:</p></td>
-<td><p>671kb</p></td>
+<td><p>763kb</p></td>
 </tr>
 <tr class="odd">
-<td><p>Release Notes: NOTE, this is a Beta version.</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>All bit mapped graphic modes supported</li>
-<li>Sprite animations</li>
-<li>Horizontal and Verical flips</li>
-<li>Rotate</li>
-<li>Sprites can now be dragged and dropped to change index in the data file</li>
-</ul>
-<p>Limitations:</p>
-<ul>
-<li>Sprite animations are not saved as Beeb data, user must note index numbers used if they want to implement on Beeb. As it's only a handful of bytes this not time consuming and allows user flexibility to implement animations however they wish on the Beeb side.</li>
-</ul>
-<ul>
-<li>This is a Beta version, release candidate 1. This is because time is not available to thoroughly test all the new facilities with the various new modes added. All have been initially tested but not as extensively as Mode 2 sprites.</li>
+<td><p>Stable release:</p></td>
+<td><ul>
+<li>Fixed bug where index out of range errors occurred for some projects that linked files together and had been run or assembled</li>
 </ul></td>
+</tr>
+<tr class="even">
+<td><p>Known issues:</p></td>
+<td><p>When trying to jump to a label in any source file, if the label is on the very first line of the file then it will not be found. Work-around : Have comments or a blank line at start of file</p></td>
 </tr>
 </tbody>
 </table>
 
-<table style="width:10%;">
-<colgroup>
-<col width="2%" />
-<col width="8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Date:</p></th>
-<th><p>8-Mar-2008</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v2.5.zip" title="wikilink">Swift-v2.5.zip</a></p></td>
-</tr>
-<tr class="even">
-<td><p>Filesize:</p></td>
-<td><p>671kb</p></td>
-</tr>
-<tr class="odd">
-<td><p>Release Notes:</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>Sprite Editor added</li>
-<li>Data format for Sprite Collections included as PDF</li>
-</ul>
-<p>Limitations:</p>
-<ul>
-<li>Only supports Mode 2 with or without logical colour mask</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+**Previous versions for historical reference can be found *[here](http://www.retrosoftware.co.uk/wiki/index.php/Swift_previous_versions)***
 
-<table style="width:10%;">
-<colgroup>
-<col width="2%" />
-<col width="8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Date:</p></th>
-<th><p>1-Feb-2008</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v2.zip" title="wikilink">Swift-v2.zip</a></p></td>
-</tr>
-<tr class="even">
-<td><p>Filesize:</p></td>
-<td><p>610kb</p></td>
-</tr>
-<tr class="odd">
-<td><p>Release Notes:</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>Project Manager control window
-<ul>
-<li>All files in project viewable and accessible from floating Project Manager window</li>
-<li>New files can be added/linked to/copied and added via the Project Manager</li>
-<li>All labels in source files are listed in Project Manager
-<ul>
-<li>After successful assembly labels will have address values</li>
-<li>Double clicking labels takes you to that label in the source file</li>
-</ul></li>
-</ul></li>
-<li>Print function for source code windows.</li>
-<li>Support for BeebASM 0.6</li>
-<li>Open Project item removed</li>
-<li>Default editor colours changed for colours that show up well on a colour printer</li>
-<li>Bugs fixed from previous version that prevented new items being added to new projects</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+------------------------------------------------------------------------
 
-<table style="width:10%;">
-<colgroup>
-<col width="2%" />
-<col width="8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Date:</p></th>
-<th><p>1-Jan-2008</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v1.1.zip" title="wikilink">Swift-v1.1.zip</a></p></td>
-</tr>
-<tr class="even">
-<td><p>Filesize:</p></td>
-<td><p>544kb</p></td>
-</tr>
-<tr class="odd">
-<td><p>Release Notes:</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>BeebASM profile added, can now handle projects written in BeebASM</li>
-<li>Editor has had a major revamp and now has the following user settable options:
-<ul>
-<li>Line Numbers</li>
-<li>Page width indicator (right margin indicator)</li>
-<li>Tab amount (number of spaces inserted when tab pressed)</li>
-<li>The colours and styles of the following elements can be set:
-<ul>
-<li>Comments</li>
-<li>Instructions (i.e. LDA, STA)</li>
-<li>Strings</li>
-<li>Selections</li>
-</ul></li>
-</ul></li>
-<li>Keys to indent blocks of text has changed from [CTRL]+[SHIFT] + (&gt; or &lt;) to [CTRL]+[SHIFT] + (I or U)</li>
-<li>the undo limit previously was 1, now it's for practical purposes unlimited</li>
-<li>[Bug-Fix] Swift could save files in the wrong place if many projects were opened and closed in one session.</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+### Swift Books
 
-<table style="width:10%;">
-<colgroup>
-<col width="2%" />
-<col width="8%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><p>Date:</p></th>
-<th><p>15-Dec-2007</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>Filename:</p></td>
-<td><p><a href="Media:Swift-v1.0.zip" title="wikilink">Swift-v1.0.zip</a></p></td>
-</tr>
-<tr class="even">
-<td><p>Filesize:</p></td>
-<td><p>470kb</p></td>
-</tr>
-<tr class="odd">
-<td><p>Release Notes:</p></td>
-<td><p>Changes:</p>
-<ul>
-<li>N/A (initial release).</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+Swift supports books in PDF format. **[Click here for a demonstration](/wiki/Media:BooksDemo.zip "wikilink")** of how books can be used.
+
+**Important : You need at least version 7 of Adobe PDF Reader to use the books facility.**
+
+If you want to add your own books please examine the "definition.txt" file that accompanies each book. Here are the currently available books.
+
+[Advanced user guide](/wiki/Media:BBC_Microcomputer_Advanced_User_Guide.zip "wikilink") Suitable only for Version 4.2 beta 2 and above of Swift
+
+[Master Advanced user guide](/wiki/Media:MasterAdvRef.zip "wikilink") (Note, this file has been altered slightly from the original to maintain correct page order, if the original creator objects please contact me.) (Version 4.2 beta 2 and above)
+
+[Swift Sprite Data Formats](/wiki/Media:Sprite_Data_Formats.zip "wikilink") Explanation of how sprites are stored by Swift (Version 4.1 beta 5 and above)
 
 ------------------------------------------------------------------------
 
 ### Additional Software
 
-You must also install the following software applications/utilities,
-which complement Swift:
+You must also install at least an assembler (and probably you'll want an emulator as well):
 
--   **Python**
+-   **Ophis - a P65 based assembler**
       
-    <http://www.python.org/download/releases/2.5.1/python-2.5.1.msi>
+    <http://hkn.eecs.berkeley.edu/~mcmartin/ophis/Ophis-1.0-win32-installer.exe>
 
-    Just run the installer and select any default items.
+    Just run the installer and select any default items. (NB if you're only using this with Swift you do not need to update your Path var as it suggests)
 
-<!-- -->
-
--   **P65 assembler**
-      
-    <http://hkn.berkeley.edu/~mcmartin/P65/py/P65-Ophis-0.7.2.tar.gz>
-
-    Extract the files to a folder on your hard disk, perhaps C:\\P65. No
-    further installation is required as Swift will handle the
-    interaction between it and Python
-
-<!-- -->
+Swift supports BeebEm and B-Em directly (you may be able to get others to work also)
 
 -   **BeebEm**
       
     <http://www.mikebuk.dsl.pipex.com/beebem>
 
+<!-- -->
+
+-   **B-Em**
+      
+    <http://b-em.bbcmicro.com/>
+
 ------------------------------------------------------------------------
 
 ### Tutorials
 
-Several tutorial videos are available to guide you through the Swift set
-up and features of Swift.
+Several tutorial videos are available to guide you through the Swift set up and features of Swift.
 
-It is recommended that you download the P65 assembler documentation from
-<http://hkn.berkeley.edu/~mcmartin/P65> as the videos are not really a
-tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
-(although some areas of P65 are highlighted).
+**NB : Some of these tutorils use older versions of Swift and what you see may not look exactly like the version of Swift you may have.**
+
+It is recommended that you download the P65 assembler documentation from <http://hkn.berkeley.edu/~mcmartin/P65> as the videos are not really a tutorial in P65 6502 assembler; rather a tutorial in the use of Swift (although some areas of P65 are highlighted).
 
 -   **[FirstRun](/wiki/Media:SwiftFirstRun.zip "wikilink") (3.5mb zipped)**
       
@@ -402,12 +227,34 @@ tutorial in P65 6502 assembler; rather a tutorial in the use of Swift
       
     Using the animation facilities. Other new sprite editing additions.
 
+<!-- -->
+
+-   **[Tutorial 10](/wiki/Media:SwiftTutorial10.zip "wikilink") (696K zipped)**
+      
+    Writing BASIC programs and running in emulator.
+
 ------------------------------------------------------------------------
 
 ### Feedback
 
 I would be very grateful for any feedback from users of Swift.
 
-To contact me, please leave a message in the [appropriate
-forum](http://www.retrosoftware.co.uk/forum/viewforum.php?f=16) on this
-site or email me, Steve O'Leary, at **navalenigma AT hotmail.com**
+To contact me, please leave a message in the [appropriate forum](http://www.retrosoftware.co.uk/forum/viewforum.php?f=16) on this site or email me, Steve O'Leary, at **navalenigma AT hotmail.com**
+
+You can also use our [Bug Tracker](http://www.retrosoftware.co.uk/mantis/bug_report_page.php) to report a bug or request a new feature for SWIFT.
+
+### Frequently asked questions
+
+Q 1. ) I get an "Interface not supported" message when I try to add a book.
+
+You are using a version of Adobe Acrobat Reader that is not supported by Swift. Please upgrade to the latest version.
+
+Q 2.) The application fails to start properly and I get a pop-up box with the words 'Class not registered'.
+
+You must install at least Adobe Acrobat version 7 or above.
+
+### Links
+
+[P65-Ophis Command Reference](http://hkn.berkeley.edu/~mcmartin/P65/ophis-ref.html)
+
+[Tutorial -](http://hkn.berkeley.edu/~mcmartin/P65/docs.html) although aimed at C64 it might be useful (see it as a supplement to the videos)
