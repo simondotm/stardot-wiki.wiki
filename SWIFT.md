@@ -8,6 +8,8 @@ SWIFT
 
 
 
+![Forgot password layout diagram](./images/02-21-tue.png)
+
 ![](./images/Swift-v4.2_ScreenShotThumb.png "Swift-v4.2_ScreenShotThumb.png")
 
 
