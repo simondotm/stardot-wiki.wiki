@@ -182,7 +182,7 @@ While checking the artwork on BKOAC I noticed it is actually built up from the s
 
 
 
-![](./images/swift.png "swift.png")
+![](./images/Swift.png "swift.png")
 
 
 
