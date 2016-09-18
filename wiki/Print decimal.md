@@ -1,5 +1,4 @@
-Printing decimal integers
--------------------------
+## Printing decimal integers
 
 <tt>
 

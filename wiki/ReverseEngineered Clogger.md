@@ -1,8 +1,6 @@
-Electron Version
-================
+# Electron Version
 
-Overview
---------
+## Overview
 
 The levels in the SLIPPER file start at 0xf7d. There are 5 levels per file.
 
@@ -35,14 +33,12 @@ Each two bytes containing a coordinate pair correspond to the final location of 
 
 Five sets of 21 coordinates are given, describing the locations of the puzzle pieces on each level in ascending order.
 
-Code
-----
+## Code
 
 A map viewer for levels in the Electron version of the game is available from the [CloggerMaps repository on Bitbucket](https://bitbucket.org/dboddie/cloggermaps).
 
 <img src="2015-02-16-CloggerMaps-editor-half.png" title="x" alt="x" width="258" />
 
-Discussion
-----------
+## Discussion
 
 The above code was announced in a [stardot thread](http://stardot.org.uk/forums/viewtopic.php?f=1&t=9108).

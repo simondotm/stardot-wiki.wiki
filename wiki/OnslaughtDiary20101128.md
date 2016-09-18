@@ -1,5 +1,4 @@
-28th November 2010
-------------------
+## 28th November 2010
 
 It's been a while since I updated the diary, so here's what I've been up to recently.
 

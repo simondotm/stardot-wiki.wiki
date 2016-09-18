@@ -1,12 +1,10 @@
 *[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Fast multiplication routines*
 
-Fast multiplication routines in 6502
-====================================
+# Fast multiplication routines in 6502
 
 This is a copy of an article I posted to the Beeb mailing list yonks ago - perhaps it's useful to someone...?
 
-Multiplication by iteration and shifting
-----------------------------------------
+## Multiplication by iteration and shifting
 
 Normally, multiplication of two 8-bit numbers can be achieved with a little routine such as this:
 
@@ -36,8 +34,7 @@ Normally, multiplication of two 8-bit numbers can be achieved with a little rout
 
 This completes in an average of 113 cycles (excluding the multiply by zero special case) - not bad, but it's possible to do better, provided you're happy to set aside some space for some tables...
 
-Faster multiplication by table lookup
--------------------------------------
+## Faster multiplication by table lookup
 
 There is a method which yields the product of two values from the difference between two squares.
 

@@ -1,5 +1,4 @@
-Jet Set Miner
-=============
+# Jet Set Miner
 
 ### Licence
 

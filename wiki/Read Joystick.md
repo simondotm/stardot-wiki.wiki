@@ -1,5 +1,4 @@
-Read the Joystick
-=================
+# Read the Joystick
 
 Uses OSBYTE &80:
 
@@ -11,8 +10,7 @@ X = 1 Read X Axis Return value in Y;X ( Returns 0 - 65535 Right Low, Left High )
 
 X = 2 Read Y Axis Return value in Y;X ( Returns 0 - 65535 Down Low, Up High )
 
-The Code
---------
+## The Code
 
     JOY_RIGHT        = 1
     JOY_LEFT           = 2

@@ -1,20 +1,16 @@
-RS Mercurial DVCS Repository
-============================
+# RS Mercurial DVCS Repository
 
-Introduction
-------------
+## Introduction
 
 Retro Software projects can make use of our *[Mercurial](http://mercurial.selenic.com/)* (aka hg) Distributed Version Control System (DVCS) repositories. *Mercurial* was chosen over the popular and more widely-known *Subversion* project because of the reported improvements in workflow, esp. in the area of merging. A good place to start investigating *Mercurial*, is the [hginit.com](http://hginit.com/) tutorial which also compares the system with *Subversion* and describes the issues *Mercurial* was designed to address.
 
 Whilst not quite as widely-supported as *Subversion*, *Mercurial* tool support is good enough for most purposes. There is a *[Mercurial Eclipse](http://www.vectrace.com/mercurialeclipse/)* plugin as well as *[TortoiseHg](http://tortoisehg.bitbucket.org/)*, a GUI tool which integrates directly into Windows Explorer. Other RS forum members have also reported that there is a plugin to add integrated support into Microsoft's *Visual Studio*.
 
-Browse the RS *Mercurial* repositories online (read-only)
----------------------------------------------------------
+## Browse the RS *Mercurial* repositories online (read-only)
 
 <http://www.retrosoftware.co.uk/hg/>
 
-Getting Started with the RS *Mercurial* repository and *TortoiseHg*
--------------------------------------------------------------------
+## Getting Started with the RS *Mercurial* repository and *TortoiseHg*
 
 1.  Post your request in the [Retro Software Feedback and Site-Specific Chat](http://www.retrosoftware.co.uk/forum/viewforum.php?f=3) forum for either write access to an existing project, or to request a new project repository to be setup - include a short one-word name for the project (e.g. "mynewrsproject").
 2.  When contacted, PM your preferred password to the RS administrator to allow the access to your requested projects to be configured.
@@ -30,8 +26,7 @@ Getting Started with the RS *Mercurial* repository and *TortoiseHg*
     <img src="Hgrepocloned.png" title="fig:Screenshot of a successfully cloned repository with TortoiseHg" alt="Screenshot of a successfully cloned repository with TortoiseHg" width="350" />
     ***Note:*** If the repository has been newly created for you, this step is still required and even though there are no other files until you create and commit them, you will still find a .hg directory is created to store the *Mercurial* meta-data for the repository.
 
-Quick Usage Reference
----------------------
+## Quick Usage Reference
 
 It is strongly advised that you at least read through the brief [hginit.com](http://hginit.com/) tutorial, if not the rest of the [*Mercurial* documentation](http://mercurial.selenic.com/guide/), which includes the O'Reilly text *[Mercurial: The Definitive Guide](http://hgbook.red-bean.com/read/)* by Bryan O'Sullivan, to understand how a typical DVCS workflow can be applied with *Mercurial*. Documented below, however, are a few of the initial operations which you may require at first, to give you an idea of how you can interact with the repository on the RS server.
 

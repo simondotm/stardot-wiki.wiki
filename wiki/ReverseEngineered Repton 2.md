@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 Repton 2 levels appear start at 0x2e00 and encode the data in rows of 20 bytes (5 bits per tile).
 

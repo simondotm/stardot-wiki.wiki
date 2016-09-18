@@ -12,20 +12,17 @@ The filetypes are:
 -   S - Full size sprites (for the game)
 -   T - Tokenised source code
 
-Combined Source File
---------------------
+## Combined Source File
 
 No information yet.
 
-Thumbnail Sprites
------------------
+## Thumbnail Sprites
 
 The file is used to contain the sprites for the editing tools. The game has a fixed number (48) of sprites. So there are 48 chunks of sprite data.
 
 Each chunk consists of 16 bytes in the mode 1 [BBC Micro sprite](BBC_Micro_sprite "wikilink") format. This will make a 4 colour sprite of 8 x 8 pixels.
 
-Linked Game File
-----------------
+## Linked Game File
 
 The whole file is encrypted with a basic EOR scheme of:
 
@@ -52,8 +49,7 @@ The file is then munged into the following order, stuff seems to be padded out t
 `0x2450   Object Code look up table (from 0x10 in the object file)`
 `0x2530   0x8F (?)`
 
-Mapfile
--------
+## Mapfile
 
 ### Header
 
@@ -89,8 +85,7 @@ For example:
 `source: 0x4a 0x02 => 586 = 10:18`
 `dest:   0x95 0x01 => 405 = 12:21`
 
-Object Code
------------
+## Object Code
 
 ### Header
 
@@ -312,8 +307,7 @@ Bit 7 of the object status is the moving flag.
 
 User flags are stored in &64
 
-Sprite File
------------
+## Sprite File
 
 ### Header
 
@@ -336,8 +330,7 @@ Each entry is 8 bytes in the mode 5 [BBC Micro sprite](BBC_Micro_sprite "wikilin
 
 Each entry is 128 bytes in the mode 5 [BBC Micro sprite](BBC_Micro_sprite "wikilink") format (2bpp = 4 ppB), rectangular pixels. The size of each image is 16 x 32.
 
-Source Code
------------
+## Source Code
 
 ### Header
 

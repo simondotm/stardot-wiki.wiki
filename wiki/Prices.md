@@ -1,5 +1,4 @@
-Retro Software Pricing Structure
-================================
+# Retro Software Pricing Structure
 
 Titles released in the **Blue Label** range:
 *[Zap!](Zap "wikilink")* by Jamie Woodhouse

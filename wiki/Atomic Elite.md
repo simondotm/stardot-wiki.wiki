@@ -1,5 +1,4 @@
-Atomic Elite by David Braben, Ian Bell & Kees van Oss
-=====================================================
+# Atomic Elite by David Braben, Ian Bell & Kees van Oss
 
 ### Licence
 

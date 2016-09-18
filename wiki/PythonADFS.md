@@ -1,13 +1,10 @@
-Python ADFS modules and tools by David Boddie
-=============================================
+# Python ADFS modules and tools by David Boddie
 
-Licence
--------
+## Licence
 
 This software is licensed under the [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License) and can be used for commercial or non-commercial purposes.
 
-Downloads
----------
+## Downloads
 
 The latest version of Python ADFS is available from the RS Mercurial repository. You can download it with a Mercurial client from the read-only repository:
 
@@ -21,13 +18,11 @@ Previous releases have all been tagged here:
 
 Choose the tagged release and then click the Zip link to download an archive manually.
 
-About Python ADFS
------------------
+## About Python ADFS
 
 This project is a collection of Python modules and tools for reading Advanced Disc Filing System (ADFS) data from floppy disk images and extracting data from them. The project was first published on the 4 September 2010 and was [originally hosted](https://developer.berlios.de/projects/python-adfs/) by *BerliOS Developer*, before the announcement of that service's planned closure at the end of 2011.
 
-ADFSlib and ADF2INF
--------------------
+## ADFSlib and ADF2INF
 
 Name : **ADFSlib.py** and **ADF2INF.py**
 Author : David Boddie
@@ -59,8 +54,7 @@ Install ADFSlib and ADF2INF (as root) by typing
 
 or just use them from the directory in which you unpack them.
 
-Command line options
---------------------
+## Command line options
 
 **Syntax:** `ADF2INF.py` `[-l]` `[-d]` `[-t]` `[-s` `separator]` `[-v]` `[-c` `characters]` `[-m]` `<ADF` `file>` `<destination` `path>`
 
@@ -89,20 +83,17 @@ If no conversion dictionary is specified then a default dictionary will be used.
 
 The `-m` flag determines whether the files extracted from the disc image should retain their time stamps on the target system.
 
-Version history
----------------
+## Version history
 
 |            |      |                                                               |
 |------------|------|---------------------------------------------------------------|
 | 05/10/2011 | 0.42 | Migration from BerliOS Developer to Retro Software repository |
 | 21/08/2010 | 0.40 | First released version.                                       |
 
-Acknowledgements
-----------------
+## Acknowledgements
 
 Thanks to John Kortink and David Ruck for their assistance and advice. Any errors or faults in this tool are not theirs.
 
-Reporting bugs
---------------
+## Reporting bugs
 
 If you discover a bug please let me, David Boddie, know about it by posting about it [here](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=592) or via [PM](http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=237).

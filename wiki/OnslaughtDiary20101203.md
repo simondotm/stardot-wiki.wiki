@@ -1,7 +1,6 @@
 ![Beginnings of the monster editor...](./images/MonsterEditor.png "Beginnings of the monster editor...")
 
-3rd December 2010
------------------
+## 3rd December 2010
 
 So, a couple of days ago, I got started on writing the tools I'll need to create content for Onslaught. It seems that I lost my old C\# sprite editor (maybe on my old dead laptop), so I had to start this from scratch, but just a couple of evenings later and I already have a pretty fully functional Monster Designer!
 

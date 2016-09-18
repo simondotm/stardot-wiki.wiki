@@ -1,5 +1,4 @@
-1st December 2010
------------------
+## 1st December 2010
 
 Today I thought of a new cunning scheme for fitting a bit more stuff into the game, so I thought I'd add it here while it's still fresh in my mind.
 

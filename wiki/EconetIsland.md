@@ -1,10 +1,8 @@
-Econet Island
-=============
+# Econet Island
 
 This page has been created to co-ordinate the assignment of Econet Addresses for those bringing Econet gear to [Acorn World 2009](http://www.acornworld.co.uk).
 
-Suppliers of Hardware / Station IDs
-===================================
+# Suppliers of Hardware / Station IDs
 
 | Station ID | Machine                   | Owner          | Changeable | Notes                                                                                             |
 |------------|---------------------------|----------------|------------|---------------------------------------------------------------------------------------------------|
@@ -28,8 +26,7 @@ Suppliers of Hardware / Station IDs
 
 Changeable = "I'm happy to change ID if it clashes with something that is harder to change"
 
-AUN/Ethernet IP Addresses
-=========================
+# AUN/Ethernet IP Addresses
 
 Rob will be running a VoIP router to provide incoming telephone lines to the BBS. As a consequence of this, we will have a 'clean' subnet available at the show, NATted to the hotels network, should anybody have machines with ethernet interfaces that wishes to connect in. Please bring your own cables, and a hub/switch preferably with at least two more ports than you need to use (to allow us to daisy-chain them).
 

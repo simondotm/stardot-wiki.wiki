@@ -1,5 +1,4 @@
-Mixed Grill March BBC Micro Development Diary
----------------------------------------------
+## Mixed Grill March BBC Micro Development Diary
 
 ***by Jools Henn***
 

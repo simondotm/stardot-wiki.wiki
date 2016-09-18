@@ -1,5 +1,4 @@
-Beacon
-======
+# Beacon
 
 ***for Windows***
 

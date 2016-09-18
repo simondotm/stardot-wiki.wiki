@@ -1,5 +1,4 @@
-Flood-It! by Michael Firth
-==========================
+# Flood-It! by Michael Firth
 
 ### Licence
 

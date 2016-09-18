@@ -1,5 +1,4 @@
-Mountain Panic Testing Matrix
------------------------------
+## Mountain Panic Testing Matrix
 
 Basic test with emulator that the game loads, plays for a game over a few screens, monsters work, joysticks work etc.
 

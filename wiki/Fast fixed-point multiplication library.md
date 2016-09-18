@@ -1,7 +1,6 @@
 *[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Fast fixed-point multiplication library*
 
-Fast fixed-point multiplication library in 6502, using base 127 fixed-point values
-==================================================================================
+# Fast fixed-point multiplication library in 6502, using base 127 fixed-point values
 
 Beebs don't multiply numbers very well. Even with the kind of routine I demonstrated [here](Fast_multiplication_routines "wikilink"), we're still limited to multiplying unsigned numbers and getting an unsigned result.
 
@@ -25,8 +24,7 @@ If the constant is a nice round power of two, this is a cheap operation. This re
 
 Well, we know all that anyway. Wouldn't it be nice if we could do this on a Beeb? Here I present one possible way of achieving this in 6502, which maximises precision whilst requiring only 8-bit values.
 
-Possible fixed-point representations
-------------------------------------
+## Possible fixed-point representations
 
 Let's suppose we only need to be able to represent values between -1.0 and 1.0. This is often all we need as it encompasses all the values of a sine/cosine table, a reciprocal table (for doing quick divisions), and even allows quick interpolation between two values, e.g. `x` `=` `start` `*` `t` `+` `end` `*` `(1-t)`. As long as we can quickly multiply by any value between -1.0 and 1.0 with reasonable precision, we fulfil our remit! If we could find a way to store this fixed point value in 8 bits, it would be great, as we already have a super-fast table based multiplication algorithm (as discussed on the other wiki page) which multiplies 8-bit values.
 
@@ -48,8 +46,7 @@ So, finally, how about multiplying by 64? Then, values between -64 and +64 repre
 
 At this point, I realised that, thinking outside the box a bit, we didn't need to limit our fixed-point constant to a power of two value. In fact, we could choose anything we wanted, because we already perform our multiplication with lookup tables.
 
-Base 127 fixed-point representation
------------------------------------
+## Base 127 fixed-point representation
 
 It sounds complicated, but the premise is actually very simple: use 127 as our fixed-point constant. Thus -1.0 is represented by -127, and +1.0 is represented by +127. When we want to calculate a \* b (where b is a fixed-point value), we just calculate:
 
@@ -134,13 +131,11 @@ For example, in the cases where the result needs to be negated, we do the table 
 
 </tt>
 
-Extending the algorithm to multiply bigger values by a fixed-point number
--------------------------------------------------------------------------
+## Extending the algorithm to multiply bigger values by a fixed-point number
 
 Will write this up sometime.
 
-Sample code
------------
+## Sample code
 
 Here is the source code for all the multiplication routines so far (BeebAsm format):
 

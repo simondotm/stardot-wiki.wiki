@@ -1,5 +1,4 @@
-2nd November 2010
------------------
+## 2nd November 2010
 
 Today my attention has been turned towards the sound code - a whole new system that the original *Onslaught* didn't yet have. Because I want complete control over everything, particularly the interrupt handler, I'm going to have to discard the OS's sound code, as versatile as it is, and roll my own. Hopefully, the advantage of this will be that I can process the sound more quickly than the OS would have done, and win back some CPU cycles.
 

@@ -1,5 +1,4 @@
-Freeware Loading Screen
-=======================
+# Freeware Loading Screen
 
 In order to establish a consistent branding of our products, all Retro Software freeware releases will feature a Micro Power style cassette inlay and loading screen as shown below.
 
@@ -7,8 +6,7 @@ This document describes how to configure and use such a loading screen in your o
 
 <img src="SparseInvaders-WIPcover.png" title="fig:SparseInvaders-WIPcover.png" alt="SparseInvaders-WIPcover.png" width="260" height="256" /> ![](./images/Sparse Invaders load screen.png "fig:Sparse_Invaders_load_screen.png")
 
-Downloads
----------
+## Downloads
 
 These disk images contain a blank template loading screen, a BASIC configuration program and a template BASIC loader program to use as a starting point.
 
@@ -19,8 +17,7 @@ The ADFS image is intended for Master Compact users and Electron users with a Pl
 [FreewareLoader\_DFS.zip](./images/FreewareLoader DFS.zip "wikilink")
 [FreewareLoader\_ADFS.zip](./images/FreewareLoader ADFS.zip "wikilink")
 
-How To Use
-----------
+## How To Use
 
 This section describes how to use the provided disk images to create your own RS loader. It is organised as a walkthrough tutorial and should only take around 5 minutes to complete.
 

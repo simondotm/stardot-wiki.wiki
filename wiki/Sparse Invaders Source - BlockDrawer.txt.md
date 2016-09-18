@@ -1,5 +1,4 @@
-Sparse Invaders - BlockDrawer.txt
-=================================
+# Sparse Invaders - BlockDrawer.txt
 
 Blocks are basically 8 pixel by 8 pixel graphics that are drawn to the screen. Plotting to the screen is done as with characters, in that drawing a block to 2,1 would draw it at pixel coords of 16,8. Hmm I'm sure I will be revisiting this and trying to explain it a little better.
 

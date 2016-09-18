@@ -1,5 +1,4 @@
-*JSnake* Development Diary
-==========================
+# *JSnake* Development Diary
 
 ***by jbnbeeb***
 

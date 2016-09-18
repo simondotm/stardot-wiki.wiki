@@ -1,8 +1,6 @@
-Retro Software Works In Progress
-================================
+# Retro Software Works In Progress
 
-Volunteers Wanted
------------------
+## Volunteers Wanted
 
 *The partial projects below are not currently in development, but each one comprises a non-trivial amount of coding and/or graphical resources. If you are interested in contributing to any of the projects in this section, please [get in touch](mailto:contact@retrosoftware.co.uk).*
 
@@ -58,8 +56,7 @@ A BBC Micro puzzler which, although there are significant changes in gameplay, i
 The second game for the BBC Micro worked on by Stephen, author of *[The Krystal Connection](The_Krystal_Connection "wikilink")*, was developed around 1988 and is a 2D/3D game with split screen modes inspired by *[Battlezone](wikipedia:Battlezone_(1980_video_game) "wikilink")* and titles from *[Ultimate: Play The Game](wikipedia:Ultimate_Play_the_Game "wikilink")*. The basic idea of the game is to complete missions which are played out on the surface of Uropa (ex-Europa), the re-built moon of Jupiter and within the colonist base stations (isometric). The game is not complete - there are a number of things Stephen has described that would be worth changing and he estimates it still requires quite a bit of work to complete, if anyone would like to take on the challenge?
 [Discuss Uropa](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=747)
 
-Commercial
-----------
+## Commercial
 
 *The RS production team is committed to physically releasing all of our commercial products on project completion. All purchasers of our physical releases can be provided with an emulator image, on request.*
 
@@ -116,8 +113,7 @@ N.B. The REPTON name is used with the kind permission of [Superior Interactive](
 *White Light* is an unofficial sequel to *[FireTrack](http://en.wikipedia.org/wiki/Firetrack)*, publisher Electric Dream's 1987 vertically scrolling shoot-'em-up classic by Orlando. Supports the [BeebSID](BeebSID "wikilink") add-on.
 [Discuss White Light](http://www.retrosoftware.co.uk/forum/viewforum.php?f=49)
 
-Freeware
---------
+## Freeware
 
 *All of our freeware releases are available for free download, many including source code and a printable inlay cover design which can be used to make up your own physical copy, when the project is completed and released.*
 
@@ -374,8 +370,7 @@ A BBC micro conversion of [Treasure Island](wikipedia:Treasure_Island_(video_gam
 </div>
 *Xavier Tardy's Highly Optimized Pure Arm Code Shoot'Them Up for the Archimedes Range of Computers* is a vertical shoot-'em-up. It works perfectly on an A3010, 50 frames per second with huge sprites, as if the machine was a Neo Geo. The plotting and unplotting routines are just perfect in terms of CPU usage. The intention is to demonstrate the great possibilities of the Acorn Archimedes range and to show how many 2D games have been poorly programmed for these fantastic machines. The game should fit on a minimal number of floppy discs, and work on a 2 MB machine. A demo available for download shows off some of the tricks used in the development of the game.
 
-Projects On Hold / Abandoned
-----------------------------
+## Projects On Hold / Abandoned
 
 [Rich Tech 2](Rich_Tech_2 "wikilink") by Rich Talbot-Watkins
 

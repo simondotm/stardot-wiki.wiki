@@ -1,5 +1,4 @@
-Eventureland by Jonathan Cauldwell, Jason Kelk, Mark Ball and Kian Vincent
-==========================================================================
+# Eventureland by Jonathan Cauldwell, Jason Kelk, Mark Ball and Kian Vincent
 
 ### Licence
 

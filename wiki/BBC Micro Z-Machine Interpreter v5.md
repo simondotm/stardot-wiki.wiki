@@ -1,5 +1,4 @@
-BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter by Jon Welch
-================================================================
+# BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter by Jon Welch
 
 ### Licence
 

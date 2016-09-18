@@ -1,5 +1,4 @@
-Nyan SID
-========
+# Nyan SID
 
 ### Licence
 

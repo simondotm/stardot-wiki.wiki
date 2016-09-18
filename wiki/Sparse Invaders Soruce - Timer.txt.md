@@ -1,5 +1,4 @@
-Sparse Invaders Source - Timer.txt
-----------------------------------
+## Sparse Invaders Source - Timer.txt
 
 The following Timer functionality handles the vertical blank triggering, it triggers at the bottom of visiable screen setting a flag once reached. This code is quite well documented, however please refer to the advanced BBC B manual as to the workings of the timers.
 

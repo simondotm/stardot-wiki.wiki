@@ -1,10 +1,8 @@
-Retro Software Releases
-=======================
+# Retro Software Releases
 
 Read about the ***[Pricing Structure](Prices "wikilink")*** for all commercial releases from Retro Software and for information on how to order Retro Software releases.
 
-Commercial - White Label
-------------------------
+## Commercial - White Label
 
 *All purchasers of our commercial physical releases can be provided with an emulator image, on request.*
 
@@ -47,8 +45,7 @@ N.B. The REPTON name is used with the kind permission of [Superior Interactive](
 An original arcade adventure based on *[At the Mountains of Madness](http://en.wikipedia.org/wiki/Mountains_of_madness)*, a novella by H.P. Lovecraft. Intrepid explorer Bill awakens to find all of his expedition teammates are missing ... Left with only a scrap from a colleague's notebook which mentions four pieces of a mysterious broken sign, Bill must navigate treacherous caverns to escape. Mountain Panic features a rich set of screens, populated with enemies and items, an intriguing rope mechanism and some of the best graphics yet seen on the BBC Micro.
 [Discuss Mountain Panic](http://www.retrosoftware.co.uk/forum/viewforum.php?f=34)
 
-Commercial - Blue Label
------------------------
+## Commercial - Blue Label
 
 *All purchasers of our commercial physical releases can be provided with an emulator image, on request.*
 
@@ -84,8 +81,7 @@ A classic single-screen platformer, originally scheduled to be published by Melb
 From the author of *[Qwak](http://www.qwak.co.uk/)*, comes a classic shoot 'em up in the style of Namco's classic arcade game, *Galaga*. *Zap* was launched at the [Retro Computer Museum Open Day](http://www.retrocomputermuseum.co.uk/) on May 31st 2009.
 [Discuss Zap](http://www.retrosoftware.co.uk/forum/viewforum.php?f=43)
 
-Freeware
---------
+## Freeware
 
 *All of our freeware releases are available for free download, many including source code and a printable inlay cover design which can be used to make up your own physical copy.*
 
@@ -605,8 +601,7 @@ MODE 7 text adventure, originally written in 1989. You start in your farmhouse w
 [Play Farmyard Fun Online](http://www.retrosoftware.co.uk/jbeebapplet/)
 [Discuss Farmyard Fun](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=91)
 
-Hardware
---------
+## Hardware
 
 ### [BeebSID](BeebSID "wikilink") by Martin Barr and Tom Walker
 
@@ -622,8 +617,7 @@ Hardware
 A 1 MHz bus add-on for the BBC Micro that exposes a Commodore 64 SID chip.
 [Discuss BeebSID](http://www.retrosoftware.co.uk/forum/viewforum.php?f=62)
 
-Non-Retro Software Post-Millennium 8-bit Acorn Computer Releases
-================================================================
+# Non-Retro Software Post-Millennium 8-bit Acorn Computer Releases
 
 ### [Dominion](http://aw.drobe.co.uk/) by Andrew Weston
 

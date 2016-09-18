@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 ### Code
 

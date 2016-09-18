@@ -1,5 +1,4 @@
-Galaforce by Kevin Edwards and Kees van Oss
-===========================================
+# Galaforce by Kevin Edwards and Kees van Oss
 
 ### Licence
 

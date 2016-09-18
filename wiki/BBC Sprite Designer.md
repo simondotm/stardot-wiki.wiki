@@ -1,5 +1,4 @@
-BBC Sprite Designer
-===================
+# BBC Sprite Designer
 
 ***for Windows***
 

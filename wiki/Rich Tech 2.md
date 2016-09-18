@@ -1,5 +1,4 @@
-Rich Tech 2 (engine name, eventual game title TBD) by Rich Talbot-Watkins
-=========================================================================
+# Rich Tech 2 (engine name, eventual game title TBD) by Rich Talbot-Watkins
 
 ### Licence
 

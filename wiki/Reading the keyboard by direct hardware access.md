@@ -1,14 +1,12 @@
 *[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Reading the keyboard by direct hardware access*
 
-Reading the keyboard by direct hardware access
-==============================================
+# Reading the keyboard by direct hardware access
 
 This is a topic which is barely, if at all, explained in the AUG, and indeed it was an area which caused some of the biggest problems in the first BBC emulators, mostly because it seemed no-one could find any good documentation on it!
 
 But it turns out that, with some initial setup, reading whether a key is pressed or not by accessing the keyboard hardware directly is extremely trivial on the Beeb.
 
-Introduction
-------------
+## Introduction
 
 The type of keyboard input we're interested in for games is the one of the INKEY(-keycode) variety, i.e. the one which detects multiple depressed keys at once.
 
@@ -26,8 +24,7 @@ So often did I check for these keys being pressed that their internal codes are 
 
 Did you ever wonder what on earth the significance of these strange key codes were? They weren't related to ASCII in any way, and they seemed to be more-or-less randomly chosen. Well, in fact, they were bringing us closer to the hardware than you might have guessed.
 
-Doing it 'legally'
-------------------
+## Doing it 'legally'
 
 Here's the way the AUG *wants* us to do it. Well, actually, there are two ways. The first one is the call used by INKEY in Basic - OSBYTE &81. Simply put the negative keycode into X and Y, and call OSBYTE with A=&81. When it returns, X and Y are both 0 (key not pressed) or both &FF (key pressed).
 
@@ -66,8 +63,7 @@ Likewise, OSBYTE &79 comes with a little extra fluff, namely:
 
 There's got to be a better way...
 
-Doing it the dirty way
-----------------------
+## Doing it the dirty way
 
 The keyboard is mapped to System VIA port A (accessed through &FE41 or &FE4F for "no handshake", whatever the hell that means...). The bottom 7 bits are used to specify which key you wish to poll, and the top bit returns whether the key is pressed or not.
 

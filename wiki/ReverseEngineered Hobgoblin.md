@@ -1,5 +1,4 @@
-Hobgoblin
-=========
+# Hobgoblin
 
 The map data seems to be the same for both the Beeb and Electron. With the Electron its stored in $.HOB-4; on the BBC it's encapsulated in the $.HOB-2 file; but still loads to the same address. So I'm going to use absolute addresses as they'll apply to both types.
 
@@ -17,8 +16,7 @@ The Electron files are:
 | $.HOB-4  | Map data              |
 | $.HOB-5  | Machine Code          |
 
-Sprites
--------
+## Sprites
 
 The sprite file contains all of the game's sprites. These are stored in the following order:
 
@@ -31,8 +29,7 @@ The size of the sprite depends on the rendered version of the item. The mask is 
 
 Scenery sprites are 12 x 16 pixels.
 
-Maps
-----
+## Maps
 
 The maps themselves start at &3000. The first &B70 bytes are map scenery data; they describe the map in columns, with one byte for each 8x8 chunk; which leaves 8 bytes/column, so it looks like:
 
@@ -103,8 +100,7 @@ Note the spawn points in the scenery and bytes for monsters should match up or m
 
 For some reason &3BEF is set to &88 which doesn't make sense; this may be an error in the data.
 
-Enemy Definitions
------------------
+## Enemy Definitions
 
 Enemy definitions are stored in the middle of the code block (HOB-5 on the Electron). The offsets vary depending on the platform and are listed below:
 
@@ -123,8 +119,7 @@ The block consists of 5 bytes for each enemy, using the number TTT \* 5:
 
 So ?1?0 will point to address of the sprite definition, the next ?4 bytes are plotted in a column. They will be masked by the sprites at address ?3?2.
 
-Hobgoblin 2
-===========
+# Hobgoblin 2
 
 Hobgoblin 2 seems to use an enhanced version of the Hobgoblin engine. The offsets differ and the control blocks haven't been reverse engineered yet. The offsets below are calculated from the BBC Micro version (file HOBBY3) - though the memory address ought to be the same:
 

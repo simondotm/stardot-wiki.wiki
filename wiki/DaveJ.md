@@ -1,7 +1,6 @@
 This is DaveJ's current TODO list for RetroSoftware.
 
-Next In Line
-------------
+## Next In Line
 
 Repton The Lost Realms  
 

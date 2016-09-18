@@ -1,5 +1,4 @@
-Sparse Invaders Source - Invader\_Hiscore.txt
----------------------------------------------
+## Sparse Invaders Source - Invader\_Hiscore.txt
 
 `   ;-------------------------------------------------------------------------------`
 `   ;  Invader_Hiscore`

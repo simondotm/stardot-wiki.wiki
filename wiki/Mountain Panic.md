@@ -1,5 +1,4 @@
-Mountain Panic by Dave Footitt with artists Roger Coe and Chris Hogg
-====================================================================
+# Mountain Panic by Dave Footitt with artists Roger Coe and Chris Hogg
 
 ### Licence
 

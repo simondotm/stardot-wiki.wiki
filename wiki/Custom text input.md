@@ -1,10 +1,8 @@
-Custom Text Input
-=================
+# Custom Text Input
 
 This is a custom text input routine that I wrote since the BBC's standard INPUT command handles commas differently from what I needed.
 
-The Code
---------
+## The Code
 
 <code>`  10 REM Custom text input example`
 `  20 REM by Francis G. Loch`
@@ -67,7 +65,6 @@ The Code
 
 </code>
 
-Comment by J.G.Harston
-----------------------
+## Comment by J.G.Harston
 
 But, that does exactly the same as INPUT LINE A$.

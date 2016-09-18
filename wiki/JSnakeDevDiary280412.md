@@ -1,5 +1,4 @@
-JSnake Dev Diary 28/04/2012
----------------------------
+## JSnake Dev Diary 28/04/2012
 
 [&lt;----Back to JSnake Dev Diary Index](JSnakeDevDiary "wikilink")
 

@@ -32,6 +32,9 @@ ENABLE_RELATIVE_WIKILINKS = True
 FIX_ASSET_LINKS = True
 assets_prefix = "./images/"
 
+# enable fixing of underscores or underlines, for some reason pandoc is emitting an extra line return
+FIX_HEADERS = True
+
 #-------------------------------------------------------------------------
 
 # define the base folder where pages are stored
@@ -358,6 +361,7 @@ def dump_revision(mw_filename, md_filename, text, title):
         child = subprocess.Popen([pandoc,
                                     "-f", "mediawiki",
                                     "-t", "markdown_github-hard_line_breaks",
+                                    "--atx-headers",
                                     mw_filename],
                                     stdout=subprocess.PIPE,
                                     stderr=subprocess.PIPE,
@@ -366,6 +370,7 @@ def dump_revision(mw_filename, md_filename, text, title):
         child = subprocess.Popen([pandoc,
                                     "-f", "mediawiki",
                                     "-t", "markdown_github",
+                                    "--atx-headers",
                                     mw_filename],
                                     stdout=subprocess.PIPE,
                                     stderr=subprocess.PIPE,

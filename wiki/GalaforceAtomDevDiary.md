@@ -1,5 +1,4 @@
-Galaforce Acorn Atom Development Diary
---------------------------------------
+## Galaforce Acorn Atom Development Diary
 
 ***by Kees van Oss***
 16 August 2011

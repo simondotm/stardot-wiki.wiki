@@ -1,5 +1,4 @@
-Rocket Attack by James Watson
-=============================
+# Rocket Attack by James Watson
 
 ### Licence
 

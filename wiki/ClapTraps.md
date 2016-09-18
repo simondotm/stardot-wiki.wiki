@@ -1,5 +1,4 @@
-ClapTraps converted by Dave Jeffery
-===================================
+# ClapTraps converted by Dave Jeffery
 
 ### Licence
 

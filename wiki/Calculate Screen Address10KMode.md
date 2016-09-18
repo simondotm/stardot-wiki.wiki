@@ -1,10 +1,8 @@
-Calculate 10K Screen Address
-============================
+# Calculate 10K Screen Address
 
 Calculates the screen address location on a Mode 4 or 5 screen given X and Y coordinates.
 
-Provisos and restrictions
--------------------------
+## Provisos and restrictions
 
 -   Works for 10K Modes, i.e. Modes 4 and 5, but can be adapted for other modes
 -   X ord is in byte positions not pixels !
@@ -12,8 +10,7 @@ Provisos and restrictions
 -   No check is made to see if the coordinates are out of bounds, you should implement any such check (if required) in your calling code. Max values : X=0 to 39, Y=0 to 255
 -   Written in P65 Ophis assembler
 
-**Manual Page**
----------------
+## **Manual Page**
 
 If your not interested in how the code works, just drop it into your project and use the following information to call it.
 
@@ -43,8 +40,7 @@ Does not call any other routine.
 
 ------------------------------------------------------------------------
 
-Calculation
------------
+## Calculation
 
 See the advanced user guide for details of Mode 4 and 5 screen layouts, in either case the calculation to find the screen address for any giving coordinates is;
 
@@ -56,8 +52,7 @@ In this case ScreenStartAddress is &5800 and NumberOfBytesPerCharacterRow is 320
 
 So if you want this calculation to work for different modes you just need to know the screen start address for the mode and the number of bytes per character row.
 
-Code
-----
+## Code
 
 Note : Currently code in the Wiki does not currently render well on Internet Explorer, please use an alternative browser for viewing this page if required.
 
@@ -259,8 +254,7 @@ LookUpTable320 (download below if required)
 
 </font>
 
-Downloads
----------
+## Downloads
 
 [ Swift project](./images/CalculatingScreenStartAddress10KMode.zip "wikilink") (Just load into Swift and run)
 

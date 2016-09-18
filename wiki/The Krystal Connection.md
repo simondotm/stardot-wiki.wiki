@@ -1,5 +1,4 @@
-The Krystal Connection by Stephen Smith
-=======================================
+# The Krystal Connection by Stephen Smith
 
 ### Licence
 

@@ -1,5 +1,4 @@
-The Arcade Adventure Design Kit by Christopher Dewhurst
-=======================================================
+# The Arcade Adventure Design Kit by Christopher Dewhurst
 
 <img src="AADKcover.png" title="AADKcover.png" alt="AADKcover.png" width="375" />
 

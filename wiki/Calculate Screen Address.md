@@ -1,10 +1,8 @@
-Calculate Screen Address
-========================
+# Calculate Screen Address
 
 Calculates the screen address for 20K screens \*(i.e. Mode 0,1,2,) given X and Y coordinates.
 
-Provisos and restrictions
--------------------------
+## Provisos and restrictions
 
 -   Works for Mode 0,1 and 2
 -   X ord is in byte positions not pixels !
@@ -12,8 +10,7 @@ Provisos and restrictions
 -   No check is made to see if the coordinates are out of bounds, you should implement any such check (if required) in your calling code. Max values : X=0 to 79, Y=0 to 255
 -   Written in P65 Ophis assembler
 
-**Manual Page**
----------------
+## **Manual Page**
 
 If your not interested in how the code works, just drop it into your project and use the following information to call it.
 
@@ -43,8 +40,7 @@ Does not call any other routine.
 
 ------------------------------------------------------------------------
 
-Mode 2 Screen Layout
---------------------
+## Mode 2 Screen Layout
 
 ### Lines and character rows
 
@@ -64,8 +60,7 @@ In this case ScreenStartAddress is &3000 and NumberOfBytesPerCharacterRow is 640
 
 So if you want this calculation to work for different modes you just need to know the screen start address for the mode and the number of bytes per character row.
 
-Code
-----
+## Code
 
 Note : Currently code in the Wiki does not currently render well on Internet Explorer, please use an alternative browser for viewing this page if required.
 
@@ -248,8 +243,7 @@ LookUpTable640 (download below if required)
 
 </font>
 
-Testing
--------
+## Testing
 
 If you want to test the above code add the following code above the Screen Start address routine. It plots 2 yellow pixels (2 in each byte) going down the screen in the Y direction and then going across in the X direction. Note this routine is not optimised for the job it does, you wouldn't use this to clear a screen and you wouldn't normally count up in memory locations, you'd count down, but it's presented this way to help the reader visualise the X,Y coordinates being plotted at.
 
@@ -292,7 +286,6 @@ If you want to test the above code add the following code above the Screen Start
 
 </font>
 
-Downloads
----------
+## Downloads
 
 [ LookUpTable640](./images/Swift SpritePlotter LookUpTable640.zip "wikilink") ( 640 times look up table)

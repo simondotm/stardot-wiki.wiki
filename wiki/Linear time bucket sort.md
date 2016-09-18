@@ -1,7 +1,6 @@
 *[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Linear time bucket sort*
 
-Linear time bucket sort
-=======================
+# Linear time bucket sort
 
 I have been going through some of the old stuff on my BBC disks and found this - I used it for some demos to sort sprites to allow them to be rendered top-down to chase/run ahead of the raster.
 

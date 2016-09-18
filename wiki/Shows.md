@@ -1,26 +1,21 @@
-Retro Software at Shows / Events
-================================
+# Retro Software at Shows / Events
 
-2012
-----
+## 2012
 
 Sun 25th March 2012 [Beeb@30](http://beeb30.havnet.positive-internet.com) ,Cambridge
 [STH Forum Thread](http://www.stardot.org.uk/forums/viewtopic.php?f=25&t=4926)
 
-2011
-----
+## 2011
 
 *Sat-Sun 5-6/11/11 - **[Replay EXPO 2011](http://www.replayexpo.com/)**, Blackpool*
 [STH Forum Thread](http://www.stardot.org.uk/forums/viewtopic.php?f=25&t=4365)
 
-2010
-----
+## 2010
 
 *Sat-Sun 6-7/11/10 - **[R3PLAY](http://www.R3PLAY.info/)**, Blackpool*
 [STH Forum Thread](http://www.stardot.org.uk/forums/viewtopic.php?f=26&t=3122)
 
-2009
-----
+## 2009
 
 *Sun 15/11/09 - **[RCM Retro Computer Museum Open Day](http://www.retrocomputermuseum.co.uk/)**, Leicestershire*
 [STH Forum Thread](http://www.stairwaytohell.com/sthforums/viewtopic.php?f=25&t=2578)
@@ -45,8 +40,7 @@ Sun 25th March 2012 [Beeb@30](http://beeb30.havnet.positive-internet.com) ,Cambr
 *Sat-Sun 7-8/03/09 - **[Byte Back 2009 - UK Classic Gaming Convention](http://www.byte-back.info/)**, Stoke-on-Trent*
 [STH Forum Thread](http://www.stairwaytohell.com/sthforums/viewtopic.php?f=25&t=2026)
 
-2008
-----
+## 2008
 
 *Sat-Sun 19-20/07/08 - **[Retro Fusion 08](http://retrofusiononline.com/event08/)**, Leamington*
 [STH Forum Thread](http://www.stairwaytohell.com/sthforums/viewtopic.php?f=25&t=1944)

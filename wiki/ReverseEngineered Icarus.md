@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 Each level map is stored in a file, from "DECKB" to "DECKT" except for the first level, which is stored at the start of the "Prog2" file.
 

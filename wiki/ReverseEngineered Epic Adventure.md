@@ -1,17 +1,14 @@
-Epic Database format
-====================
+# Epic Database format
 
 This is a simple description of some reverse engineering performed on the Epic Adventures database format. It is a work in progress, so mistakes may exist.
 
 All work has so far only been performed on *Castle Frankenstein*, although patterns have been noticed in some of the other games.
 
-Files
------
+## Files
 
 All game data and code is stored in the file $.FRANK2. Once loaded, the file is relocated down to &0C00. All offsets used below are offsets from the start of the file. Unless noted otherwise, memory pointers will be to locations in the BBC memory, so will need &0C00 deducted to get the file offset.
 
-Text Encoding
--------------
+## Text Encoding
 
 Verbs, nouns and the dictionary are trivial obfuscated by a single roll left to prevent dumping the game file to give clues.
 
@@ -21,8 +18,7 @@ Colour is defined by the a byte of greater than &F8 (which returns a dictionary 
 
 **Note:** there are some grey areas around the creation of strings as some words seem to lack space around the edge of the screen. It is possible that some form of wordwrap is in place which has been discovered yet.
 
-Data Chunks
------------
+## Data Chunks
 
 The following chunks have been identified:
 

@@ -1,5 +1,4 @@
-SAGA Adventure Engine Graphical Rework by tautology
-===================================================
+# SAGA Adventure Engine Graphical Rework by tautology
 
 ### Licence
 

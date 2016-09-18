@@ -1,10 +1,8 @@
-Text Wrapping Routine
-=====================
+# Text Wrapping Routine
 
 This is a little routine that could be useful for people writing text adventures or any other program that requires text to be wrapped on the fly.
 
-The Code
---------
+## The Code
 
 <code>`  10 MODE 0`
 `  20 A$="This is a text wrapping example. Here you can see the text being dynamically wrapped to a user defined width. Pretty neat stuff isn't it?"`

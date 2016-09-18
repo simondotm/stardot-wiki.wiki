@@ -1,5 +1,4 @@
-Jeltron by Richard 'tricky' Broadhurst and Gil Jaysmith (né Johnson-Smith)
-==========================================================================
+# Jeltron by Richard 'tricky' Broadhurst and Gil Jaysmith (né Johnson-Smith)
 
 ### Licence
 

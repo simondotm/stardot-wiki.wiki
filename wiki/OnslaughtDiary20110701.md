@@ -1,5 +1,4 @@
-1st July 2011
--------------
+## 1st July 2011
 
 ![Dave Jeffery's cool title screen, and something to read while it loads...](./images/blurploader.png "fig:Dave Jeffery's cool title screen, and something to read while it loads...") I decided it was time for another diversion, and to think about the title screen and loading sequence.
 

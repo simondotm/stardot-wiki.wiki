@@ -1,5 +1,4 @@
-Setting Clearing and Copying bits of data
------------------------------------------
+## Setting Clearing and Copying bits of data
 
 `AND` `xx` will clear the bits in A that are also clear in xx, for example: <tt>
 

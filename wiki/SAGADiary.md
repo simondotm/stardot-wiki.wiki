@@ -1,15 +1,12 @@
-SAGA Rework Diary
-=================
+# SAGA Rework Diary
 
-Background
-----------
+## Background
 
 I've often wondered why the BBC never got graphical versions of the Scott Adams and Mysterious Adventures games. Yes, the BBC was short of memory and only had a limited colour palette; but it still should've been possible to supply some graphics; even mode 7 ones!
 
 So, I've decided that I'm going to add some graphics to the games on a BBC. My target platform is to fit on a BBC B with standard PAGE &1900 DFS to allow full saving.
 
-How To Start
-------------
+## How To Start
 
 There are a couple of ways this can be done:
 
@@ -22,8 +19,7 @@ The most important reason is that there doesn't seem to be just one engine, with
 
 The second is that the engines do some quite nasty stuff. The original engine (for the Golden Baton on the BBC Micro) relocates all code to &D00 - so messing up any NMIs and anything to do with discs.
 
-Step One: Compress Incoming Data
---------------------------------
+## Step One: Compress Incoming Data
 
 The Scott Adams database format (will be referred to as 'SAGA' from now on). Is well documented and publicised, since it was documented in a 1980 issue of *Byte* magazine by Scott Adams. An interpreter, ScottFree, written by Alan Cox of Adventuresoft and Linux kernel fame; is available for modern machines. The default format of the data is as an ASCII file, including comments, which makes the files vary between 12 and 32 KB (depending on the game).
 
@@ -163,50 +159,34 @@ The other advantage is that the dictionary size is less than a page, so we can u
 
 Finally we need to store the dictionary at the end of the file. As the dictionary entries are a known size, we can just place it as a stream with no separators.
 
-14/11/2010: [Coding Starts](saga20101114 "wikilink")
-----------------------------------------------------
+## 14/11/2010: [Coding Starts](saga20101114 "wikilink")
 
-15/11/2010: [More Coding](saga20101115 "wikilink")
---------------------------------------------------
+## 15/11/2010: [More Coding](saga20101115 "wikilink")
 
-16/11/2010: [Objects and Engine State](saga20101116 "wikilink")
----------------------------------------------------------------
+## 16/11/2010: [Objects and Engine State](saga20101116 "wikilink")
 
-19/11/2010: [More Compression](saga20101119 "wikilink")
--------------------------------------------------------
+## 19/11/2010: [More Compression](saga20101119 "wikilink")
 
-22/11/2010: [Parsing Input](saga20101122 "wikilink")
-----------------------------------------------------
+## 22/11/2010: [Parsing Input](saga20101122 "wikilink")
 
-26/11/2010: [Conditions](saga20101126 "wikilink")
--------------------------------------------------
+## 26/11/2010: [Conditions](saga20101126 "wikilink")
 
-01/12/2010: [Responses](saga20101201 "wikilink")
-------------------------------------------------
+## 01/12/2010: [Responses](saga20101201 "wikilink")
 
-05/12/2010: [Play through!](saga20101205 "wikilink")
-----------------------------------------------------
+## 05/12/2010: [Play through!](saga20101205 "wikilink")
 
-05/12/2010: [A Quick Mock-up](saga201012052 "wikilink")
--------------------------------------------------------
+## 05/12/2010: [A Quick Mock-up](saga201012052 "wikilink")
 
-12/12/2010: [Tidying up](saga20101212 "wikilink")
--------------------------------------------------
+## 12/12/2010: [Tidying up](saga20101212 "wikilink")
 
-17/12/2010: [More additions and code reduction](saga20101217 "wikilink")
-------------------------------------------------------------------------
+## 17/12/2010: [More additions and code reduction](saga20101217 "wikilink")
 
-22/01/2011: [Not much stuff done](saga20110122 "wikilink")
-----------------------------------------------------------
+## 22/01/2011: [Not much stuff done](saga20110122 "wikilink")
 
-13/02/2011: [Bug Fixing and Screen Layout](saga20110213 "wikilink")
--------------------------------------------------------------------
+## 13/02/2011: [Bug Fixing and Screen Layout](saga20110213 "wikilink")
 
-14/02/2011: [Lone Survivor and Beta Release](saga20110214 "wikilink")
----------------------------------------------------------------------
+## 14/02/2011: [Lone Survivor and Beta Release](saga20110214 "wikilink")
 
-15/02/2011: [Graphics Routines and a Roadmap](saga20110215 "wikilink")
-----------------------------------------------------------------------
+## 15/02/2011: [Graphics Routines and a Roadmap](saga20110215 "wikilink")
 
-20/02/2011: [A Complete Master Version](saga20110220 "wikilink")
-----------------------------------------------------------------
+## 20/02/2011: [A Complete Master Version](saga20110220 "wikilink")

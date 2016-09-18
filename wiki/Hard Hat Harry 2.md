@@ -1,5 +1,4 @@
-Hard Hat Harry 2 by Tom Walker
-==============================
+# Hard Hat Harry 2 by Tom Walker
 
 ### Licence
 

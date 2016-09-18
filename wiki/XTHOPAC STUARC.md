@@ -1,5 +1,4 @@
-XTHOPAC STUARC (working title) by Xavier Tardy
-==============================================
+# XTHOPAC STUARC (working title) by Xavier Tardy
 
 ### Licence
 

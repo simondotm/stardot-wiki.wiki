@@ -1,5 +1,4 @@
-December 2012-January 2013
---------------------------
+## December 2012-January 2013
 
 I took a two week holiday on the Yucatan peninsula in Mexico over Christmas. I’m sure you’ll agree that a sunny holiday is an ideal time to be coding! For one reason or another, I was stuck in a hotel complex for a few days, so I did a lot of coding on my laptop by the swimming pool sipping the occasional Margarita.
 

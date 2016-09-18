@@ -1,5 +1,4 @@
-Sparse Invaders Source - Invader\_Bases.txt
--------------------------------------------
+## Sparse Invaders Source - Invader\_Bases.txt
 
 `   ;-------------------------------------------------------------------------------`
 `   ;  Invader_Bases`

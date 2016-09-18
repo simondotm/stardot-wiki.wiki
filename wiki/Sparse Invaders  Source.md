@@ -1,8 +1,6 @@
-Sparse Invaders : v1.0 Source Breakdown
-=======================================
+# Sparse Invaders : v1.0 Source Breakdown
 
-Introduction
-------------
+## Introduction
 
 Having never developed for the Beeb, I thought it was about time. Within a matter of minutes I had a document containing the 6502 instruction set, SWIFT installed with P65 and I was watching the videos supplied by Steve. Thus 'Sparse Invaders' was born.
 
@@ -33,8 +31,7 @@ Final thought, when developing, as long as you understand what you need to code,
 
 **Programming on the BBC should be fun!!**
 
-Summary of the v1.0 source
---------------------------
+## Summary of the v1.0 source
 
 Sparse Invaders is not optimised. That said, I used techniques in drawing the invaders that allows the game to run very smoothly. However the source code has been left as is, to enable better understanding of what is going on.
 
@@ -44,8 +41,7 @@ Please note that this online source breakdown is useful reading, however viewing
 
 Any questions please ask away on the forum.
 
-Sparse Invaders Source Files
-----------------------------
+## Sparse Invaders Source Files
 
 ### The v1.0 Source Zip
 
@@ -291,8 +287,7 @@ GPLv3 - Please read.
 </td>
 </tr>
 </table>
-The Shell (stripped bare project for starting that new game)
-------------------------------------------------------------
+## The Shell (stripped bare project for starting that new game)
 
 UPDATE: **THE SHELL**
 

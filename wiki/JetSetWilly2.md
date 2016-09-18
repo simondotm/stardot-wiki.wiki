@@ -1,5 +1,4 @@
-Atomic Jet Set Willy 2 by Kees van Oss
-======================================
+# Atomic Jet Set Willy 2 by Kees van Oss
 
 ### Licence
 

@@ -1,5 +1,4 @@
-BBC Version
------------
+## BBC Version
 
 All game data is found in the "SURVIV2" file, starting at 0x2400. There are four levels, with the level data taking up 0x600 bytes. There is a lot of padding both before and after each level.
 

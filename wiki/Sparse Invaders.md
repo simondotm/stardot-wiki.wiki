@@ -1,5 +1,4 @@
-Sparse Invaders by Neil Beresford
-=================================
+# Sparse Invaders by Neil Beresford
 
 <img src="SparseInvaders-WIPcover.png" title="Sparse Invaders WIP cover by DaveM. Posted: Dec 04, 2008" alt="Sparse Invaders WIP cover by DaveM. Posted: Dec 04, 2008" width="375" />
 

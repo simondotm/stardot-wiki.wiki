@@ -1,5 +1,4 @@
-BeebSID by Martin Barr and Tom Walker
-=====================================
+# BeebSID by Martin Barr and Tom Walker
 
 <http://www.retrosoftware.co.uk/images/BeebSIDlogothumb.png>
 

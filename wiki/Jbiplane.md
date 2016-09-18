@@ -1,5 +1,4 @@
-jBiplane
-========
+# jBiplane
 
 -   jBiplane is a "new" homebrew interpretation of Bip, a popular two player public domain game on the Amiga in the early 90s.
 

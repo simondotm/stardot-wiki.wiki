@@ -1,5 +1,4 @@
-Sparse Invaders Source - Constants.txt
---------------------------------------
+## Sparse Invaders Source - Constants.txt
 
 `   ;-------------------------------------------------------------------------------`
 `   ;  Constants`

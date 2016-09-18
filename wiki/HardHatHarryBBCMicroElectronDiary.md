@@ -1,5 +1,4 @@
-Hard Hat Harry BBC Micro / Electron Development Diary
------------------------------------------------------
+## Hard Hat Harry BBC Micro / Electron Development Diary
 
 ***by Tom Walker***
 

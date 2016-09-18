@@ -1,5 +1,4 @@
-Examples of writing up mono-spaced and pre-formatted text on the wiki
-=====================================================================
+# Examples of writing up mono-spaced and pre-formatted text on the wiki
 
 ### Using the &lt;code&gt; tag, &nbsp; and &lt;br/&gt; tags
 

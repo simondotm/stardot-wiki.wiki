@@ -1,5 +1,4 @@
-How To: Create A BeebEm Video Review
-====================================
+# How To: Create A BeebEm Video Review
 
 After the success of Lion's [Random Game Reviews](http://www.stairwaytohell.com/sthforums/viewtopic.php?f=1&t=2589) on the Stairway To Hell forums, I thought it might be useful to create a quick step-by-step guide on how to put together your own video review, with freely available, cross-platform, open source software. If you'd like to use this to create some video reviews of Retro Software demos or releases, please link us to them in the forums!
 

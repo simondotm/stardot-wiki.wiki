@@ -1,5 +1,4 @@
-Cyroid-X by Paras Sidapara
-==========================
+# Cyroid-X by Paras Sidapara
 
 ### Licence
 

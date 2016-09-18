@@ -1,17 +1,14 @@
-BeebSpriter
-===========
+# BeebSpriter
 
 ![](./images/BeebSpriterScreen.jpg "BeebSpriterScreen.jpg")
 
-Introduction
-------------
+## Introduction
 
 While working on [Onslaught](OnslaughtDiary "wikilink"), I realised that I no longer had a good way of designing all my in-game graphics. Back in the day, when coding was painstakingly done on a real Beeb, I used to use the Acornsoft Sprite Rom to design my graphics, with a Basic program to convert them into binary form and test their animations.
 
 Well, that's all a bit 'last century', and hence BeebSpriter was born: a super-duper 21st century way of designing sets of BBC graphics for any screen mode, with a bunch of useful facilities to help make life easier. Read on if you're interested...
 
-How does BeebSpriter work?
---------------------------
+## How does BeebSpriter work?
 
 The best start is probably just to download the pre-release version (below) and fire it up!
 
@@ -19,8 +16,7 @@ BeebSpriter works with 'sprite sheets' - a collection of sprites which are all d
 
 BeebSpriter saves/loads sprite sheets in its own human-readable XML format. When you're ready to try out your graphics on the Beeb, you must *export* them - a one-way process which generates a binary file designed to be loaded directly on a Beeb (or included in an executable). All sprites in a sprite sheet are exported with the same settings, hence the need to put different kinds of sprites into their own sprite sheets. To go back to the above example, one obvious difference between the two sprite sheets would be that the scenery tiles should be exported without masks, and the monster sprites *with* masks. More about exporting later.
 
-Tutorial
---------
+## Tutorial
 
 ![](./images/NewSprite.png "fig:NewSprite.png") Let's create a new sprite sheet. Go to File -&gt; New -&gt; and specify which screen mode you'd like to use for your sprite sheet. All being well, you now have a blank sprite sheet ready to use. Right click anywhere in the empty area, and you'll be able to create a 'New sprite'.
 
@@ -36,15 +32,13 @@ Now try adding another sprite. Either do this by right-clicking on a blank area 
 
 The background colour of the sprite sheet can be set from the 'View' menu. This is handy for simulating the appearance of the sprite in a Beeb environment. Probably a lot of the time you'll want to set it to black. In the case of Onslaught, blue is the usual background colour.
 
-Animation preview
------------------
+## Animation preview
 
 BeebSpriter has a basic facility for previewing animations. Go to the Tools menu to open the animation preview window. Then right-click on sprites you wish to add to the animation sequence, and select 'Add to animation preview'. It's possible to change the type of animation (cyclic, yo-yo or one shot), the speed, and the order of the frames. I intend to also put in the ability to advance the sprite by a byte position at any point you wish inside the animation sequence (but I haven't done it yet).
 
 One useful feature of the animation preview is that sprites in the animation sequence can be edited while the animation is playing, which gives you immediate feedback as to whether the animation looks OK.
 
-Exporting
----------
+## Exporting
 
 ![](./images/ExportOptions.png "fig:ExportOptions.png") Here's a quick explanation of the currently available export options.
 
@@ -86,8 +80,7 @@ For P65, it's: <tt>
 
 Note that you have to even specify here what prefix should be used for a hex literal.
 
-Download
---------
+## Download
 
 This is the latest version (pre-release), and is reasonably untested! You can start a discussion on any issues encountered, here in the [BeebSpriter forum](http://www.retrosoftware.co.uk/forum/viewforum.php?f=64).
 

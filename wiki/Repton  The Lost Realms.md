@@ -1,5 +1,4 @@
-Repton: The Lost Realms by Paras Sidapara and Tom Walker
-========================================================
+# Repton: The Lost Realms by Paras Sidapara and Tom Walker
 
 ### Licence
 

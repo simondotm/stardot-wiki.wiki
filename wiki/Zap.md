@@ -1,5 +1,4 @@
-Zap by Jamie Woodhouse
-======================
+# Zap by Jamie Woodhouse
 
 ### Licence
 

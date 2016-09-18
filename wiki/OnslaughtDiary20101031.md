@@ -1,5 +1,4 @@
-31st October 2010
------------------
+## 31st October 2010
 
 Tricky, tricky Hallowe'en. Later I'm going to play piano dressed as a zombie, but until then - *Onslaught*!
 

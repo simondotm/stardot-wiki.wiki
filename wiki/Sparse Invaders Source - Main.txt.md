@@ -1,5 +1,4 @@
-Sparse Invaders Main.txt
-========================
+# Sparse Invaders Main.txt
 
 This is the main entry point for Invaders. At the top of this file, please note the **.merge** commands to load in the other source. Please refer to SWIFT help, however this is a very good feature, allowing moduled code development and when calling functions you will note the prefix (file name) before the function name. Allow flexable function names and is more readable.
 

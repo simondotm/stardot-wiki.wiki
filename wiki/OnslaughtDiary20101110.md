@@ -1,5 +1,4 @@
-10th November 2010
-------------------
+## 10th November 2010
 
 ![Aaargh! Sprites! Thousands of 'em!](./images/Spritetest.png "fig:Aaargh! Sprites! Thousands of 'em!") Today I revamped the high-level routine responsible for plotting moving sprites (the main character and any monsters). I already had the core of the sprite routine done (the one I mentioned in an earlier entry which lives in the zero page, and uses a table to treat colour 0 as a transparent colour), but there was no high-level code responsible for clipping slightly offscreen sprites and rejecting totally offscreen ones.
 

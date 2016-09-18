@@ -1,5 +1,4 @@
-Atomic Joe Blade by Kees van Oss
-================================
+# Atomic Joe Blade by Kees van Oss
 
 ### Licence
 

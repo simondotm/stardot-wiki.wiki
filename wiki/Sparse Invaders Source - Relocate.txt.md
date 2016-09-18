@@ -1,5 +1,4 @@
-Sparse Invaders Source - Relocate.txt
--------------------------------------
+## Sparse Invaders Source - Relocate.txt
 
 `   ;-------------------------------------------------------------------------------`
 `   ;  Relocate`

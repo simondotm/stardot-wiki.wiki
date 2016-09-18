@@ -1,5 +1,4 @@
-Image2BBC (previously BBC Micro Image Converter)
-================================================
+# Image2BBC (previously BBC Micro Image Converter)
 
 ### Licence
 

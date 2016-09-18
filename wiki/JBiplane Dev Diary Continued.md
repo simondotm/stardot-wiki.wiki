@@ -2,11 +2,9 @@
 
 ![](./images/Jbipwipscreenshot180.png "Jbipwipscreenshot180.png")
 
-JBiplane Development Diary continued
-====================================
+# JBiplane Development Diary continued
 
-January 2014
-------------
+## January 2014
 
 So armed with this info, throughout Christmas and January, I created a sprite movement routine which did the following:
 
@@ -14,13 +12,11 @@ So armed with this info, throughout Christmas and January, I created a sprite mo
 
 I updated sprite plotting routine which plotted in column major order. This routine doesn’t need to calculate an X / Y co-ordinate for any (or ALL like earlier in diary) pixels. This means many fewer clock cycles used per sprite plot, which in turn helps avoid sprite tear. Now that my plotting was quicker, I was able to plot a sprite (almost) between screen refreshes and thus no tear.
 
-March-May 2014
---------------
+## March-May 2014
 
 Real Life got in the way for a while. In a bid to make some time, I took to writing code on my train commute (if I was awake!) Over this time, I worked on rotating the sprite – so more work on the movement and plot routines.. and also a keyboard routine. All very fiddly. It took a long time to debug. As per start of the diary, much of this can be blamed on my wrangling with screen address layout of the Beeb (plus my coding ability or lack thereof). There were many instances of loops exiting after one too many or too few iterations.. ie 7 instead of 8 etc. All ironed out eventually. In April, I got to meet Tricky at Wakefield.. he showed me how his routines in Carnivale <link> worked. Some of it went over my head.. but I would recall conversations about interrupts later in the year.
 
-July-October 2014
------------------
+## July-October 2014
 
 #### More sprite work
 
@@ -34,7 +30,6 @@ After some initial hints from Tricky on the forums, I spent some time wrangling 
 
 I went along to a Stardot Halifax meet up in August where I got to meet a lot of clever people working on their hardware projects. Kees, RetroSoftware’s renowned Atom game extraordinaire was in attendance. He took me through his ingenious code for his Atomic Flappy birds game and was very encouraging when I showed him my efforts. I didn’t get much coding done – I was having too much fun finding out what everyone else was up to! But it gave me a bit of a boost to carry on with the game. In September I went to the London RISC OS show, where Tricky was demo-ing his trio of excellent conversions – Carnivale, Phoenix and AstroBlaster. I ran my game code on a real Beeb and discovered it didn’t run properly. It seemed that I wasn’t handling interrupts properly, which B-EM forgave, unlike the real thing.
 
-November-December 2014
-----------------------
+## November-December 2014
 
 Eventually I managed to handle interrupts properly. This involved disabling all unwanted interrupts and correctly handling those I wanted – namely vsync and Timer 1. This bought me more time between screen refreshes – and didn’t freeze the game when a key was pressed on a real Beeb .

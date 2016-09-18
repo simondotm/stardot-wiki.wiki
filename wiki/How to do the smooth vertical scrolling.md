@@ -1,14 +1,12 @@
 *[Sample Code Library](SampleCodeLibrary "wikilink") &gt; Line by line vertical scrolling on the Beeb*
 
-Line by line vertical scrolling on the Beeb
-===========================================
+# Line by line vertical scrolling on the Beeb
 
 I thought I'd write up a little bit about the technique I use to get the line-by-line vertical scrolling out of the Beeb, drawing from articles I'd previously written to the Beeb mailing list. Hopefully, it will be useful to anyone else wanting similar features in their games.
 
 There are two aspects to this technique: so-called "vertical rupture" and manipulating the "total vertical adjust" register to actually move the screen by scanline amounts. I'll cover them one at a time.
 
-Vertical rupture
-----------------
+## Vertical rupture
 
 "Vertical rupture" is the name someone in the Amstrad CPC scene coined for the technique whereby one TV frame contains more than 1 CRTC cycle, allowing us to "split" the screen into separate blocks. Each block can have its start address set independently of the others, meaning that, if we wish, we can hardware scroll parts of the screen whilst leaving other parts stationary.
 
@@ -102,8 +100,7 @@ The trick now is to restore normal conditions again. We have 23 more rows left i
 
 And that's pretty much it! The VSync generated then takes us back to the beginning of this loop, upon which we do the same thing all over again.
 
-Using vertical rupture to produce smooth scrolling
---------------------------------------------------
+## Using vertical rupture to produce smooth scrolling
 
 The crux of the idea is that we can use CRTC R5 to introduce additional lines into the PAL frame. The extra R5 lines are added at the end of the CRTC update, after VSync has occurred, which will normally be when the TV is rasterising the top border. Hence we can use R5 to add extra scanlines to the top border, which will essentially move the 'proper' screen down by scanline amounts.
 

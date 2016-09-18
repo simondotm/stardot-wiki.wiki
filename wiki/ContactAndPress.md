@@ -1,5 +1,4 @@
-Contact
-=======
+# Contact
 
 For most purposes, to get involved simply sign up to the [Forum](http://www.retrosoftware.co.uk/forum/) and post in the [Volunteer Team](http://www.retrosoftware.co.uk/forum/viewforum.php?f=23) or the [Feedback and Site Specific Chat](http://www.retrosoftware.co.uk/forum/viewforum.php?f=3) forums.
 
@@ -7,8 +6,7 @@ If our releases are not currently available by eBay UK and you wish to order one
 
 Alternatively, if you'd like to talk to a member of the team off-line about a matter other than sales or support, please email us at <contact@retrosoftware.co.uk>.
 
-Press
-=====
+# Press
 
 <img src="Micromartrs1052.png" title="fig:Micro Mart Issue 1052: 23 - 29 April 2009 Retro Mart column: Retro Software special #1" alt="Micro Mart Issue 1052: 23 - 29 April 2009 Retro Mart column: Retro Software special #1" width="800" height="304" />
 

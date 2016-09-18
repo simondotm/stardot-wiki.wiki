@@ -1,5 +1,4 @@
-Repton by Tim Tyler & Kees van Oss
-==================================
+# Repton by Tim Tyler & Kees van Oss
 
 ### Licence
 

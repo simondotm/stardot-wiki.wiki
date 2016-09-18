@@ -1,5 +1,4 @@
-Denormalising a number
-----------------------
+## Denormalising a number
 
 BBC BASIC stores reals (non-integers) in five-byte floating point format. The following code will convert a real to it's integer version, a process known as denormalisation.
 
@@ -41,8 +40,7 @@ BBC BASIC stores reals (non-integers) in five-byte floating point format. The fo
 
 </tt>
 
-Explanation
------------
+## Explanation
 
 BBC BASIC stores real (non-integer) numbers in five bytes in a format known as "five-byte floating point". This splits the number into two components - a one-byte exponent and a four-byte mantissa.
 

@@ -1,5 +1,4 @@
-17th November 2010
-------------------
+## 17th November 2010
 
 It's been quite a busy weekend - but unfortunately, not with Onslaught. But still, I've managed to get a little bit done. Mostly I've been bringing over all the map code from the old codebase - that is, the code which builds levels from their definitions, renders the map in the playing window, and deals with reading whether a particular (x,y) coordinate of the map is solid, or whether it contains something deadly or collectable.
 

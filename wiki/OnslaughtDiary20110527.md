@@ -1,5 +1,4 @@
-27th May 2011
--------------
+## 27th May 2011
 
 ![The title page with obligatory fireworks effects (they look better when they're moving, honest guv)](./images/blurptitlepage.png "fig:The title page with obligatory fireworks effects (they look better when they're moving, honest guv)") ![More recent in-game shot...](blurp ingame.png "fig:More recent in-game shot...") They say "less is more", which is my lame excuse for not having updated this blog since last December. Unfortunately, I haven't had any time to work on Blurp recently... until now! So this is just a quick update with some more up-to-date screenshots, without giving too much away!
 

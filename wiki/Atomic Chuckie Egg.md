@@ -1,5 +1,4 @@
-Atomic Chuckie Egg by Kees van Oss
-==================================
+# Atomic Chuckie Egg by Kees van Oss
 
 ### Licence
 

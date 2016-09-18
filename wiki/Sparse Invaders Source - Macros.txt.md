@@ -1,5 +1,4 @@
-Sparse Invaders Source - Macros.txt
------------------------------------
+## Sparse Invaders Source - Macros.txt
 
 `   ;-------------------------------------------------------------------------------`
 `   ;  Macros ...`

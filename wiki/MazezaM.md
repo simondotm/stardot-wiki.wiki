@@ -1,5 +1,4 @@
-MazezaM by Kian Vincent
-=======================
+# MazezaM by Kian Vincent
 
 ### Licence
 

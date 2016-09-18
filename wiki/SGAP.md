@@ -1,5 +1,4 @@
-System-Generated Adventures and Ports by Andy Ford
-==================================================
+# System-Generated Adventures and Ports by Andy Ford
 
 ### Licence
 

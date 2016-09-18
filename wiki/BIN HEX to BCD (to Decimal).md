@@ -1,5 +1,4 @@
-BIN/HEX to BCD (to Decimal)
-===========================
+# BIN/HEX to BCD (to Decimal)
 
 Fast conversion of 16 bit numbers to BCD Binary Coded Decimal, that is 42 = &2A or 42 = &42 in BCD
 

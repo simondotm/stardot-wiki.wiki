@@ -1,12 +1,10 @@
-BASIC Tokeniser/Detokeniser
-===========================
+# BASIC Tokeniser/Detokeniser
 
 Some C++ (but trivial to convert into C) routines that convert to/from a memory dump of any Acorn machine running the BASIC II ROM and an ASCII file of the BASIC program. Originally taken from my ElectrEm emulator.
 
 Routines of interest are *bool ImportBASIC(char \*Filename, Uint8 \*Mem)* and *bool ExportBASIC(char \*Filename, Uint8 \*Memory)*. *SetupBASICTables()* must be called once before either routine is used.
 
-The Code
---------
+## The Code
 
     /*
 

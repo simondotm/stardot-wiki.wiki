@@ -1,5 +1,4 @@
-Jungle Journey Electron Development Diary
------------------------------------------
+## Jungle Journey Electron Development Diary
 
 ***by David Boddie***
 

@@ -1,5 +1,4 @@
-4th June 2011
--------------
+## 4th June 2011
 
 One part of the development process I've not yet gone into much is the tools I wrote to help with the creation of assets. A little while ago, I talked about the [Onslaught Monster Designer](OnslaughtDiary20101203 "wikilink"), which ended up evolving into [BeebSpriter](BeebSpriter "wikilink") - a nice generic sprite editor which I use for creating all the graphics in the game - monsters, scenery, and even incidental graphics like the time bar.
 

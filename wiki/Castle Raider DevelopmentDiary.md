@@ -1,5 +1,4 @@
-Castle Raider Development Diary
--------------------------------
+## Castle Raider Development Diary
 
 ### Part 1
 

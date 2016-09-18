@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 In the "CODE" file, some sprite data is found at 0x1d40.
 
@@ -82,7 +81,6 @@ The game runs in mode 2. Sprite data for level 3 starts at 0x0000 and continues 
 
 Note that tile 3 (ground) is used to generate soldiers and must be placed at the bottom-right of each screen if soldiers are to be generated.
 
-Code
-----
+## Code
 
 A map editor for the game is available from the [SharkMaps repository at Bitbucket](https://bitbucket.org/dboddie/sharkmap/overview). Ready to use tape and disk images can be found in [this Shark maps thread](http://stardot.org.uk/forums/viewtopic.php?f=1&t=3692) in the stardot forums.

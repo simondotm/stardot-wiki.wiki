@@ -1,5 +1,4 @@
-30th October 2010
------------------
+## 30th October 2010
 
 Woke up with a Beeb buzz! It's pouring with rain outside, grey and gloomy, and I've just seen [JoolsH's excellent-looking Muscle March conversion for the Beeb](http://www.retrosoftware.co.uk/forum/viewtopic.php?p=4417#p4417). This, along with [MartinB's Clowns game](http://www.retrosoftware.co.uk/forum/viewtopic.php?p=4055#p4055), make me want to do something fun for the Beeb. Hmmm, I wonder...?
 

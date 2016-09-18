@@ -1,5 +1,4 @@
-Carnivale by Richard Broadhurst
-===============================
+# Carnivale by Richard Broadhurst
 
 ### Licence
 

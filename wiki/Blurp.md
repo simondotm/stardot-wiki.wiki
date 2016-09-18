@@ -1,13 +1,10 @@
-Blurp
-=====
+# Blurp
 
-Licence
--------
+## Licence
 
 Non-Profit Commercial
 
-Background
-----------
+## Background
 
 ![*Onslaught* on the BBC Micro](./images/Onslaught-scr.gif "fig:Onslaught on the BBC Micro") ![*Teddy Boy* on the Sega Master System](teddy boy2.gif "fig:Teddy Boy on the Sega Master System") ![*Blurp* on the Archimedes [(disc image here)](Blurp.zip "wikilink")](BlurpArchie.jpg "fig:Blurp on the Archimedes (disc image here)") [Onslaught](http://www.stairwaytohell.com/lostandfound/indexb.html) is a game I started to write with my friend, Matt Godbolt, many years ago. We'd seen a game called *Teddy Boy* ([YouTube link](http://www.youtube.com/watch?v=pTnZSRPi10I)) on the Sega Master System and loved it - very simple, but incredibly addictive. We decided to see if the Beeb was up to capturing the same addictive gameplay, and *Onslaught* was the result.
 
@@ -15,8 +12,7 @@ Back then, the Beeb games scene was waning - we'd sent an early version to Super
 
 We couldn't let it disappear into the aether, unseen and forgotten. So we approached Acorn User magazine, who seemed really excited about publishing a series of articles following its progress, alongside type-in listings each month showing the evolution of the game as we developed it. It was a nice idea, but unfortunately too much work for us, because of course the game was developed so chaotically, with messy and sometimes hacked-together code, that we needed days to tidy it up and impose some kind of fake narrative and order upon it. The following month, Acorn User dropped all support for the 8-bit machines too, and so too Onslaught was dropped, until about 5 years ago when I sent a copy to the Stairway to Hell archive...
 
-Resurrection
-------------
+## Resurrection
 
 I'd been working on a little BBC game called *Blurp* for years, an attempt to capture the same spirit of gameplay as Onslaught, but using newly-found BBC Micro techniques to create very smooth scrolling - see *[Rich Tech 2](./images/Rich Tech 2 "wikilink")*. It was in fact a conversion of [something we'd written](http://web.archive.org/web/20030409083034/http://www.willothewisp.demon.co.uk/blurp.html) on the Archimedes of the same name, which was itself supposed to be an improved version of Onslaught. Recently (March 2012) I decided to attempt to resurrect a disc image of Archimedes Blurp, the results of which can be found [here](Blurp.zip "wikilink").
 
@@ -26,8 +22,7 @@ At the moment, there are quite a few people developing fun little games for the 
 
 And so, this diary was born...
 
-Diary
------
+## Diary
 
 MediaWiki was begging me to split this page up into bits, so now we have a page for each entry...
 

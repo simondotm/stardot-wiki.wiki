@@ -1,8 +1,6 @@
-Videolympics / Homebrew Gaming Weekend (4-5 August 2012)
-========================================================
+# Videolympics / Homebrew Gaming Weekend (4-5 August 2012)
 
-Pictures David:
----------------
+## Pictures David:
 
 |                                            |                                            |                                                                    |     |
 |--------------------------------------------|--------------------------------------------|--------------------------------------------------------------------|-----|
@@ -10,8 +8,7 @@ Pictures David:
 
 {| |- |![](./images/Electron-and-BBC-dscf3473-half.jpg "fig:Electron-and-BBC-dscf3473-half.jpg") |![](ZX81-dscf3471-half.jpg "fig:ZX81-dscf3471-half.jpg") |![](Manchester-town-hall-dscf3480-half.jpg "fig:Manchester-town-hall-dscf3480-half.jpg") | |}
 
-Atom Kees van Oss:
-------------------
+## Atom Kees van Oss:
 
 I want to give a short explanation of the hard-/software I demonstrated at the Videolympics.
 

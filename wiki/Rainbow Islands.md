@@ -1,13 +1,10 @@
-Rainbow Islands by Steve O'Leary
-================================
+# Rainbow Islands by Steve O'Leary
 
-Introduction
-------------
+## Introduction
 
 This is a conversion of the popular game from the late eighties.
 
-Technical Details
------------------
+## Technical Details
 
 -   Mode : Mode 2
 -   Screen Area : 160 x ??? (To be decided depending on memory needs)
@@ -15,8 +12,7 @@ Technical Details
 -   Background Music and in game effects
 -   Vertical hardware scrolling
 
-Diary
------
+## Diary
 
 ### 14/02/08
 

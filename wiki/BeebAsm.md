@@ -1,13 +1,10 @@
-BeebAsm
-=======
+# BeebAsm
 
-Licence
--------
+## Licence
 
 This software is licensed under the [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License) and can be used for commercial or non-commercial purposes.
 
-Downloads
----------
+## Downloads
 
 Never mind all the waffle! Where can I download this thing?!
 
@@ -81,8 +78,7 @@ Previous versions are available here, should you wish to try them for some reaso
 
 ![](./images/Beebasm.png "Beebasm.png")
 
-About BeebAsm
--------------
+## About BeebAsm
 
 BeebAsm is a 6502 assembler designed specially for developing assembler programs for the BBC Micro. It uses syntax reminiscent of BBC BASIC's built-in assembler, and is able to output its object code directly into emulator-ready DFS disc images.
 
@@ -90,15 +86,13 @@ Many of the luxuries which come from assembling within the BBC BASIC environment
 
 BeebAsm is distributed with source code, and should be easily portable to any platform you wish.
 
-BeebAsm 'philosophy'
---------------------
+## BeebAsm 'philosophy'
 
 BeebAsm is not like most modern assemblers, in that it doesn't just accept a source file, and output the corresponding object code file - after all, what use is a raw 6502 executable file on a PC, outside of an emulated BBC Micro environment?
 
 Although BeebAsm *is* able to do this, this isn't the way it was intended to be used. Instead, BeebAsm can be pointed at a BBC Micro DFS disc image (.ssd or .dsd file), and can save blocks of assembled object code directly onto the 'disc', as many or as few as you wish. It is up to the source code to specify which blocks of assembled code to save, and with which name, just as if you were assembling from within BBC BASIC itself.
 
-Features
---------
+## Features
 
 -   Uses standard 6502 syntax
 -   Supports 65C02 instruction set
@@ -120,8 +114,7 @@ Features
 -   MAPCHAR command to allow strings to be assembled using non-ASCII codes (this is maybe more useful than it sounds; there's an example in the documentation).
 -   Warns if there is no SAVE command in the source code.
 
-Example
--------
+## Example
 
 Rather than trying to explain anything about BeebAsm now, let's leap straight into an example, as it can probably illustrate more about how BeebAsm should be used than a thousand lines of text.
 
@@ -173,8 +166,7 @@ Note how the syntax in the source file is very much like BBC BASIC, with a few s
 
 Note also that the source code tells the assembler what should be saved - in this example, all of the assembled code (from .start to .end), with the filename 'MyCode'. This might at first seem strange, but it's actually very simple and powerful: you have absolute control over what gets saved. If we wished, we could assemble more code elsewhere and save it as a separate file, whilst all the defined labels remained visible to both chunks of code.
 
-Command line options
---------------------
+## Command line options
 
 At its very most basic, you need know only one command line option:
 
@@ -210,8 +202,7 @@ Verbose output. Assembled code will be output to the screen.
 
 Dumps all global symbols in Swift-compatible format after assembly. This is used internally by Swift, and is just documented for completeness.
 
-Source file syntax
-------------------
+## Source file syntax
 
 Assembler instructions are written with the standard 6502 syntax, using either upper- or lower-case.
 
@@ -348,8 +339,7 @@ Variables can be defined at any point using the BASIC syntax, i.e. addr = &70.
 
 Note that it is not possible to reassign variables once defined. However FOR...NEXT blocks have their own scope (more on this later).
 
-Assembler directives
---------------------
+## Assembler directives
 
 These are keywords which control the assembly of the source file.
 
@@ -647,8 +637,7 @@ Macros can also be called from other macros, as demonstrated by this somewhat co
 
 Care should be taken with macros, as the details of the assembled code are hidden. In the above ADDI16 example, the C flag is not set consistently, depending on the inputs to the macro (e.g. it remains unchanged if val=0 or 1, and will not be correct if val&lt;256).
 
-Tips and tricks
----------------
+## Tips and tricks
 
 BeebAsm's approach of treating memory as a canvas which can be written to, saved, and rewritten if desired makes it very easy to create certain types of applications.
 
@@ -710,8 +699,7 @@ For tidiness, you could move the source code for each block of code into a diffe
 
 ![](./images/Beebasm demoscreen.png "Beebasm_demoscreen.png")
 
-Demo
-----
+## Demo
 
 There's a little assembler demo included called "demo.asm".
 
@@ -729,8 +717,7 @@ As well as demonstrating some of the features of BeebAsm (including building loo
 
 There is also a demo called "relocdemo.asm", which shows how the 'reload address' feature of SAVE can be used to write self-relocating code. This is based on the above demo, but it runs at a low address (&300).
 
-Version history
----------------
+## Version history
 
 <table>
 <tbody>
@@ -824,8 +811,7 @@ Now distinguishes internally between labels and other symbols.</p></td>
 </tbody>
 </table>
 
-Reporting bugs
---------------
+## Reporting bugs
 
 There are bound to be loads. I wrote it quickly! Please help me zap all the problems by reporting any bugs to me, Rich Talbot-Watkins, [here](http://www.retrosoftware.co.uk/forum/viewforum.php?f=17) or via [email](http://www.retrosoftware.co.uk/forum/memberlist.php?mode=viewprofile&u=57).
 

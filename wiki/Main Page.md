@@ -1,7 +1,6 @@
 <big>**Welcome to RetroSoftware.co.uk**</big>
 
-Retro Software, the Homebrew Development Hub
---------------------------------------------
+## Retro Software, the Homebrew Development Hub
 
 ===
 

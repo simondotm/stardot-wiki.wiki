@@ -1,5 +1,4 @@
-8th November 2010
------------------
+## 8th November 2010
 
 Hello once again! Well, on the 2nd November, I thought I'd wrapped up the sound code. Truth is - it didn't really work very well. I decided to restructure it as it wasn't really as efficient as it could be. Remember all that stuff I said in the last entry about creating high-level code structure out of 6502 assembler? *Forget it.* It turns out it was far better to dispense with all the stuff which looked good on paper, and just go for a quick and dirty approach. Also, it turns out that at the same time, I inadvertantly added some structure by separating the low-level sound handler from the routine which updates the tune.
 

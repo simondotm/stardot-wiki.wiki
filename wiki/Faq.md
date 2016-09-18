@@ -1,5 +1,4 @@
-Retro Software Frequently Asked Questions (FAQ)
-===============================================
+# Retro Software Frequently Asked Questions (FAQ)
 
 ### One question. The platform is 30 years old. Why?!
 

@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 Repton levels are maps of 32 row by 32 columns.
 

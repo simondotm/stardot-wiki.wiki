@@ -1,5 +1,4 @@
-Electron Version
-----------------
+## Electron Version
 
 Level data is found in the "BONE\_2" file at around 0x2500 by examining the comparable data in four additional files containing maps: "SCREEN 1", "SCREEN 2", "SCREEN 3" and "SCREEN 4".
 

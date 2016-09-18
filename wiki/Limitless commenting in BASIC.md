@@ -1,5 +1,4 @@
-Limitless commenting in BASIC
-=============================
+# Limitless commenting in BASIC
 
 Recently picking up some work I did on a sequel to *[Dominion](RetroReleases#Dominion_by_Andrew_Weston "wikilink")* a few years ago now I realised that it'd be necessary to comment it as I refamiliarised with the structure let alone get used to programming again not being a programmer by trade.
 

@@ -1,5 +1,4 @@
-Sparse Invaders Source - Screen.txt
-===================================
+# Sparse Invaders Source - Screen.txt
 
 Screen Functionality. This includes displaying on screen messages, score and clearing the screen. This file also contains support functionality for handling the score etc.
 

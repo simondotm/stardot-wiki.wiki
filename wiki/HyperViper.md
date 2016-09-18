@@ -1,5 +1,4 @@
-Hyper Viper by Kenton Price
-===========================
+# Hyper Viper by Kenton Price
 
 <img src="HyperViper_cassette_inlay.png" title="Hyper Viper cover by DaveM. Posted: Wed Jan 12, 2011 3:41 pm" alt="Hyper Viper cover by DaveM. Posted: Wed Jan 12, 2011 3:41 pm" width="375" />
 

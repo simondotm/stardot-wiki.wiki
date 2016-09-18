@@ -1,5 +1,4 @@
-Hard Hat Harry
-==============
+# Hard Hat Harry
 
 ### Licence
 

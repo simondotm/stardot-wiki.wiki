@@ -1,5 +1,4 @@
-Bomber Blaster
-==============
+# Bomber Blaster
 
 ### Licence
 

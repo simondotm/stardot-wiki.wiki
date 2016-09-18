@@ -1,5 +1,4 @@
-Random number generator (very fast - very basic)
-================================================
+# Random number generator (very fast - very basic)
 
 I saw a nice 6502 random number generator this morning, but at thousands of cycles per call, I thought a faster one might be useful here.
 

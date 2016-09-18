@@ -1,5 +1,4 @@
-29th November 2010
-------------------
+## 29th November 2010
 
 Just a quick update before I go to bed!
 

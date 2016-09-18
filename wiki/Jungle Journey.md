@@ -1,5 +1,4 @@
-Jungle Journey by David Boddie
-==============================
+# Jungle Journey by David Boddie
 
 |                                                          |
 |----------------------------------------------------------|

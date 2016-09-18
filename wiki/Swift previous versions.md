@@ -1,5 +1,4 @@
-SWIFT Previous Versions
-=======================
+# SWIFT Previous Versions
 
 ***A BBC Micro Integrated Development Environment, for Windows***
 
@@ -7,8 +6,7 @@ SWIFT Previous Versions
 
 [<http://www.retrosoftware.co.uk/swift>](http://www.retrosoftware.co.uk/swift)
 
-Historical Versions
--------------------
+## Historical Versions
 
 ### Download
 

@@ -1,5 +1,4 @@
-Sparse Invaders Source - Invaders\_Baddies.txt
-----------------------------------------------
+## Sparse Invaders Source - Invaders\_Baddies.txt
 
 `   ;-------------------------------------------------------------------------------    ;`
 `   ;  Written by Neil Beresford.`

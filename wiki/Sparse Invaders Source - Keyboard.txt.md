@@ -1,5 +1,4 @@
-Sparse Invaders Source - Keyboard.txt
-=====================================
+# Sparse Invaders Source - Keyboard.txt
 
 Keyboard handling is shown here, the keycodes are to be found in the constants.txt file.
 

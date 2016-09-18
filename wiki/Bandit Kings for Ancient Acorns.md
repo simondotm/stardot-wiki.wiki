@@ -1,5 +1,4 @@
-Bandit Kings for Ancient Acorns by Patrick Schoenmakers
-=======================================================
+# Bandit Kings for Ancient Acorns by Patrick Schoenmakers
 
 ### Licence
 
