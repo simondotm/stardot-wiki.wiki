@@ -289,6 +289,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 ##### Screenshots
 
 
+![](./images/AtomicElite1.png)
 
 <table>
 
@@ -505,7 +506,8 @@ but missile impact imminent</strong><br />
 
 <tr class="even">
 
-<td><p>![](./images/AtomicElite28.png)
+<td><p>
+![](./images/AtomicElite28.png)
 
 <strong><em>Atomic Elite</em> game over</strong><br />
 
