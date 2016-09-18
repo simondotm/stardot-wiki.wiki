@@ -31,23 +31,23 @@ Written using *[The Quill](wikipedia:The_Quill "wikilink")* Adventure Writing Sy
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="TCCOTMVloadingscreen.png" title="fig:The Curious Case Of The Missing Victorian loading screen, Posted: 12:32, 22 Nov 2013" alt="The Curious Case Of The Missing Victorian loading screen, Posted: 12:32, 22 Nov 2013" width="384" /><br />
+<td><p>![](./images/TCCOTMVloadingscreen.png)
 <strong><em>The Curious Case Of The Missing Victorian</em> loading screen</strong><br />
 <em>Posted: 12:32, 22 Nov 2013</em></p></td>
-<td><p><img src="title_TCCOTMV.png" title="fig:The Curious Case Of The Missing Victorian title screen, Posted: 12:32, 22 Nov 2013" alt="The Curious Case Of The Missing Victorian title screen, Posted: 12:32, 22 Nov 2013" width="384" /><br />
+<td><p>![](./images/title TCCOTMV.png)
 <strong><em>The Curious Case Of The Missing Victorian</em> title screen</strong><br />
 <em>Posted: 15:40, 15 Mar 2014</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="inst1_tccotmv.png" title="fig:The Curious Case Of The Missing Victorian instructions #1, Posted: 12:33, 22 Nov 2013" alt="The Curious Case Of The Missing Victorian instructions #1, Posted: 12:33, 22 Nov 2013" width="384" /><br />
+<td><p>![](./images/inst1 tccotmv.png)
 <strong><em>The Curious Case Of The Missing Victorian</em> instructions #1</strong><br />
 <em>Posted: 15:42, 15 Mar 2014</em></p></td>
-<td><p><img src="inst2_tccotmv.png" title="fig:The Curious Case Of The Missing Victorian instructions #2, Posted: 12:34, 22 Nov 2013" alt="The Curious Case Of The Missing Victorian instructions #2, Posted: 12:34, 22 Nov 2013" width="384" /><br />
+<td><p>![](./images/inst2 tccotmv.png)
 <strong><em>The Curious Case Of The Missing Victorian</em> instructions #2</strong><br />
 <em>Posted: 15:43, 15 Mar 2014</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="loc1_tccotmv.png" title="fig:The Curious Case Of The Missing Victorian first location, Posted: 12:35, 22 Nov 2013" alt="The Curious Case Of The Missing Victorian first location, Posted: 12:35, 22 Nov 2013" width="384" /><br />
+<td><p>![](./images/loc1 tccotmv.png)
 <strong><em>The Curious Case Of The Missing Victorian</em> first location</strong><br />
 <em>Posted: 15:44, 15 Mar 2014</em></p></td>
 </tr>

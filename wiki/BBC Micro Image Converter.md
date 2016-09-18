@@ -47,7 +47,7 @@ Just load either of the disc images into your favourite emulator and press Shift
 Some examples of images that have been converted from modern formats to BBC screen dumps using BBC Micro Image Converter:
 
 ![](./images/Tmnt.png "fig:Tmnt.png") ![](Seven.png "fig:Seven.png")
-![](./images/Monument.png "fig:Monument.png") <img src="Bruce.png" title="fig:Bruce.png" alt="Bruce.png" width="320" />
+![](./images/Monument.png "fig:Monument.png") ![](./images/Bruce.png)
 
 ### Change Log
 

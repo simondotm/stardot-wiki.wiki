@@ -59,41 +59,41 @@ Main player sprite is currently able to move freely around the screen but no col
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Treasure_Island_title_screen.png" title="fig:Treasure_Island_title_screen.png" alt="Treasure_Island_title_screen.png" /><br />
+<td><p>![](./images/Treasure Island title screen.png)
 <strong>Treasure Island BBC title screen</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
-<td><p><img src="Treasure_Island_high_score.png" title="fig:Treasure_Island_high_score.png" alt="Treasure_Island_high_score.png" /><br />
+<td><p>![](./images/Treasure Island high score.png)
 <strong>Treasure Island BBC high score screen</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Treasure_Island_elk_title_screen.png" title="fig:Treasure_Island_elk_title_screen.png" alt="Treasure_Island_elk_title_screen.png" /><br />
+<td><p>![](./images/Treasure Island elk title screen.png)
 <strong>Treasure Island Electron title screen</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
-<td><p><img src="Treasure_Island_screenshot_2c.png" title="fig:Treasure_Island_screenshot_2c.png" alt="Treasure_Island_screenshot_2c.png" /><br />
+<td><p>![](./images/Treasure Island screenshot 2c.png)
 <strong>Treasure Island BBC screen 2c</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Treasure_Island_screenshot_4g.png" title="fig:Treasure_Island_screenshot_4g.png" alt="Treasure_Island_screenshot_4g.png" /><br />
+<td><p>![](./images/Treasure Island screenshot 4g.png)
 <strong>Treasure Island BBC screen 4g</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
-<td><p><img src="Treasure_Island_screenshot_2d.png" title="fig:Treasure_Island_screenshot_2d.png" alt="Treasure_Island_screenshot_2d.png" /><br />
+<td><p>![](./images/Treasure Island screenshot 2d.png)
 <strong>Treasure Island BBC screen 2d</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Treasure_Island_screenshot_1h.png" title="fig:Treasure_Island_screenshot_1h.png" alt="Treasure_Island_screenshot_1h.png" /><br />
+<td><p>![](./images/Treasure Island screenshot 1h.png)
 <strong>Treasure Island BBC screen 1h</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>
-<td><p><img src="Treasure_Island_screenshot_6c.png" title="fig:Treasure_Island_screenshot_6c.png" alt="Treasure_Island_screenshot_6c.png" /><br />
+<td><p>![](./images/Treasure Island screenshot 6c.png)
 <strong>Treasure Island BBC screen 6c</strong><br />
 <em>Posted: 15:00, 31 December 2009</em><br />
 </p></td>

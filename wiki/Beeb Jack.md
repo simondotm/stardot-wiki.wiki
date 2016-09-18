@@ -31,26 +31,26 @@ A quick tech demo for the BBC Micro - lots of rough edges, but includes all the 
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Beebjacktitle.png" title="fig:Beeb Jack title screen" alt="Beeb Jack title screen" width="350" /><br />
+<td><p>![](./images/Beebjacktitle.png)
 <strong><em>Beeb Jack</em> Title screen</strong><br />
 <em>Posted: 12:25, 17 Aug 2013</em></p></td>
-<td><p><img src="Beebjackround1.png" title="fig:Beeb Jack Round 1" alt="Beeb Jack Round 1" width="350" /><br />
+<td><p>![](./images/Beebjackround1.png)
 <strong><em>Beeb Jack</em> Round 1</strong><br />
 <em>Posted: 12:22, 17 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Beebjackround2.png" title="fig:Beeb Jack Round 2" alt="Beeb Jack Round 2" width="350" /><br />
+<td><p>![](./images/Beebjackround2.png)
 <strong><em>Beeb Jack</em> Round 2</strong><br />
 <em>Posted: 12:23, 17 Aug 2013</em></p></td>
-<td><p><img src="Beebjackround3.png" title="fig:Beeb Jack Round 3" alt="Beeb Jack Round 3" width="350" /><br />
+<td><p>![](./images/Beebjackround3.png)
 <strong><em>Beeb Jack</em> Round 3</strong><br />
 <em>Posted: 12:23, 17 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Beebjackround4.png" title="fig:Beeb Jack Round 4" alt="Beeb Jack Round 4" width="350" /><br />
+<td><p>![](./images/Beebjackround4.png)
 <strong><em>Beeb Jack</em> Round 4</strong><br />
 <em>Posted: 12:24, 17 Aug 2013</em></p></td>
-<td><p><img src="Beebjackround5.png" title="fig:Beeb Jack Round 5" alt="Beeb Jack Round 5" width="350" /><br />
+<td><p>![](./images/Beebjackround5.png)
 <strong><em>Beeb Jack</em> Round 5</strong><br />
 <em>Posted: 12:24, 17 Aug 2013</em></p></td>
 </tr>

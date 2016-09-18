@@ -57,10 +57,10 @@ Release Preparation: [Tom Walker](http://www.tommowalker.co.uk) & Bill Carr
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="TheKrystalConnection_Screenshot1.png" title="fig:The Krystal Connection In-Game Screenshot Posted: Thu June 25, 2009 17:55" alt="The Krystal Connection In-Game Screenshot Posted: Thu June 25, 2009 17:55" width="375" /><br />
+<td><p>![](./images/TheKrystalConnection Screenshot1.png)
 <strong>The Krystal Connection In-Game Screenshot</strong><br />
 <em>Posted: Thu June 25, 2009 17:55</em></p></td>
-<td><p><img src="TheKrystalConnection_Screenshot2.png" title="fig:The Krystal Connection In-Game Screenshot Posted: Thu June 25, 2009 17:55" alt="The Krystal Connection In-Game Screenshot Posted: Thu June 25, 2009 17:55" width="375" /><br />
+<td><p>![](./images/TheKrystalConnection Screenshot2.png)
 <strong>The Krystal Connection In-Game Screenshot</strong><br />
 <em>Posted: Thu June 25, 2009 17:55</em></p></td>
 </tr>
@@ -72,39 +72,39 @@ Release Preparation: [Tom Walker](http://www.tommowalker.co.uk) & Bill Carr
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="KrystalConnection_BBC_Tape_Picture1.jpg" title="fig:Inlay for BBC Micro Cassette (front) Posted: Sep 20, 2009" alt="Inlay for BBC Micro Cassette (front) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Tape Picture1.jpg)
 <strong>Inlay for BBC Micro Cassette version (front)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
-<td><p><img src="KrystalConnection_BBC_Tape_Picture2.jpg" title="fig:Inlay for BBC Micro Cassette (back) Posted: Sep 20, 2009" alt="Inlay for BBC Micro Cassette (back) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Tape Picture2.jpg)
 <strong>Inlay for BBC Micro Cassette version (back)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="KrystalConnection_BBC_Tape_Picture3.jpg" title="fig:Media for BBC Micro Cassette version Posted: Sep 20, 2009" alt="Media for BBC Micro Cassette version Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Tape Picture3.jpg)
 <strong>Media for BBC Micro Cassette version</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
-<td><p><img src="KrystalConnection_BBC_Disc_525_Picture1.jpg" title="fig:Inlay for BBC Micro 5.25&quot; Disc version (front) Posted: Sep 20, 2009" alt="Inlay for BBC Micro 5.25&quot; Disc version (front) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Disc 525 Picture1.jpg)
 <strong>Inlay for BBC Micro 5.25&quot; Disc version (front)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="KrystalConnection_BBC_Disc_525_Picture2.jpg" title="fig:Inlay for BBC Micro 5.25&quot; Disc version (back) Posted: Sep 20, 2009" alt="Inlay for BBC Micro 5.25&quot; Disc version (back) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Disc 525 Picture2.jpg)
 <strong>Inlay for BBC Micro 5.25&quot; Disc version (back)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
-<td><p><img src="KrystalConnection_BBC_Disc_525_Picture3.jpg" title="fig:Media for BBC Micro 5.25&quot; Disc version Posted: Sep 20, 2009" alt="Media for BBC Micro 5.25&quot; Disc version Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection BBC Disc 525 Picture3.jpg)
 <strong>Media for BBC Micro 5.25&quot; Disc version</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="KrystalConnection_MasterCompact_Picture1.jpg" title="fig:Inlay for Master Compact 3.5&quot; Disc version (front) Posted: Sep 20, 2009" alt="Inlay for Master Compact 3.5&quot; Disc version (front) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection MasterCompact Picture1.jpg)
 <strong>Inlay for Master Compact 3.5&quot; Disc version (front)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
-<td><p><img src="KrystalConnection_MasterCompact_Picture2.jpg" title="fig:Inlay for Master Compact 3.5&quot; Disc version (back) Posted: Sep 20, 2009" alt="Inlay for Master Compact 3.5&quot; Disc version (back) Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection MasterCompact Picture2.jpg)
 <strong>Inlay for Master Compact 3.5&quot; Disc version (back)</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="KrystalConnection_MasterCompact_Picture3.jpg" title="fig:Media for Master Compact 3.5&quot; Disc version Posted: Sep 20, 2009" alt="Media for Master Compact 3.5&quot; Disc version Posted: Sep 20, 2009" width="375" /><br />
+<td><p>![](./images/KrystalConnection MasterCompact Picture3.jpg)
 <strong>Media for Master Compact 3.5&quot; Disc version</strong><br />
 <em>Posted: Sep 20, 2009</em></p></td>
 </tr>

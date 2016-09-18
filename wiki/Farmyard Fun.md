@@ -31,10 +31,10 @@ There is money in the game, but not implemented in a sophisticated way.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="FarmyardFunLoadingScreen.png" title="fig:Loading screen, Posted: Feb 25, 2012" alt="Loading screen, Posted: Feb 25, 2012" width="400" /><br />
+<td><p>![](./images/FarmyardFunLoadingScreen.png)
 <strong>Loading screen</strong><br />
 <em>Posted: Feb 25, 2012</em></p></td>
-<td><p><img src="FarmyardFun2008.png" title="fig:In-game screenshot, Posted: May 4, 2008" alt="In-game screenshot, Posted: May 4, 2008" width="400" /><br />
+<td><p>![](./images/FarmyardFun2008.png)
 <strong>In-game screenshot</strong><br />
 <em>Posted: May 4, 2008</em></p></td>
 </tr>

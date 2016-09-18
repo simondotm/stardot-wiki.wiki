@@ -1,4 +1,4 @@
-<img src="informv3idelogo.png" title="fig:Inform / Z-Machine v1.1 (Infocom v3) Development Environment" alt="Inform / Z-Machine v1.1 (Infocom v3) Development Environment" width="550" height="70" />
+![](./images/informv3idelogo.png)
 =   by Jon Welch =
 
 ### Licence

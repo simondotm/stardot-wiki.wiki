@@ -164,7 +164,7 @@ There are eight different venues to choose from and in each the arrangement of t
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="SameGameLoadingScreen.png" title="fig:Attic Bug SameGame loading screen, Posted: Feb 25, 2012" alt="Attic Bug SameGame loading screen, Posted: Feb 25, 2012" width="300" /><br />
+<td><p>![](./images/SameGameLoadingScreen.png)
 <strong>Attic Bug SameGame loading screen</strong><br />
 <em>Posted: Feb 25, 2012</em></p></td>
 <td><p><img src="EventurelandLevel4Replay-AtticBugSameGameTitleScreen.png" title="fig:Attic Bug SameGame title screen, Posted: Feb 13, 2012" alt="Attic Bug SameGame title screen, Posted: Feb 13, 2012" width="300" /><br />

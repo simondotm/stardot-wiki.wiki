@@ -37,18 +37,18 @@ The first version of the game which was submitted to the 2003 Minigame competiti
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Plat3064Screenshot.png" title="fig:Plat 3064 first level, Posted: Jun 21, 2009" alt="Plat 3064 first level, Posted: Jun 21, 2009" width="320" /><br />
+<td><p>![](./images/Plat3064Screenshot.png)
 <strong>Plat 3064 first level</strong><br />
 <em>Posted: Jun 21, 2009</em></p></td>
-<td><p><img src="Plat3064Screenshot2.png" title="fig:Plat 3064 second level, Posted: Aug 21, 2011" alt="Plat 3064 second level, Posted: Aug 21, 2011" width="320" /><br />
+<td><p>![](./images/Plat3064Screenshot2.png)
 <strong>Plat 3064 second level</strong><br />
 <em>Posted: Aug 21, 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Plat3064Screenshot3.png" title="fig:Plat 3064 third level, Posted: Aug 21, 2011" alt="Plat 3064 third level, Posted: Aug 21, 2011" width="320" /><br />
+<td><p>![](./images/Plat3064Screenshot3.png)
 <strong>Plat 3064 third level</strong><br />
 <em>Posted: Aug 21, 2011</em></p></td>
-<td><p><img src="Plat3064Screenshot4.png" title="fig:Plat 3064 fourth level, Posted: Aug 21, 2011" alt="Plat 3064 fourth level, Posted: Aug 21, 2011" width="320" /><br />
+<td><p>![](./images/Plat3064Screenshot4.png)
 <strong>Plat 3064 fourth level</strong><br />
 <em>Posted: Aug 21, 2011</em></p></td>
 </tr>
@@ -83,21 +83,21 @@ Updates to the BBC Micro / Electron port by Murray C (MurrayCakaMuzer) [in Augus
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="JetSetMinerLoadingScreen.png" title="fig:Loading screen, Posted: Jul 30, 2011" alt="Loading screen, Posted: Jul 30, 2011" width="256" /><br />
+<td><p>![](./images/JetSetMinerLoadingScreen.png)
 <strong>Loading screen</strong><br />
 <em>Posted: Jul 30, 2011</em></p></td>
-<td><p><img src="JetSetMinerScreenshot1.png" title="fig:First level, Posted: Jun 21, 2009" alt="First level, Posted: Jun 21, 2009" width="256" /><br />
+<td><p>![](./images/JetSetMinerScreenshot1.png)
 <strong>First level</strong><br />
 <em>Posted: Jun 21, 2009</em></p></td>
-<td><p><img src="JetSetMinerScreenshot2.png" title="fig:Second level, Posted: Jun 21, 2009" alt="Second level, Posted: Jun 21, 2009" width="256" /><br />
+<td><p>![](./images/JetSetMinerScreenshot2.png)
 <strong>Second level</strong><br />
 <em>Posted: Jun 21, 2009</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="JetSetMinerScreenshot3.png" title="fig:Third level, Posted: Jul 30, 2011" alt="Third level, Posted: Jul 30, 2011" width="256" /><br />
+<td><p>![](./images/JetSetMinerScreenshot3.png)
 <strong>Third level</strong><br />
 <em>Posted: Jul 30, 2011</em></p></td>
-<td><p><img src="JetSetMinerScreenshot4.png" title="fig:Fourth level, Posted: Aug 21, 2011" alt="Fourth level, Posted: Aug 21, 2011" width="256" /><br />
+<td><p>![](./images/JetSetMinerScreenshot4.png)
 <strong>Fourth level</strong><br />
 <em>Posted: Aug 21, 2011</em></p></td>
 </tr>
@@ -128,49 +128,49 @@ A new port of *Jet Set Miner* to the Acorn Atom, complete with a fully-functioni
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AtomicJetSetMiner1.png" title="fig:Atom Jet Set Miner Title Screen, Posted: Jul 14, 2011" alt="Atom Jet Set Miner Title Screen, Posted: Jul 14, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner1.png)
 <strong>Atom Jet Set Miner Title Screen</strong><br />
 <em>Posted: Jul 14, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner2.png" title="fig:Atom Jet Set Miner Colour Level 1 screen, Posted: Jul 14, 2011" alt="Atom Jet Set Miner Colour Level 1 screen, Posted: Jul 14, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner2.png)
 <strong>Atom Jet Set Miner Colour Level 1 screen</strong><br />
 <em>Posted: Jul 14, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner3.png" title="fig:Atom Jet Set Miner Colour Level 2 screen, Posted: Jul 14, 2011" alt="Atom Jet Set Miner Colour Level 2 screen, Posted: Jul 14, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner3.png)
 <strong>Atom Jet Set Miner Colour Level 2 screen</strong><br />
 <em>Posted: Jul 14, 2011</em><br />
 </p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicJetSetMiner4.png" title="fig:Atom Jet Set Miner Colour Level 3 screen, Posted: Jul 14, 2011" alt="Atom Jet Set Miner Colour Level 3 screen, Posted: Jul 14, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner4.png)
 <strong>Atom Jet Set Miner Colour Level 3 screen</strong><br />
 <em>Posted: Jul 14, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner8.png" title="fig:Atom Jet Set Miner Colour Level 4 screen, Posted: Aug 18, 2011" alt="Atom Jet Set Miner Colour Level 4 screen, Posted: Aug 18, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner8.png)
 <strong>Atom Jet Set Miner Colour Level 4 screen</strong><br />
 <em>Posted: Aug 18, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner5.png" title="fig:Atom Jet Set Miner Monochrome Level 1 screen, Posted: Aug 18, 2011" alt="Atom Jet Set Miner Monochrome Level 1 screen, Posted: Aug 18, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner5.png)
 <strong>Atom Jet Set Miner Mono Level 1 screen</strong><br />
 <em>Posted: Aug 18, 2011</em><br />
 </p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicJetSetMiner6.png" title="fig:Atom Jet Set Miner Monochrome Level 2 screen, Posted: Aug 18, 2011" alt="Atom Jet Set Miner Monochrome Level 2 screen, Posted: Aug 18, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner6.png)
 <strong>Atom Jet Set Miner Mono Level 2 screen</strong><br />
 <em>Posted: Aug 18, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner7.png" title="fig:Atom Jet Set Miner Monochrome Level 3 screen, Posted: Aug 18, 2011" alt="Atom Jet Set Miner Monochrome Level 3 screen, Posted: Aug 18, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner7.png)
 <strong>Atom Jet Set Miner Mono Level 3 screen</strong><br />
 <em>Posted: Aug 18, 2011</em><br />
 </p></td>
-<td><p><img src="AtomicJetSetMiner9.png" title="fig:Atom Jet Set Miner Monochrome Level 4 screen, Posted: Aug 18, 2011" alt="Atom Jet Set Miner Monochrome Level 4 screen, Posted: Aug 18, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMiner9.png)
 <strong>Atom Jet Set Miner Mono Level 4 screen</strong><br />
 <em>Posted: Aug 18, 2011</em><br />
 </p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicJetSetMinerEditor.png" title="fig:Atom Jet Set Miner Editor screen, Posted: Jul 14, 2011" alt="Atom Jet Set Miner Editor screen, Posted: Jul 14, 2011" /><br />
+<td><p>![](./images/AtomicJetSetMinerEditor.png)
 <strong>Atom Jet Set Miner Editor screen</strong><br />
 <em>Posted: Jul 14, 2011</em><br />
 </p></td>

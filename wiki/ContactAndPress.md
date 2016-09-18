@@ -8,7 +8,7 @@ Alternatively, if you'd like to talk to a member of the team off-line about a ma
 
 # Press
 
-<img src="Micromartrs1052.png" title="fig:Micro Mart Issue 1052: 23 - 29 April 2009 Retro Mart column: Retro Software special #1" alt="Micro Mart Issue 1052: 23 - 29 April 2009 Retro Mart column: Retro Software special #1" width="800" height="304" />
+![](./images/Micromartrs1052.png)
 
 <center>
 **Micro Mart Issue 1052: 23 - 29 April 2009**
@@ -18,7 +18,7 @@ Reproduced with kind permission of Shaun Bebbington, regular author of *Micro Ma
 Leave feedback at the [Micro Mart forum](http://forum.micromart.co.uk/)
 
 </center>
-<img src="Micromartrs1053.png" title="fig:Micro Mart Issue 1053: 30 April - 6 May 2009 Retro Mart column: Retro Software special #2" alt="Micro Mart Issue 1053: 30 April - 6 May 2009 Retro Mart column: Retro Software special #2" width="800" height="304" />
+![](./images/Micromartrs1053.png)
 
 <center>
 **Micro Mart Issue 1053: 30 April - 6 May 2009**

@@ -11,7 +11,7 @@ Freeware (source code [available on request](mailto:contact@retrosoftware.co.uk)
 
 The classic shoot-'em-up *[Galaforce](Galaforce "wikilink")* was originally released on the BBC Micro and Electron in 1986 by Superior Software. Coded by legendary Acorn programmer Kevin Edwards, he has unearthed and generously shared the source code of the original BBC Micro version with RS and the first attempt to port the game is by our talented Atom coder Kees van Oss.
 
-<img src="GALAFORCE_BBC_DISC.jpg" title="fig:Galaforce BBC Micro disc cover scan, courtesy of 8bs.com" alt="Galaforce BBC Micro disc cover scan, courtesy of 8bs.com" width="600" />
+![](./images/GALAFORCE BBC DISC.jpg)
 ***Galaforce* BBC Micro disc cover scan, courtesy of [8bs.com](http://www.8bs.com/scans/games/disc/GALAFORCE_BBC_DISC.jpg)**   
 *Posted: 18:53, 10 Nov 2012*
 
@@ -72,61 +72,61 @@ A [Development Diary](GalaforceAtomDevDiary "wikilink") recording the details of
 
 ##### Screenshots
 
-<img src="AtomGalaforceTitleScreen.png" title="fig:Atom Galaforce Title Screen early preview screenshot" alt="Atom Galaforce Title Screen early preview screenshot" width="320" />
+![](./images/AtomGalaforceTitleScreen.png)
 ***Atom Galaforce* Title Screen early preview screenshot**   
 *Posted: 23:34, 16 Aug 2011*
 
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AtomGalaforceLoadingScreen.png" title="fig:Galaforce Loading screen screenshot" alt="Galaforce Loading screen screenshot" /><br />
+<td><p>![](./images/AtomGalaforceLoadingScreen.png)
 <strong><em>Galaforce</em> Loading screen screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="Galaforce_Intro.PNG" title="fig:Galaforce Intro screenshot" alt="Galaforce Intro screenshot" /><br />
+<td><p>![](./images/Galaforce Intro.PNG)
 <strong><em>Galaforce</em> Intro screenshot</strong><br />
 <em>Posted: 16:22, 17 Aug 2011</em></p></td>
-<td><p><img src="Galaforce_Score.PNG" title="fig:Galaforce Highscore screenshot" alt="Galaforce Highscore screenshot" /><br />
+<td><p>![](./images/Galaforce Score.PNG)
 <strong><em>Galaforce</em> High Score screenshot</strong><br />
 <em>Posted: 16:22, 17 Aug 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Galaforce_Gamestart.PNG" title="fig:Galaforce Gamestart screenshot" alt="Galaforce Gamestart screenshot" /><br />
+<td><p>![](./images/Galaforce Gamestart.PNG)
 <strong><em>Galaforce</em> Gamestart screenshot</strong><br />
 <em>Posted: 15:51, 03 Sep 2011</em></p></td>
-<td><p><img src="AtomGalaforceZone1.png" title="fig:Galaforce Zone 1 screenshot" alt="Galaforce Zone 1 screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone1.png)
 <strong><em>Galaforce</em> Zone 1 screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceZone2.png" title="fig:Galaforce Zone 2 screenshot" alt="Galaforce Zone 2 screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone2.png)
 <strong><em>Galaforce</em> Zone 2 screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomGalaforceZone3.png" title="fig:Galaforce Zone 3 screenshot" alt="Galaforce Zone 3 screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone3.png)
 <strong><em>Galaforce</em> Zone 3 screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceLoadingScreenMono.png" title="fig:Galaforce Zone 3 screenshot" alt="Galaforce Zone 3 screenshot" /><br />
+<td><p>![](./images/AtomGalaforceLoadingScreenMono.png)
 <strong><em>Galaforce</em> Zone 3 screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceIntroMono.png" title="fig:Galaforce Zone 3 screenshot" alt="Galaforce Zone 3 screenshot" /><br />
+<td><p>![](./images/AtomGalaforceIntroMono.png)
 <strong><em>Galaforce</em> Zone 3 screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomGalaforceHighscoreMono.png" title="fig:Galaforce High Score Mono screenshot" alt="Galaforce High Score Mono screenshot" /><br />
+<td><p>![](./images/AtomGalaforceHighscoreMono.png)
 <strong><em>Galaforce</em> High Score Mono screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceEnteringZone1Mono.png" title="fig:Galaforce Game Start Mono screenshot" alt="Galaforce Game Start Mono screenshot" /><br />
+<td><p>![](./images/AtomGalaforceEnteringZone1Mono.png)
 <strong><em>Galaforce</em> Game Start Mono screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceZone1Mono.png" title="fig:Galaforce Zone 1 Mono screenshot" alt="Galaforce Zone 1 Mono screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone1Mono.png)
 <strong><em>Galaforce</em> Zone 1 Mono screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomGalaforceZone2Mono.png" title="fig:Galaforce Zone 2 Mono screenshot" alt="Galaforce Zone 2 Mono screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone2Mono.png)
 <strong><em>Galaforce</em> Zone 2 Mono screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
-<td><p><img src="AtomGalaforceZone3Mono.png" title="fig:Galaforce Zone 3 Mono screenshot" alt="Galaforce Zone 3 Mono screenshot" /><br />
+<td><p>![](./images/AtomGalaforceZone3Mono.png)
 <strong><em>Galaforce</em> Zone 3 Mono screenshot</strong><br />
 <em>Posted: 16:56, 10 Nov 2012</em></p></td>
 </tr>

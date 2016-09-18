@@ -25,10 +25,10 @@ COMING SOON
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="banditkingsforancientacorns.png" title="fig:Bandit Kings for Ancient Acorns WIP screenshot, Posted: 11:52, 19 Oct 2012" alt="Bandit Kings for Ancient Acorns WIP screenshot, Posted: 11:52, 19 Oct 2012" width="350" /><br />
+<td><p>![](./images/banditkingsforancientacorns.png)
 <strong><em>Bandit Kings for Ancient Acorns</em> WIP screenshot</strong><br />
 <em>Posted: 11:52, 19 Oct 2012</em></p></td>
-<td><p><img src="Banditkingsforancientacorns2.png" title="fig:Bandit Kings for Ancient Acorns WIP screenshot #2, Posted: 05:27, 10 Aug 2013" alt="Bandit Kings for Ancient Acorns WIP screenshot #2, Posted: 05:27, 10 Aug 2013" width="350" /><br />
+<td><p>![](./images/Banditkingsforancientacorns2.png)
 <strong><em>Bandit Kings for Ancient Acorns</em> WIP screenshot #2</strong><br />
 <em>Posted: 05:27, 10 Aug 2013</em></p></td>
 </tr>

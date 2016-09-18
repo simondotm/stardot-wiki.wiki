@@ -85,51 +85,51 @@ An assembler listing is created in the REPTON.LST file.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AtomicReptonKeys.png" title="fig:Atom Repton keys screenshot" alt="Atom Repton keys screenshot" /><br />
+<td><p>![](./images/AtomicReptonKeys.png)
 <strong><em>Atom Repton</em> keys screen</strong><br />
 <em>Posted: 14:05, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonLoading.png" title="fig:Atom Repton loading screenshot" alt="Atom Repton loading screenshot" /><br />
+<td><p>![](./images/AtomicReptonLoading.png)
 <strong><em>Atom Repton</em> loading screen</strong><br />
 <em>Posted: 14:09, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonTitle.png" title="fig:Atom Repton title screenshot" alt="Atom Repton title screenshot" /><br />
+<td><p>![](./images/AtomicReptonTitle.png)
 <strong><em>Atom Repton</em> title screen</strong><br />
 <em>Posted: 14:09, 06 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicReptonInGame1.png" title="fig:Atom Repton in-game screenshot #1" alt="Atom Repton in-game screenshot #1" /><br />
+<td><p>![](./images/AtomicReptonInGame1.png)
 <strong><em>Atom Repton</em> in-game #1</strong><br />
 <em>Posted: 14:10, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame2.png" title="fig:Atom Repton in-game screenshot #2" alt="Atom Repton in-game screenshot #2" /><br />
+<td><p>![](./images/AtomicReptonInGame2.png)
 <strong><em>Atom Repton</em> in-game #2</strong><br />
 <em>Posted: 21:57, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame3.png" title="fig:Atom Repton in-game screenshot #3" alt="Atom Repton in-game screenshot #3" /><br />
+<td><p>![](./images/AtomicReptonInGame3.png)
 <strong><em>Atom Repton</em> in-game #3</strong><br />
 <em>Posted: 21:57, 06 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicReptonInGame4.png" title="fig:Atom Repton in-game screenshot #4" alt="Atom Repton in-game screenshot #4" /><br />
+<td><p>![](./images/AtomicReptonInGame4.png)
 <strong><em>Atom Repton</em> in-game #4</strong><br />
 <em>Posted: 21:58, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame5.png" title="fig:Atom Repton in-game screenshot #5" alt="Atom Repton in-game screenshot #5" /><br />
+<td><p>![](./images/AtomicReptonInGame5.png)
 <strong><em>Atom Repton</em> in-game #5</strong><br />
 <em>Posted: 21:58, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame6.png" title="fig:Atom Repton in-game screenshot #6" alt="Atom Repton in-game screenshot #6" /><br />
+<td><p>![](./images/AtomicReptonInGame6.png)
 <strong><em>Atom Repton</em> in-game #6</strong><br />
 <em>Posted: 21:58, 06 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicReptonInGame7.png" title="fig:Atom Repton in-game screenshot #7" alt="Atom Repton in-game screenshot #7" /><br />
+<td><p>![](./images/AtomicReptonInGame7.png)
 <strong><em>Atom Repton</em> in-game #7</strong><br />
 <em>Posted: 21:58, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame8.png" title="fig:Atom Repton in-game screenshot #8" alt="Atom Repton in-game screenshot #8" /><br />
+<td><p>![](./images/AtomicReptonInGame8.png)
 <strong><em>Atom Repton</em> in-game #8</strong><br />
 <em>Posted: 21:59, 06 Aug 2013</em></p></td>
-<td><p><img src="AtomicReptonInGame9.png" title="fig:Atom Repton in-game screenshot #9" alt="Atom Repton in-game screenshot #9" /><br />
+<td><p>![](./images/AtomicReptonInGame9.png)
 <strong><em>Atom Repton</em> in-game #9</strong><br />
 <em>Posted: 21:59, 06 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicReptonInGame10.png" title="fig:Atom Repton in-game screenshot #10" alt="Atom Repton in-game screenshot #10" /><br />
+<td><p>![](./images/AtomicReptonInGame10.png)
 <strong><em>Atom Repton</em> in-game #10</strong><br />
 <em>Posted: 13:10, 06 Aug 2013</em></p></td>
 </tr>

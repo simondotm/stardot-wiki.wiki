@@ -52,7 +52,7 @@ Start BeebEm, then:
 
 Start Audacity and position it close to BeebEm, side by side:
 
-<img src="Beebemaudacity.png" title="Screenshot of BeebEm and Audacity" alt="Screenshot of BeebEm and Audacity" width="750" />
+![](./images/Beebemaudacity.png)
 
 ### Record Your Video And Commentary
 
@@ -108,7 +108,7 @@ Inevitably, no matter how fast you clicked the buttons - the sound will be sligh
 
 -   Select the *Interleaving...* option from VirtualDub's Audio menu.
 
-<img src="VirtualDub.png" title="VirtualDub Screenshot with Interleaving dialog" alt="VirtualDub Screenshot with Interleaving dialog" width="750" />
+![](./images/VirtualDub.png)
 
 -   In the Audio skew correction, update the *Delay audio track by* with an estimated value in ms to correct the synchronisation.
 

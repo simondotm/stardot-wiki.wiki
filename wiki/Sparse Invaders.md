@@ -182,10 +182,10 @@ Sound has been added to the main code, thanks goes to PJ for his hard work disas
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Invadersv04_01.jpg" title="fig:Title screen Posted: Feb 17, 2009" alt="Title screen Posted: Feb 17, 2009" width="375" /><br />
+<td><p>![](./images/Invadersv04 01.jpg)
 <strong>Title screen</strong><br />
 <em>Posted: Feb 17, 2009</em></p></td>
-<td><p><img src="Invadersv04_02.jpg" title="fig:Game start Posted: Feb 17, 2009" alt="Game start Posted: Feb 17, 2009" width="375" /><br />
+<td><p>![](./images/Invadersv04 02.jpg)
 <strong>Game start</strong><br />
 <em>Posted: Feb 17, 2009</em></p></td>
 </tr>
@@ -202,7 +202,7 @@ Sound has been added to the main code, thanks goes to PJ for his hard work disas
 </p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Invadersv04_05.jpg" title="fig:High Score Posted: Feb 17, 2009" alt="High Score Posted: Feb 17, 2009" width="375" /><br />
+<td><p>![](./images/Invadersv04 05.jpg)
 <strong>High score</strong><br />
 <em>Posted: Feb 17, 2009</em><br />
 </p></td>
@@ -215,10 +215,10 @@ Sound has been added to the main code, thanks goes to PJ for his hard work disas
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Pants_Invaders_1812_01.jpg" title="fig:Title screen Posted: Dec 19, 2008" alt="Title screen Posted: Dec 19, 2008" width="375" /><br />
+<td><p>![](./images/Pants Invaders 1812 01.jpg)
 <strong>Title screen</strong><br />
 <em>Posted: Dec 19, 2008</em></p></td>
-<td><p><img src="Pants_Invaders_1812_02.jpg" title="fig:Entering level screen Posted: Dec 19, 2008" alt="Entering level screen Posted: Dec 19, 2008" width="375" /><br />
+<td><p>![](./images/Pants Invaders 1812 02.jpg)
 <strong>Entering level screen</strong><br />
 <em>Posted: Dec 19, 2008</em></p></td>
 </tr>
@@ -242,10 +242,10 @@ Sound has been added to the main code, thanks goes to PJ for his hard work disas
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="SparseInvaders0.jpg" title="fig:Title screen Posted: Dec 03, 2008" alt="Title screen Posted: Dec 03, 2008" width="375" /><br />
+<td><p>![](./images/SparseInvaders0.jpg)
 <strong>Title screen</strong><br />
 <em>Posted: Dec 03, 2008</em></p></td>
-<td><p><img src="SparseInvaders1.jpg" title="fig:In-game 1 Posted: Dec 03, 2008" alt="In-game 1 Posted: Dec 03, 2008" width="375" /><br />
+<td><p>![](./images/SparseInvaders1.jpg)
 <strong>In-game 1</strong><br />
 <em>Posted: Dec 03, 2008</em></p></td>
 </tr>

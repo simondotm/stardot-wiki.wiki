@@ -9,7 +9,7 @@ Maybe not as quick as I thought it was going to be.
 Lion posts a video of a BBC Demo called Nyan Cat over on the Stardot forums:
 
 <center>
-<img src="Nyan_bbc.png" title="Nyan_bbc.png" alt="Nyan_bbc.png" width="320" />
+![](./images/Nyan bbc.png)
 
 </center>
 [Link Here](http://www.stardot.org.uk/forums/viewtopic.php?f=2&t=4500)
@@ -76,7 +76,7 @@ I want to be able to detect if the SID chip is there so can automatically use it
 Time to start the game. I get the cat frames from a gif.
 
 <center>
-<img src="Popani.gif" title="Popani.gif" alt="Popani.gif" width="106" />
+![](./images/Popani.gif)
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Fri 16 Dec 2011: The Game - on the PC</span>
@@ -120,7 +120,7 @@ Experimenting with different envelopes for the SID tune. I write a program to te
 Another way to test sid envelopes. This time I create a C64 sid file directly that I can play on the pc sidplayer.exe This program helps me change and see what the envelope parameters are. It's actually faster to use than creating a BBC disk each time and playing that through an emulator. Talking of emulators I normally use Beebem to develop with over B-em as it autoruns the disk and so is a little quicker to use with lots of iterations, the big disadvantage being it doesn't play SID music of course - so I fact I end up using both emulators! I decide on a slow die off for the backing track and a square wave like one for the lead with a but of duty to give it a bit of a buzz.
 
 <center>
-<img src="Sid_dialog.png" title="Sid_dialog.png" alt="Sid_dialog.png" width="500" />
+![](./images/Sid dialog.png)
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sat 18 Feb 2012: Finishing the Music</span>
@@ -144,7 +144,7 @@ To start I setup a Mode2 screen and load a picture into screen memory. Then I gr
 Draw the rainbow, stars and animated the cat. I count frames to see how fast it runs and display that as dashes at the top of the screen. The frame rate is ok until I draw the rainbow then it drops to 3/50ths.... This is a shame because I know moving to hardware scrolling is going to be a pain.
 
 <center>
-<img src="Nyan_2012_02_20.png" title="Nyan_2012_02_20.png" alt="Nyan_2012_02_20.png" width="320" />
+![](./images/Nyan 2012 02 20.png)
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Tue 21 Feb 2012: Speeding it up - Using Hardware Scrolling</span>

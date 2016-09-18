@@ -20,10 +20,10 @@ This tool allows you to create animated sprites for the BBC Micro.
 <tbody>
 <tr class="odd">
 <td><div class="figure">
-<img src="BBCSpriteDesigner.png" title="BBCSpriteDesigner.png" alt="BBCSpriteDesigner.png" />
+![](./images/BBCSpriteDesigner.png)
 <p class="caption">BBCSpriteDesigner.png</p>
 </div></td>
-<td><p>   <img src="BBCSpriteDesigner2.png" title="fig:BBCSpriteDesigner2.png" alt="BBCSpriteDesigner2.png" /></p></td>
+<td><p>   ![](./images/BBCSpriteDesigner2.png)</p></td>
 </tr>
 <tr class="even">
 <td><p><em>Early Preview Screenshot</em></p></td>

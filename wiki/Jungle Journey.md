@@ -68,10 +68,10 @@ The code is built using a Python script. You will need the [Ophis assembler](htt
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="JungleJourneyScreenshot1.png" title="fig:Jungle Journey WIP screenshot, Posted: 00:19, 30 Aug 2011" alt="Jungle Journey WIP screenshot, Posted: 00:19, 30 Aug 2011" /><br />
+<td><p>![](./images/JungleJourneyScreenshot1.png)
 <strong><em>Jungle Journey</em> WIP screenshot</strong><br />
 <em>Posted: 00:19, 30 Aug 2011</em></p></td>
-<td><p><img src="Boomerang.png" title="fig:Jungle Journey: using the boomerang round a corner, Posted: 21:30, 1 Sept 2011" alt="Jungle Journey: using the boomerang round a corner, Posted: 21:30, 1 Sept 2011" /><br />
+<td><p>![](./images/Boomerang.png)
 <strong><em>Jungle Journey</em>: WIP screenshot - using the boomerang round a corner</strong><br />
 <em>Posted: 21:30, 1 Sept 2011</em></p></td>
 <td></td>
@@ -131,13 +131,13 @@ Read the README.TXT file for more info.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Intro.PNG" title="fig:Jungle Journey: Intro screen, Posted: 14:14, 27 Sep 2012" alt="Jungle Journey: Intro screen, Posted: 14:14, 27 Sep 2012" /><br />
+<td><p>![](./images/Intro.PNG)
 <strong><em>Jungle Journey</em>: Intro screenshot</strong><br />
 <em>Posted: 14:14, 27 Sep 2012</em></p></td>
-<td><p><img src="Highscore.PNG" title="fig:Jungle Journey: Hihscore table, Posted: 14:14, 27 Sept 2012" alt="Jungle Journey: Hihscore table, Posted: 14:14, 27 Sept 2012" /><br />
+<td><p>![](./images/Highscore.PNG)
 <strong><em>Jungle Journey</em>: Highscore table</strong><br />
 <em>Posted: 14:14, 27 Sept 2012</em></p></td>
-<td><p><img src="Ingame.PNG" title="fig:Jungle Journey: Ingame screen, Posted: 14:14, 27 Sep 2012" alt="Jungle Journey: Ingame screen, Posted: 14:14, 27 Sep 2012" /><br />
+<td><p>![](./images/Ingame.PNG)
 <strong><em>Jungle Journey</em>: Ingame screenshot</strong><br />
 <em>Posted: 14:14, 27 Sep 2012</em></p></td>
 <td></td>

@@ -18,7 +18,7 @@ Use cases: New score &gt; highest score in current table. New score &lt; lowest 
 
 It took me a long time to debug.
 
-<img src="Jsnake_hiscore.png" title="Jsnake_hiscore.png" alt="Jsnake_hiscore.png" width="350" />
+![](./images/Jsnake hiscore.png)
 
 #### Related routines
 

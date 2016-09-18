@@ -25,7 +25,7 @@ fan creations.
 Interactive fiction / text adventure interpreter for running Infocom v3 - v5 Z-Code / Inform games
 including virtually all the *Infocom* catalogue such as *A Mind Forever Voyaging* and *Beyond Zork* as
 well as home-brew fan creations including many available from the [IF archive](http://mirror.ifarchive.org/if-archive/games/zcode/).
-<img src="informv3idelogo.png" title="fig:Inform / Z-Machine v1.1 (Infocom v3) Development Environment" alt="Inform / Z-Machine v1.1 (Infocom v3) Development Environment" width="550" height="70" />
+![](./images/informv3idelogo.png)
 === [Inform / Z-Machine v1.1 (Infocom v3) Development Environment](BBC_Micro_Z-Machine_Interpreter_informz3 "wikilink") === *Target Systems:* **Windows**
 (can be recreated on other platforms supported by *Inform* and *BeebEm*, e.g. Mac OS X or Linux)
 *BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter* distributed with [*Inform 6.15*](http://www.inform-fiction.org/inform6.html) for use as a

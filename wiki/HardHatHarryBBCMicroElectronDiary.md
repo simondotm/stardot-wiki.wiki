@@ -34,13 +34,13 @@ Lunches are now implemented - though as my attempts at drawing lunchboxes looked
 
 First enemy implemented - Big Kong. He's sort of recurring throughout the game and he lobs barrels at you. The speed at which he does this means this is probably a later level...
 
-<img src="HHH_game_kong.png" title="Big Kong killing Harry Posted: Jan 12, 2011" alt="Big Kong killing Harry Posted: Jan 12, 2011" width="256" />
+![](./images/HHH game kong.png)
 
 #### 13 January 2011
 
 More enemies added, plus you can die now. Kong's level is definitely being put back, it's \_lethal\_! Only have 294 bytes left at the moment, so some crunching will have to happen tomorrow.
 
-<img src="HHH_game_lvl1.png" title="Level 1 (probably) Posted: Jan 13, 2011" alt="Level 1 (probably) Posted: Jan 13, 2011" width="256" />
+![](./images/HHH game lvl1.png)
 
 #### 14 January 2011
 

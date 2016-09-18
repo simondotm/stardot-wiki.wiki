@@ -220,6 +220,8 @@ def cleanup_mediawiki(text):
             line = line.replace("[[:Category:", "[[Category%3A")
         if "[[User:" in line:
             line = line.replace("[[User:", "[[User%3A")
+ 
+
         new.append(line)
     return "\n".join(new), categories
 
@@ -280,6 +282,30 @@ def cleanup_markdown(text, source_url):
 
             print "Matched '" + old + "', replacing with '" + new + "'"
             text = text.replace(old, new)       
+
+
+        # regex to find <img .. /> elements and replace with markdown references
+        if "<img src" in text:
+            print "Found <img src"
+
+            p = re.compile("(?i)(<img src=\"([a-z0-9.-_]+)\".+\/>)")
+
+            matches = p.findall(text)
+            print "found " + str(len(matches)) + " matches"
+            for match in matches:
+                print match
+
+                old = match[0]
+                new = "![](" + assets_prefix + match[1] +")"
+                new = new.replace("_", " ") # stupid pandoc replaces spaces in filenames with underscores, so undo this. 
+
+                text = text.replace(old, new)
+                print "<IMG> replaced '" + old + "' with '" + new + "'"
+                
+            #input("press key")
+
+   
+
 
     return text
 

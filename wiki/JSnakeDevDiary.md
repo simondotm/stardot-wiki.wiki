@@ -4,7 +4,7 @@
 
 Click [here](JSnake "wikilink") to go back to the JSnake main page, where you can download the game and source code.
 
-<img src="Jsnake_lsfinal.png" title="Jsnake_lsfinal.png" alt="Jsnake_lsfinal.png" width="350" />
+![](./images/Jsnake lsfinal.png)
 
 Discuss in the related forum thread [here](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=745)
 

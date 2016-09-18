@@ -43,7 +43,7 @@ A [Development Diary](SAGADiary "wikilink") recording the details of the game's 
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="sagagraphics.png" title="fig:SAGA Adventure Engine Graphical Rework screenshot, Posted: Feb 20, 2011" alt="SAGA Adventure Engine Graphical Rework screenshot, Posted: Feb 20, 2011" /><br />
+<td><p>![](./images/sagagraphics.png)
 <strong>SAGA Adventure Engine Graphical Rework screenshot</strong><br />
 <em>Posted: Feb 20, 2011</em></p></td>
 </tr>

@@ -31,7 +31,7 @@ Please note: this game is much more than just a 'themed' set of Repton levels, a
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="CyroidX_2.png" title="fig:Cyroid-X In-Game Screenshot Posted: Thu July 24, 2008 09:42" alt="Cyroid-X In-Game Screenshot Posted: Thu July 24, 2008 09:42" width="375" /><br />
+<td><p>![](./images/CyroidX 2.png)
 <strong>Cyroid-X In-Game Screenshot</strong><br />
 <em>Posted: Thu Jul 24, 2008 09:42</em></p></td>
 </tr>

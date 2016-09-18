@@ -1,6 +1,6 @@
 # The Arcade Adventure Design Kit by Christopher Dewhurst
 
-<img src="AADKcover.png" title="AADKcover.png" alt="AADKcover.png" width="375" />
+![](./images/AADKcover.png)
 
 ### Licence
 
@@ -35,9 +35,9 @@ You have entered an enchanted castle and must find your way out if you are to ge
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AADKbbcelectronstd.png" title="fig:Posted: Apr 22, 2009" alt="Posted: Apr 22, 2009" width="465" /><br />
+<td><p>![](./images/AADKbbcelectronstd.png)
 <em>Posted: Apr 22, 2009</em></p></td>
-<td><p><img src="AADKbbcmenhanced.png" title="fig:Posted: Apr 22, 2009" alt="Posted: Apr 22, 2009" width="465" /><br />
+<td><p>![](./images/AADKbbcmenhanced.png)
 <em>Posted: Apr 22, 2009</em></p></td>
 </tr>
 </tbody>

@@ -61,46 +61,46 @@ An assembler listing is created in the JOEBLADE.LST file.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="JoeBladeIntro1.PNG" title="fig:Joe Blade instructions1 screenshot" alt="Joe Blade instructions1 screenshot" /><br />
+<td><p>![](./images/JoeBladeIntro1.PNG)
 <strong><em>Joe Blade</em> instructions1</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladeIntro2.PNG" title="fig:Joe Blade instructions2 screenshot" alt="Joe Blade instructions2 screenshot" /><br />
+<td><p>![](./images/JoeBladeIntro2.PNG)
 <strong><em>Joe Blade</em> instructions2</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladeIntro3.PNG" title="fig:Joe Blade game controls screenshot" alt="Joe Blade game controls screenshot" /><br />
+<td><p>![](./images/JoeBladeIntro3.PNG)
 <strong><em>Joe Blade</em> game controls</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="JoeBladeLoading.PNG" title="fig:Joe Blade loading screenshot" alt="Joe Blade loading screenshot" /><br />
+<td><p>![](./images/JoeBladeLoading.PNG)
 <strong><em>Joe Blade</em> loading screen</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladeTitle.PNG" title="fig:Joe Blade title screenshot" alt="Joe Blade title screenshot" /><br />
+<td><p>![](./images/JoeBladeTitle.PNG)
 <strong><em>Joe Blade</em> title</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladePlay1.PNG" title="fig:Joe Blade play1 screenshot" alt="Joe Blade play1 screenshot" /><br />
+<td><p>![](./images/JoeBladePlay1.PNG)
 <strong><em>Joe Blade</em> play1</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="JoeBladePlay2.PNG" title="fig:Joe Blade play2 screenshot" alt="Joe Blade play2 screenshot" /><br />
+<td><p>![](./images/JoeBladePlay2.PNG)
 <strong><em>Joe Blade</em> play2</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladePlay3.PNG" title="fig:Joe Blade play3 screenshot" alt="Joe Blade play3 screenshot" /><br />
+<td><p>![](./images/JoeBladePlay3.PNG)
 <strong><em>Joe Blade</em> play3</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladePlay4.PNG" title="fig:Joe Blade play4 screenshot" alt="Joe Blade play4 screenshot" /><br />
+<td><p>![](./images/JoeBladePlay4.PNG)
 <strong><em>Joe Blade</em> play4</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="JoeBladeBomb.PNG" title="fig:Joe Blade bomb puzzle screenshot" alt="Joe Blade bomb puzzle screenshot" /><br />
+<td><p>![](./images/JoeBladeBomb.PNG)
 <strong><em>Joe Blade</em> bomb puzzle</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladePlay5.PNG" title="fig:Joe Blade play5 screenshot" alt="Joe Blade play5 screenshot" /><br />
+<td><p>![](./images/JoeBladePlay5.PNG)
 <strong><em>Joe Blade</em> play5</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
-<td><p><img src="JoeBladePlay6.PNG" title="fig:Joe Blade hostage screenshot" alt="Joe Blade hostage screenshot" /><br />
+<td><p>![](./images/JoeBladePlay6.PNG)
 <strong><em>Joe Blade</em> hostage</strong><br />
 <em>Posted: 14:50, 15 Jun 2014</em></p></td>
 </tr>

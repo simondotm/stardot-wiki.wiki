@@ -1,6 +1,6 @@
 # JSnake by jbnbeeb
 
-<img src="Lsfinal2wiki.JPG" title="Lsfinal2wiki.JPG" alt="Lsfinal2wiki.JPG" width="350" />
+![](./images/Lsfinal2wiki.JPG)
 
 ### Licence
 

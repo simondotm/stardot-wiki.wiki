@@ -66,7 +66,7 @@ to build R.Data.
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Jeltron1.png" title="fig:Jeltron in-game screenshot #1 Posted: 03 Mar 2012" alt="Jeltron in-game screenshot #1 Posted: 03 Mar 2012" width="330" /><br />
+<td><p>![](./images/Jeltron1.png)
 <strong>Jeltron in-game screenshot #1</strong><br />
 <em>Posted: 03 Mar 2012</em></p></td>
 <td><p>[[Image:Jeltron2.png|330px|<em>'Jeltron in-game screenshot #2 <strong><br />
@@ -75,18 +75,18 @@ to build R.Data.
 <em>Posted: 03 Mar 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Jeltron3.png" title="fig:Jeltron in-game screenshot #3 Posted: 03 Mar 2012" alt="Jeltron in-game screenshot #3 Posted: 03 Mar 2012" width="330" /><br />
+<td><p>![](./images/Jeltron3.png)
 <strong>Jeltron in-game screenshot #3</strong><br />
 <em>Posted: 03 Mar 2012</em></p></td>
-<td><p><img src="Jeltron4.png" title="fig:Jeltron in-game screenshot #4 Posted: 03 Mar 2012" alt="Jeltron in-game screenshot #4 Posted: 03 Mar 2012" width="330" /><br />
+<td><p>![](./images/Jeltron4.png)
 <strong>Jeltron in-game screenshot #4</strong><br />
 <em>Posted: 03 Mar 2012</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Jeltron5.png" title="fig:Jeltron in-game screenshot #5 Posted: 03 Mar 2012" alt="Jeltron in-game screenshot #5 Posted: 03 Mar 2012" width="330" /><br />
+<td><p>![](./images/Jeltron5.png)
 <strong>Jeltron in-game screenshot #5</strong><br />
 <em>Posted: 03 Mar 2012</em></p></td>
-<td><p><img src="Jeltron6.png" title="fig:Jeltron in-game screenshot #6 Posted: 03 Mar 2012" alt="Jeltron in-game screenshot #6 Posted: 03 Mar 2012" width="330" /><br />
+<td><p>![](./images/Jeltron6.png)
 <strong>Jeltron in-game screenshot #6</strong><br />
 <em>Posted: 03 Mar 2012</em></p></td>
 </tr>

@@ -44,18 +44,18 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="UrbanUpstart1.jpg" title="fig:BBC Micro Urban Upstart early loading screen" alt="BBC Micro Urban Upstart early loading screen" width="384" /><br />
+<td><p>![](./images/UrbanUpstart1.jpg)
 <strong>BBC Micro <em>Urban Upstart</em> early loading screen</strong><br />
 <em>Posted: 16:07, 31 Jul 2011</em></p></td>
-<td><p><img src="UrbanUpstartLoadingScreen.png" title="fig:BBC Micro Urban Upstart loading screen" alt="BBC Micro Urban Upstart loading screen" width="384" /><br />
+<td><p>![](./images/UrbanUpstartLoadingScreen.png)
 <strong>BBC Micro <em>Urban Upstart</em> loading screen</strong><br />
 <em>Posted: 11:45, 22 Jun 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="UrbanUpstart2.jpg" title="fig:BBC Micro Urban Upstart screenshot #1" alt="BBC Micro Urban Upstart screenshot #1" width="384" /><br />
+<td><p>![](./images/UrbanUpstart2.jpg)
 <strong>BBC Micro <em>Urban Upstart</em> screenshot #1</strong><br />
 <em>Posted: 18:35, 04 Oct 2011</em></p></td>
-<td><p><img src="UrbanUpstart3.jpg" title="fig:BBC Micro Urban Upstart screenshot #2" alt="BBC Micro Urban Upstart screenshot #2" width="384" /><br />
+<td><p>![](./images/UrbanUpstart3.jpg)
 <strong>BBC Micro <em>Urban Upstart</em> screenshot #2</strong><br />
 <em>Posted: 18:35, 04 Oct 2011</em></p></td>
 </tr>
@@ -88,26 +88,26 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="GalaxiasLoadingScreen.png" title="fig:BBC Micro Galaxias Retro Software loading screen" alt="BBC Micro Galaxias Retro Software loading screen" width="384" /><br />
+<td><p>![](./images/GalaxiasLoadingScreen.png)
 <strong>BBC Micro <em>Galaxias</em> Retro Software loading screen</strong><br />
 <em>Posted: 17:40, 18 Feb 2012</em></p></td>
-<td><p><img src="G1.jpg" title="fig:BBC Micro Galaxias loading screen" alt="BBC Micro Galaxias loading screen" width="384" /><br />
+<td><p>![](./images/G1.jpg)
 <strong>BBC Micro <em>Galaxias</em> loading screen</strong><br />
 <em>Posted: 14:18, 30 Oct 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="G2.jpg" title="fig:BBC Micro Galaxias instructions screen" alt="BBC Micro Galaxias instructions screen" width="384" /><br />
+<td><p>![](./images/G2.jpg)
 <strong>BBC Micro <em>Galaxias</em> instructions screen</strong><br />
 <em>Posted: 14:18, 30 Oct 2011</em></p></td>
-<td><p><img src="G3.jpg" title="fig:BBC Micro Galaxias screenshot #1" alt="BBC Micro Galaxias screenshot #1" width="384" /><br />
+<td><p>![](./images/G3.jpg)
 <strong>BBC Micro <em>Galaxias</em> screenshot #1</strong><br />
 <em>Posted: 14:18, 30 Oct 2011</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="G4.jpg" title="fig:BBC Micro Galaxias screenshot #2" alt="BBC Micro Galaxias screenshot #2" width="384" /><br />
+<td><p>![](./images/G4.jpg)
 <strong>BBC Micro <em>Galaxias</em> screenshot #2</strong><br />
 <em>Posted: 14:18, 30 Oct 2011</em></p></td>
-<td><p><img src="G5.jpg" title="fig:BBC Micro Galaxias screenshot #3" alt="BBC Micro Galaxias screenshot #3" width="384" /><br />
+<td><p>![](./images/G5.jpg)
 <strong>BBC Micro <em>Galaxias</em> screenshot #3</strong><br />
 <em>Posted: 14:18, 30 Oct 2011</em></p></td>
 </tr>
@@ -144,15 +144,15 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="ProjectXMicroManLoadingScreen.png" title="fig:Project-X: The Micro Man Retro Software loading screen" alt="Project-X: The Micro Man Retro Software loading screen" width="320" /><br />
+<td><p>![](./images/ProjectXMicroManLoadingScreen.png)
 <strong>BBC Micro <em>Project-X: The Micro Man</em> loading screen</strong><br />
 <em>Posted: 17:40, 18 Feb 2012</em></p></td>
-<td><p><img src="ProjectXMicroMan1.png" title="fig:Project-X: The Micro Man instructions screen" alt="Project-X: The Micro Man instructions screen" width="320" /><br />
+<td><p>![](./images/ProjectXMicroMan1.png)
 <strong>BBC Micro <em>Project-X: The Micro Man</em> instructions screen</strong><br />
 <em>Posted: 15:04, 12 Feb 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="ProjectXMicroMan2.png" title="fig:Project-X: The Micro Man high score screen" alt="Project-X: The Micro Man high score screen" width="320" /><br />
+<td><p>![](./images/ProjectXMicroMan2.png)
 <strong>BBC Micro <em>Project-X: The Micro Man</em> screenshot #1</strong><br />
 <em>Posted: 15:05, 12 Feb 2012</em></p></td>
 <td><p> </p></td>
@@ -191,15 +191,15 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Ozone1.png" title="fig:Micro Man II: The O Zone Retro Software loading screen" alt="Micro Man II: The O Zone Retro Software loading screen" width="320" /><br />
+<td><p>![](./images/Ozone1.png)
 <strong>BBC Micro <em>Micro Man II: The O Zone</em> RS loading screen</strong><br />
 <em>Posted: 17:40, 17:37, 24 Jun 2012</em></p></td>
-<td><p><img src="Ozone2.png" title="fig:Micro Man II: The O Zone instructions screen" alt="Micro Man II: The O Zone instructions screen" width="320" /><br />
+<td><p>![](./images/Ozone2.png)
 <strong>BBC Micro <em>Micro Man II: The O Zone</em> instructions screen</strong><br />
 <em>Posted: 17:38, 24 Jun 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Ozone3.png" title="fig:Micro Man II: The O Zone high score screen" alt="Micro Man II: The O Zone high score screen" width="320" /><br />
+<td><p>![](./images/Ozone3.png)
 <strong>BBC Micro <em>Micro Man II: The O Zone</em> screenshot #1</strong><br />
 <em>Posted: 17:38, 24 Jun 2012</em></p></td>
 <td><p> </p></td>
@@ -221,6 +221,6 @@ A solution to the adventure is available [here](http://www.solutionarchive.com/g
 
 ##### Screenshots
 
-<img src="Subsunk1.png" title="fig:Subsunkloading screen" alt="Subsunkloading screen" width="320" />
+![](./images/Subsunk1.png)
 **BBC Micro *Subsunk* loading screen**
 *Posted: 17:40, 21:36, 2 Jul 2012*

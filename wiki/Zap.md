@@ -68,10 +68,10 @@ The reason the you can't see the player's ship at the start of this video, is be
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Zap0.png" title="fig:Title screen Posted: Jan 29, 2009" alt="Title screen Posted: Jan 29, 2009" width="375" /><br />
+<td><p>![](./images/Zap0.png)
 <strong>Title screen</strong><br />
 <em>Posted: Jan 29, 2009</em></p></td>
-<td><p><img src="Zap1.png" title="fig:In-game 1 Posted: Jan 29, 2009" alt="In-game 1 Posted: Jan 29, 2009" width="375" /><br />
+<td><p>![](./images/Zap1.png)
 <strong>In-game 1</strong><br />
 <em>Posted: Jan 29, 2009</em></p></td>
 </tr>
@@ -93,39 +93,39 @@ The reason the you can't see the player's ship at the start of this video, is be
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="Zap_BBC_Tape_Picture1.jpg" title="fig:Inlay for BBC Micro Cassette (front) Posted: Jun 6, 2009" alt="Inlay for BBC Micro Cassette (front) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Tape Picture1.jpg)
 <strong>Inlay for BBC Micro Cassette version (front)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
-<td><p><img src="Zap_BBC_Tape_Picture2.jpg" title="fig:Inlay for BBC Micro Cassette (back) Posted: Jun 6, 2009" alt="Inlay for BBC Micro Cassette (back) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Tape Picture2.jpg)
 <strong>Inlay for BBC Micro Cassette version (back)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Zap_BBC_Tape_Picture3.jpg" title="fig:Media for BBC Micro Cassette version Posted: Jun 6, 2009" alt="Media for BBC Micro Cassette version Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Tape Picture3.jpg)
 <strong>Media for BBC Micro Cassette version</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
-<td><p><img src="Zap_BBC_Disc_525_Picture1.jpg" title="fig:Inlay for BBC Micro 5.25&quot; Disc version (front) Posted: Jun 6, 2009" alt="Inlay for BBC Micro 5.25&quot; Disc version (front) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Disc 525 Picture1.jpg)
 <strong>Inlay for BBC Micro 5.25&quot; Disc version (front)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Zap_BBC_Disc_525_Picture2.jpg" title="fig:Inlay for BBC Micro 5.25&quot; Disc version (back) Posted: Jun 6, 2009" alt="Inlay for BBC Micro 5.25&quot; Disc version (back) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Disc 525 Picture2.jpg)
 <strong>Inlay for BBC Micro 5.25&quot; Disc version (back)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
-<td><p><img src="Zap_BBC_Disc_525_Picture3.jpg" title="fig:Media for BBC Micro 5.25&quot; Disc version Posted: Jun 6, 2009" alt="Media for BBC Micro 5.25&quot; Disc version Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap BBC Disc 525 Picture3.jpg)
 <strong>Media for BBC Micro 5.25&quot; Disc version</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="Zap_MasterCompact_Picture1.jpg" title="fig:Inlay for Master Compact 3.5&quot; Disc version (front) Posted: Jun 6, 2009" alt="Inlay for Master Compact 3.5&quot; Disc version (front) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap MasterCompact Picture1.jpg)
 <strong>Inlay for Master Compact 3.5&quot; Disc version (front)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
-<td><p><img src="Zap_MasterCompact_Picture2.jpg" title="fig:Inlay for Master Compact 3.5&quot; Disc version (back) Posted: Jun 6, 2009" alt="Inlay for Master Compact 3.5&quot; Disc version (back) Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap MasterCompact Picture2.jpg)
 <strong>Inlay for Master Compact 3.5&quot; Disc version (back)</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Zap_MasterCompact_Picture3.jpg" title="fig:Media for Master Compact 3.5&quot; Disc version Posted: Jun 6, 2009" alt="Media for Master Compact 3.5&quot; Disc version Posted: Jun 6, 2009" width="375" /><br />
+<td><p>![](./images/Zap MasterCompact Picture3.jpg)
 <strong>Media for Master Compact 3.5&quot; Disc version</strong><br />
 <em>Posted: Jun 6, 2009</em></p></td>
 </tr>

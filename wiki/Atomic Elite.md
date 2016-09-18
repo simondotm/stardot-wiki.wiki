@@ -147,111 +147,111 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AtomicElite1.png" title="fig:Atomic Elite loading screen" alt="Atomic Elite loading screen" /><br />
+<td><p>![](./images/AtomicElite1.png)
 <strong><em>Atomic Elite</em> loading screen</strong><br />
 <em>Posted: 10:16, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite2.png" title="fig:Atomic Elite loading screen" alt="Atomic Elite loading screen" /><br />
+<td><p>![](./images/AtomicElite2.png)
 <strong><em>Atomic Elite</em> loading screen</strong><br />
 <em>Posted: 10:16, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite3.png" title="fig:Atomic Elite load new commander" alt="Atomic Elite load new commander" /><br />
+<td><p>![](./images/AtomicElite3.png)
 <strong><em>Atomic Elite</em> load new commander</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicElite4.png" title="fig:Atomic Elite title screen" alt="Atomic Elite title screen" /><br />
+<td><p>![](./images/AtomicElite4.png)
 <strong><em>Atomic Elite</em> title screen</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite5.png" title="fig:Atomic Elite status" alt="Atomic Elite status" /><br />
+<td><p>![](./images/AtomicElite5.png)
 <strong><em>Atomic Elite</em> status</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite6.png" title="fig:Atomic Elite inventory" alt="Atomic Elite inventory" /><br />
+<td><p>![](./images/AtomicElite6.png)
 <strong><em>Atomic Elite</em> inventory</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicElite7.png" title="fig:Atomic Elite equip ship" alt="Atomic Elite equip ship" /><br />
+<td><p>![](./images/AtomicElite7.png)
 <strong><em>Atomic Elite</em> equip ship</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite8.png" title="fig:Atomic Elite galactic chart" alt="Atomic Elite galactic chart" /><br />
+<td><p>![](./images/AtomicElite8.png)
 <strong><em>Atomic Elite</em> galactic chart</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite9.png" title="fig:Atomic Elite local chart" alt="Atomic Elite local chart" /><br />
+<td><p>![](./images/AtomicElite9.png)
 <strong><em>Atomic Elite</em> local chart</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicElite10.png" title="fig:Atomic Elite data on system" alt="Atomic Elite data on system" /><br />
+<td><p>![](./images/AtomicElite10.png)
 <strong><em>Atomic Elite</em> data on system</strong><br />
 <em>Posted: 12:54, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite11.png" title="fig:Atomic Elite market prices" alt="Atomic Elite market prices" /><br />
+<td><p>![](./images/AtomicElite11.png)
 <strong><em>Atomic Elite</em> market prices</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite12.png" title="fig:Atomic Elite launch" alt="Atomic Elite launch" /><br />
+<td><p>![](./images/AtomicElite12.png)
 <strong><em>Atomic Elite</em> launch</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicElite13.png" title="fig:Atomic Elite Lave" alt="Atomic Elite Lave" /><br />
+<td><p>![](./images/AtomicElite13.png)
 <strong><em>Atomic Elite</em> Lave</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite14.png" title="fig:Atomic Elite Lave space station (rear view)" alt="Atomic Elite Lave space station (rear view)" /><br />
+<td><p>![](./images/AtomicElite14.png)
 <strong><em>Atomic Elite</em> Lave space station<br />
 (rear view)</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite15.png" title="fig:Atomic Elite Lave space station close up" alt="Atomic Elite Lave space station close up" /><br />
+<td><p>![](./images/AtomicElite15.png)
 <strong><em>Atomic Elite</em> Lave space station close up</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicElite16.png" title="fig:Atomic Elite hyperspace - Zaonce" alt="Atomic Elite hyperspace - Zaonce" /><br />
+<td><p>![](./images/AtomicElite16.png)
 <strong><em>Atomic Elite</em> hyperspace - Zaonce</strong><br />
 <em>Posted: 12:55, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite17.png" title="fig:Atomic Elite witchspace" alt="Atomic Elite witchspace" /><br />
+<td><p>![](./images/AtomicElite17.png)
 <strong><em>Atomic Elite</em> witchspace</strong><br />
 <em>Posted: 12:56, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite18.png" title="fig:Atomic Elite Zaonce" alt="Atomic Elite Zaonce" /><br />
+<td><p>![](./images/AtomicElite18.png)
 <strong><em>Atomic Elite</em> Zaonce</strong><br />
 <em>Posted: 12:56, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicElite19.png" title="fig:Atomic Elite asteroid in Zaonce system" alt="Atomic Elite asteroid in Zaonce system" /><br />
+<td><p>![](./images/AtomicElite19.png)
 <strong><em>Atomic Elite</em> asteroid in Zaonce system</strong><br />
 <em>Posted: 12:56, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite20.png" title="fig:Atomic Elite asteroid destruction in Zaonce system" alt="Atomic Elite asteroid destruction in Zaonce system" /><br />
+<td><p>![](./images/AtomicElite20.png)
 <strong><em>Atomic Elite</em> asteroid destruction<br />
 in Zaonce system</strong><br />
 <em>Posted: 12:56, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite21.png" title="fig:Atomic Elite asteroid bounty in Zaonce system" alt="Atomic Elite asteroid bounty in Zaonce system" /><br />
+<td><p>![](./images/AtomicElite21.png)
 <strong><em>Atomic Elite</em> asteroid bounty<br />
 in Zaonce system</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicElite22.png" title="fig:Atomic Elite attacking a Mamba" alt="Atomic Elite attacking a Mamba" /><br />
+<td><p>![](./images/AtomicElite22.png)
 <strong><em>Atomic Elite</em> attacking a Mamba</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite23.png" title="fig:Atomic Elite missile jammed!" alt="Atomic Elite missile jammed!" /><br />
+<td><p>![](./images/AtomicElite23.png)
 <strong><em>Atomic Elite</em> missile jammed!</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite24.png" title="fig:Atomic Elite pirates closing in" alt="Atomic Elite pirates closing in" /><br />
+<td><p>![](./images/AtomicElite24.png)
 <strong><em>Atomic Elite</em> pirates closing in</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicElite25.png" title="fig:Atomic Elite Cobra Mk III launches a missile" alt="Atomic Elite Cobra Mk III launches a missile" /><br />
+<td><p>![](./images/AtomicElite25.png)
 <strong><em>Atomic Elite</em> Cobra Mk III<br />
 launches a missile</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite26.png" title="fig:Atomic Elite Cobra Mk III destroyed but missile impact imminent" alt="Atomic Elite Cobra Mk III destroyed but missile impact imminent" /><br />
+<td><p>![](./images/AtomicElite26.png)
 <strong><em>Atomic Elite</em> Cobra Mk III destroyed<br />
 but missile impact imminent</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
-<td><p><img src="AtomicElite27.png" title="fig:Atomic Elite game over" alt="Atomic Elite game over" /><br />
+<td><p>![](./images/AtomicElite27.png)
 <strong><em>Atomic Elite</em> game over</strong><br />
 <em>Posted: 12:57, 18 Aug 2013</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicElite28.png" title="fig:Atomic Elite game over" alt="Atomic Elite game over" /><br />
+<td><p>![](./images/AtomicElite28.png)
 <strong><em>Atomic Elite</em> game over</strong><br />
 <em>Posted: 12:58, 18 Aug 2013</em></p></td>
 </tr>

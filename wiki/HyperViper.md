@@ -1,6 +1,6 @@
 # Hyper Viper by Kenton Price
 
-<img src="HyperViper_cassette_inlay.png" title="Hyper Viper cover by DaveM. Posted: Wed Jan 12, 2011 3:41 pm" alt="Hyper Viper cover by DaveM. Posted: Wed Jan 12, 2011 3:41 pm" width="375" />
+![](./images/HyperViper cassette inlay.png)
 
 ### Licence
 
@@ -70,34 +70,34 @@ With the complete source code available for this game, any of you talented coder
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="HyperViper_loader.png" title="fig:BBC Micro Hyper Viper loading screen" alt="BBC Micro Hyper Viper loading screen" width="320" /><br />
+<td><p>![](./images/HyperViper loader.png)
 <strong><em>BBC Micro Hyper Viper</em> loading screen</strong><br />
 <em>Posted: 13:34, 29 Jan 2011</em></p></td>
-<td><p><img src="HyperViper_Title_Screen.png" title="fig:BBC Micro Hyper Viper title screen" alt="BBC Micro Hyper Viper title screen" width="320" /><br />
+<td><p>![](./images/HyperViper Title Screen.png)
 <strong><em>BBC Micro Hyper Viper</em> title screen</strong><br />
 <em>Posted: 00:39, 21 Feb 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="HyperViper_High_Scores.png" title="fig:BBC Micro Hyper Viper high score screen" alt="BBC Micro Hyper Viper high score screen" width="320" /><br />
+<td><p>![](./images/HyperViper High Scores.png)
 <strong><em>BBC Micro Hyper Viper</em> high score screen</strong><br />
 <em>Posted: 00:38, 21 Feb 2011</em></p></td>
-<td><p><img src="HyperViper_Level_1.png" title="fig:BBC Micro Hyper Viper level 1 screen" alt="BBC Micro Hyper Viper level 1 screen" /><br />
+<td><p>![](./images/HyperViper Level 1.png)
 <strong><em>BBC Micro Hyper Viper</em> level 1 screen</strong><br />
 <em>Posted: 01:00, 20 Jan 2011</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="HyperViper_Level_2.png" title="fig:BBC Micro Hyper Viper level 2 screen" alt="BBC Micro Hyper Viper level 2 screen" /><br />
+<td><p>![](./images/HyperViper Level 2.png)
 <strong><em>BBC Micro Hyper Viper</em> level 2 screen</strong><br />
 <em>Posted: 01:00, 20 Jan 2011</em></p></td>
-<td><p><img src="HyperViper_Level_3.png" title="fig:BBC Micro Hyper Viper level 3 screen" alt="BBC Micro Hyper Viper level 3 screen" /><br />
+<td><p>![](./images/HyperViper Level 3.png)
 <strong><em>BBC Micro Hyper Viper</em> level 3 screen</strong><br />
 <em>Posted: 01:00, 20 Jan 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="HyperViper_Level_4.png" title="fig:BBC Micro Hyper Viper level 4 screen" alt="BBC Micro Hyper Viper level 4 screen" /><br />
+<td><p>![](./images/HyperViper Level 4.png)
 <strong><em>BBC Micro Hyper Viper</em> level 4 screen</strong><br />
 <em>Posted: 01:00, 20 Jan 2011</em></p></td>
-<td><p><img src="HyperViper_Level_5.png" title="fig:BBC Micro Hyper Viper level 5 screen" alt="BBC Micro Hyper Viper level 5 screen" /><br />
+<td><p>![](./images/HyperViper Level 5.png)
 <strong><em>BBC Micro Hyper Viper</em> level 5 screen</strong><br />
 <em>Posted: 01:00, 20 Jan 2011</em></p></td>
 </tr>
@@ -132,34 +132,34 @@ A new port of *Hyper Viper* to the Acorn Atom by Kees Van Oss was first showcase
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="AtomicHyperViper1.png" title="fig:Atomic Hyper Viper title screen" alt="Atomic Hyper Viper title screen" /><br />
+<td><p>![](./images/AtomicHyperViper1.png)
 <strong><em>Atomic Hyper Viper</em> title screen</strong><br />
 <em>Posted: 00:27, 03 Feb 2012</em></p></td>
-<td><p><img src="AtomicHyperViper2.png" title="fig:Atomic Hyper Viper high score screen" alt="Atomic Hyper Viper high score screen" /><br />
+<td><p>![](./images/AtomicHyperViper2.png)
 <strong><em>Atomic Hyper Viper</em> high score screen</strong><br />
 <em>Posted: 22:57, 13 Jul 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicHyperViper3.png" title="fig:Atomic Hyper Viper level 1 screen" alt="Atomic Hyper Viper level 1 screen" /><br />
+<td><p>![](./images/AtomicHyperViper3.png)
 <strong><em>Atomic Hyper Viper</em> level 1 screen</strong><br />
 <em>Posted: 22:57, 13 Jul 2011</em></p></td>
-<td><p><img src="AtomicHyperViper4.png" title="fig:Atomic Hyper Viper level 2 screen" alt="Atomic Hyper Viper level 2 screen" /><br />
+<td><p>![](./images/AtomicHyperViper4.png)
 <strong><em>Atomic Hyper Viper</em> level 2 screen</strong><br />
 <em>Posted: 22:58, 13 Jul 2011</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="AtomicHyperViperM1.png" title="fig:Atomic Hyper Viper monochrome title screen" alt="Atomic Hyper Viper monochrome title screen" /><br />
+<td><p>![](./images/AtomicHyperViperM1.png)
 <strong><em>Atomic Hyper Viper</em> mono title screen</strong><br />
 <em>Posted: 00:50, 03 Feb 2012</em></p></td>
-<td><p><img src="AtomicHyperViperM2.png" title="fig:Atomic Hyper Viper monochrome high score screen" alt="Atomic Hyper Viper monochrome high score screen" /><br />
+<td><p>![](./images/AtomicHyperViperM2.png)
 <strong><em>Atomic Hyper Viper</em> mono high score screen</strong><br />
 <em>Posted: 00:50, 03 Feb 2012</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="AtomicHyperViperM3.png" title="fig:Atomic Hyper Viper monochrome level 1 screen" alt="Atomic Hyper Viper monochrome level 1 screen" /><br />
+<td><p>![](./images/AtomicHyperViperM3.png)
 <strong><em>Atomic Hyper Viper</em> mono level 1 screen</strong><br />
 <em>Posted: 00:51, 03 Feb 2012</em></p></td>
-<td><p><img src="AtomicHyperViperM4.png" title="fig:Atomic Hyper Viper monochrome level 2 screen" alt="Atomic Hyper Viper monochrome level 2 screen" /><br />
+<td><p>![](./images/AtomicHyperViperM4.png)
 <strong><em>Atomic Hyper Viper</em> mono level 2 screen</strong><br />
 <em>Posted: 00:52, 03 Feb 2012</em></p></td>
 </tr>
@@ -179,34 +179,34 @@ COMING SOON
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="DragonCocoHyperViper1.png" title="fig:Dragon / CoCo Hyper Viper title screen" alt="Dragon / CoCo Hyper Viper title screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper1.png)
 <strong><em>Dragon / CoCo Hyper Viper</em> title screen</strong><br />
 <em>Posted: 11:41, 04 Aug 2011</em></p></td>
-<td><p><img src="DragonCocoHyperViper4.png" title="fig:Dragon / CoCo Hyper Viper high scores screen" alt="Dragon / CoCo Hyper Viper high scores screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper4.png)
 <strong><em>Dragon / CoCo Hyper Viper</em> high scores screen</strong><br />
 <em>Posted: 23:40, 08 Aug 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="DragonCocoHyperViper2.png" title="fig:Dragon / CoCo Hyper Viper level 1 screen" alt="Dragon / CoCo Hyper Viper level 1 screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper2.png)
 <strong><em>Dragon / CoCo Hyper Viper</em> level 1 screen</strong><br />
 <em>Posted: 11:42, 04 Aug 2011</em></p></td>
-<td><p><img src="DragonCocoHyperViper3.png" title="fig:Dragon / CoCo Hyper Viper level 2 screen" alt="Dragon / CoCo Hyper Viper level 2 screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper3.png)
 <strong><em>Dragon / CoCo Hyper Viper</em> level 2 screen</strong><br />
 <em>Posted: 23:27, 08 Aug 2011</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="DragonCocoHyperViper1Mono.png" title="fig:Dragon / CoCo Hyper Viper Mono title screen" alt="Dragon / CoCo Hyper Viper Mono title screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper1Mono.png)
 <strong><em>Dragon / CoCo Hyper Viper Mono</em> title screen</strong><br />
 <em>Posted: 00:19, 22 Aug 2011</em></p></td>
-<td><p><img src="DragonCocoHyperViper2Mono.png" title="fig:Dragon / CoCo Hyper Viper Mono high scores screen" alt="Dragon / CoCo Hyper Viper Mono high scores screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper2Mono.png)
 <strong><em>Dragon / CoCo Hyper Viper Mono</em> high scores screen</strong><br />
 <em>Posted: 00:20, 22 Aug 2011</em></p></td>
 </tr>
 <tr class="even">
-<td><p><img src="DragonCocoHyperViper3Mono.png" title="fig:Dragon / CoCo Hyper Viper Mono level 1 screen" alt="Dragon / CoCo Hyper Viper Mono level 1 screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper3Mono.png)
 <strong><em>Dragon / CoCo Hyper Viper Mono</em> level 1 screen</strong><br />
 <em>Posted: 00:21, 22 Aug 2011</em></p></td>
-<td><p><img src="DragonCocoHyperViper4Mono.png" title="fig:Dragon / CoCo Hyper Viper Mono level 2 screen" alt="Dragon / CoCo Hyper Viper Mono level 2 screen" /><br />
+<td><p>![](./images/DragonCocoHyperViper4Mono.png)
 <strong><em>Dragon / CoCo Hyper Viper Mono</em> level 2 screen</strong><br />
 <em>Posted: 00:22, 22 Aug 2011</em></p></td>
 </tr>

@@ -19,14 +19,14 @@ The hope is that one/some of the many capable hardware builders out there will v
 <tr class="odd">
 <td><div class="floatleft">
 <div class="figure">
-<img src="BeebSID_complete.JPG" title="&#39;&#39;&#39;BeebSID complete &#39; Posted: Tue December 29, 2009 23:25&#39;&#39;" alt="&#39;&#39;&#39;BeebSID complete &#39; Posted: Tue December 29, 2009 23:25&#39;&#39;" width="425" />
+![](./images/BeebSID complete.JPG)
 <p class="caption">'''BeebSID complete <em>'<br />
 </em>Posted: Tue December 29, 2009 23:25''</p>
 </div>
 </div></td>
 <td><div class="floatright">
 <div class="figure">
-<img src="BeebSID_Iss_2_PCB_Top.JPG" title="&#39;&#39;&#39;BeebSID Issue 2 Printed Circuit Board Design Top &#39; Posted: Tue December 01, 2009 22:00&#39;&#39;" alt="&#39;&#39;&#39;BeebSID Issue 2 Printed Circuit Board Design Top &#39; Posted: Tue December 01, 2009 22:00&#39;&#39;" width="425" />
+![](./images/BeebSID Iss 2 PCB Top.JPG)
 <p class="caption">'''BeebSID Issue 2 Printed Circuit Board Design Top <em>'<br />
 </em>Posted: Tue December 01, 2009 22:00''</p>
 </div>

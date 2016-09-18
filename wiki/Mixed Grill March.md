@@ -75,7 +75,7 @@ A [Development Diary](MixedGrillMarchBBCMicroDiary "wikilink") recording the det
 <table>
 <tbody>
 <tr class="odd">
-<td><p><img src="MixedGrillMarchloadingscreen.png" title="fig:BBC Micro loading screen Posted: Feb 27, 2012" alt="BBC Micro loading screen Posted: Feb 27, 2012" width="300" /><br />
+<td><p>![](./images/MixedGrillMarchloadingscreen.png)
 <strong>BBC Micro loading screen</strong><br />
 <em>Posted: Feb 27, 2012</em></p></td>
 <td><p>[[Image:mgm_title.png|320px|<em>BBC Micro WIP title screen<strong><br />

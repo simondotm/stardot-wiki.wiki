@@ -166,7 +166,7 @@
 <li>New Pop up menu on code editor. If right click over a label name (not neccasarily a label definition) then you get two options. &quot;Goto Label&quot; and &quot;Find all local references to label&quot;. Allowing you to quickly jump to you label definition or list all occurances of your label in your source code.
 <dl>
 
-<dd><img src="EditorlabelMenu.gif" title="fig:EditorlabelMenu.gif" alt="EditorlabelMenu.gif" />
+<dd>![](./images/EditorlabelMenu.gif)
 </dd>
 <dd><br />
 <br />
@@ -236,7 +236,7 @@
 <li>Search results now include the line the search term occurs in within
 <dl>
 
-<dd><img src="SearchResults.gif" title="fig:SearchResults.gif" alt="SearchResults.gif" />
+<dd>![](./images/SearchResults.gif)
 </dd>
 </dl></li>
 </ul></td>
