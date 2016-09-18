@@ -35,7 +35,7 @@ Nov 2011 - "*Midi 2 SID*"
 I try converting a midi file to run on the BBC SID chip. My very first test is a 3 channel Tetris tune. I convert the midi format into a 3 byte format: TIME, FREQ, CHANNEL. I also add a SID envelope editor so I can change the sound - the result sounds very BBC-ish, unfortunately not as impressive as the existing SIDs. There must be some other magic that makes existing SID tunes sound so good.
 
 <center>
-![](Midi2sid.jpg "Midi2sid.jpg")
+![](./images/Midi2sid.jpg "Midi2sid.jpg")
 
 </center>
 Dec 2011 - "*Proving the Game*"
@@ -89,7 +89,7 @@ Now I have all the elements - the cat and star sprites - I write the game in 'c'
 It's pretty simple - you have three stars - neutral, good and bad. Bad sucks energy from you, good boosts your energy. When you're out of energy the game ends. The time you survive is your score.
 
 <center>
-![](Pc_nyan.png "Pc_nyan.png")
+![](./images/Pc_nyan.png "Pc_nyan.png")
 
 </center>
 Jan-Feb 2012 - "*The Music*"
@@ -99,7 +99,7 @@ Jan-Feb 2012 - "*The Music*"
 I've got a program called Envelope Explorer as a way to test different pre-defined envelopes. I can select one for 64 envelopes to find the best match. I modify it a little to edit the envelope values and it plays a tune in the background so I can pick the best sounding envelopes.
 
 <center>
-![](Envexp.jpg "Envexp.jpg")
+![](./images/Envexp.jpg "Envexp.jpg")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sat 04 Feb 2012: Getting some Midi</span>
@@ -118,7 +118,7 @@ Get the music to loop correctly. Get it to play the intro only once.
 Experimenting with different envelopes for the SID tune. I write a program to test what the filter does. The Duty wave is quite good a making a buzzing type sound. The lowpass filter makes the sound less electronic and more 'natural' I notice existing SIDs will often change the cutoff frequency dynamically but I don't do that, I just have to select a cutoff frequency above all the notes in my particular track - in this case the bass track.
 
 <center>
-![](Sidplayerb.jpg "Sidplayerb.jpg")
+![](./images/Sidplayerb.jpg "Sidplayerb.jpg")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Tue 14 Feb 2012: SID File Creator</span>
@@ -141,7 +141,7 @@ Week 1: 14-19 Feb 2012 - "*Starting the Graphics*"
 To start I setup a Mode2 screen and load a picture into screen memory. Then I grab Steve O'Learys sprite routine from: <http://www.retrosoftware.co.uk/wiki/index.php/Basic_Sprite_plotter> and draw the cat sprite. As my pixels are double height I modify the routine to double space the lines. It's a real shame I can't put the video chip into some sort of line double mode - then drawing sprites would be twice as fast and I'll have lots of free memory - oh well... Then I add some keyboard reading so I can move the cat around the screen.
 
 <center>
-![](Nyan_2012_02_19.png "Nyan_2012_02_19.png")
+![](./images/Nyan_2012_02_19.png "Nyan_2012_02_19.png")
 
 </center>
 Week 2: 20-25 Feb 2012 - "*Writing the Game*"
@@ -319,14 +319,14 @@ I add a title page. As usual I run out of memory so I put in some very basic com
 I toggle bbc/sid play on the TAB key. Stop BBC sounds when I turn the SID on. I discover what happens if you scroll the start address in mode7:
 
 <center>
-![](Nyan_mode7.jpg "Nyan_mode7.jpg")
+![](./images/Nyan_mode7.jpg "Nyan_mode7.jpg")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sun 04 Mar 2012: HiScore Page</span>
 I add a hiscore entry page. As the OS isn't around anymore to do the key input I give it a three letter entry system to save space.
 
 <center>
-![](Nyan_enter.jpg "Nyan_enter.jpg")
+![](./images/Nyan_enter.jpg "Nyan_enter.jpg")
 
 </center>
 Week 4: 5-11 March 2012 - "*No Memory*"
@@ -336,14 +336,14 @@ Week 4: 5-11 March 2012 - "*No Memory*"
 I give up for trying to find any more memory - what a chore! - I remove the hiscores altogether to save memory.
 
 <center>
-![](Nyan_mem_2012_03_05.png "Nyan_mem_2012_03_05.png")
+![](./images/Nyan_mem_2012_03_05.png "Nyan_mem_2012_03_05.png")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Fri 09 Mar 2012: The End Page</span>
 I finish the 'top nyans' page. As I only store one hiscore entry now I change the hiscore name input to be serveral letters. To do this I have to add a 26 byte table to translate the letters A-Z into their inkey codes. To get some memory back I remove extra bytes from midibbc table as the BBC can only make a subset off all the 256 midi frequencies.
 
 <center>
-![](Nyan_endpage.jpg "Nyan_endpage.jpg")
+![](./images/Nyan_endpage.jpg "Nyan_endpage.jpg")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sat 10 Mar 2012: Start the Diary</span>
@@ -362,7 +362,7 @@ I improve the map2bmp program to color code the data (blue) and code (red) areas
 Where a \_ means code, a Capital means data and all other labels are ignored (loop, over, etc.) This makes it easy to tidy the code and data areas up and see large subroutines. The black pixels are free memory - there is a little sliver of black at page $2F00.
 
 <center>
-![](Nyan_mem_2012_03_11.png "Nyan_mem_2012_03_11.png")
+![](./images/Nyan_mem_2012_03_11.png "Nyan_mem_2012_03_11.png")
 
 </center>
 Week 5: 12-18 March 2012 - "*A Memory Breakthrough !*"
@@ -372,7 +372,7 @@ Week 5: 12-18 March 2012 - "*A Memory Breakthrough !*"
 The problem with memory has always been the large main sprite (18x21 bytes) with its twelve frames of animation. Why twelve you ask? Well that's how many their were in the original gif. In desperation I'm ready to rip some frames out when I discover that the actual cat animation repeats and has only six frames - this is absolutely terrific and results in a very large memory savings! Now I'll have room for all the additional game logic code I need to write to finish the game. The memory map is now looking a lot healthier.
 
 <center>
-![](Nyan_mem_2012_03_18.png "Nyan_mem_2012_03_18.png")
+![](./images/Nyan_mem_2012_03_18.png "Nyan_mem_2012_03_18.png")
 
 </center>
 Week 6: 19-24 March 2012 - "*Hardware Palette*"
@@ -401,7 +401,7 @@ Week 7: 26-1 April 2012 - "*Sound Disaster !*"
 The tune is still sounding strange sometimes on the BBC. I convert the notes into a BMP and immediately see that some midi notes are out of range on the BBCs chip that can only do a subset of the 128 midi frequencies 47-111 and the SID can only reach 105. To fix this I move all the notes up an Octave and now the music is finally correct.
 
 <center>
-![](Nyan_tune.png "Nyan_tune.png")
+![](./images/Nyan_tune.png "Nyan_tune.png")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sat 31 Mar 2012: Sounds on a real BBC</span>
@@ -452,24 +452,24 @@ It's very similar to the BBCs native sound command but I have two envelopes. Thi
 I'd prototyped them some days ago and now finally put them into the game. These have a bit more colour than before.
 
 <center>
-![](Nyan_title.jpg "Nyan_title.jpg")
+![](./images/Nyan_title.jpg "Nyan_title.jpg")
 
 </center>
 
 <center>
-![](End_page.jpg "End_page.jpg")
+![](./images/End_page.jpg "End_page.jpg")
 
 </center>
 
 <center>
-![](Hiscore_page.jpg "Hiscore_page.jpg")
+![](./images/Hiscore_page.jpg "Hiscore_page.jpg")
 
 </center>
 <span style="font-variant:small-caps; font-weight:bold;">Sat 07 Apr 2012: New Cat Sprites</span>
 The original cat was a bit white as the original palette didn't match the BBCs very well - I remap the original sprite by hand and the cat is far more colourful now.
 
 <center>
-![](Nyan_oldcat.png "fig:Nyan_oldcat.png") ![](Nyan_newcat.png "fig:Nyan_newcat.png")
+![](./images/Nyan_oldcat.png "fig:Nyan_oldcat.png") ![](./images/Nyan_newcat.png "fig:Nyan_newcat.png")
 
 </center>
 Week 9: 9-18 April 2012 - "*Odds and Ends*"
@@ -506,25 +506,25 @@ Week 10: 16-22 April 2012 - "*Sprite Tearing*"
 Almost finished but the sprite tearing isn't so good.Not sure what to do about that. I have a look at the other games here like Harry and Jungle but they don't seem to be doing anything to avoid tearing but they still look fine - strange.
 
 <center>
-![](Nyan_2012_04_20.png "Nyan_2012_04_20.png")
+![](./images/Nyan_2012_04_20.png "Nyan_2012_04_20.png")
 
 </center>
 I set the background palette to cyan at the start of vblank, dark blue when I start to draw the cat and magenta when I've finished (with STA $FE21) . This is a pretty good trick as it's really fast and easy to see. Drawing the cat takes a very long time - over half the frame! It is pretty big at 36x42 pixels.
 
 <center>
-![](Nyan_2012_04_21_timea.png "Nyan_2012_04_21_timea.png")
+![](./images/Nyan_2012_04_21_timea.png "Nyan_2012_04_21_timea.png")
 
 </center>
 I rewrite the draw routine to be a little faster. The blue area gets smaller as a result.
 
 <center>
-![](Nyan_2012_04_21_timeb.png "Nyan_2012_04_21_timeb.png")
+![](./images/Nyan_2012_04_21_timeb.png "Nyan_2012_04_21_timeb.png")
 
 </center>
 I add a timer interrupt which goes off on the y line after the cat. This is based on RTW's example: <http://www.retrosoftware.co.uk/wiki/index.php/How_to_do_the_smooth_vertical_scrolling> I set the timer in vblank to be a different amount depending on the y position of the cat. This removes the tear as the scanlines the cat is drawn at have already been refreshed. However the cat draw still takes a lot of time so you then can't avoid the tear sometimes.
 
 <center>
-![](Nyan_2012_04_21_timec.png "Nyan_2012_04_21_timec.png")
+![](./images/Nyan_2012_04_21_timec.png "Nyan_2012_04_21_timec.png")
 
 </center>
 

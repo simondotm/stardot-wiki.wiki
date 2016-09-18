@@ -35,7 +35,7 @@ The main things that the game needs to be playable is to have all of the alien w
 
 ### Downloads
 
-*21/06/2011:* [Jeltron-demo-beebasm-src.zip](Media:Jeltron-demo-beebasm-src.zip "wikilink") - modern updated GPL'd Jeltron BeebAsm source code, data, two line make.bat and Acorn DFS 5.25" SSD disc image
+*21/06/2011:* [Jeltron-demo-beebasm-src.zip](./images/Jeltron-demo-beebasm-src.zip "wikilink") - modern updated GPL'd Jeltron BeebAsm source code, data, two line make.bat and Acorn DFS 5.25" SSD disc image
 
 Here are the data files and the BeebAsm 1.4 source code for the Jeltron demo - I have included a disc image and .bat that will require your BeebAsm and BeebEm (any decent emulator should be OK) paths adding.
 
@@ -43,7 +43,7 @@ The original demo loads the data and then splats over the middle with code, so i
 
 PS I would like to thank RichTW for BeebAsm, it only took three hours to port from original BBC basic/asm to BeebAsm!
 
-*01/04/2011:* [JELTRON-demo-make.zip](Media:JELTRON-demo-make.zip "wikilink") - early disc image of the Jeltron demo incl. GPL'd original source code (Acorn DFS 5.25" SSD image)
+*01/04/2011:* [JELTRON-demo-make.zip](./images/JELTRON-demo-make.zip "wikilink") - early disc image of the Jeltron demo incl. GPL'd original source code (Acorn DFS 5.25" SSD image)
 
 *To build:*
 
@@ -60,7 +60,7 @@ to build R.Data.
 `*LOAD` `R.Data`
 `*RTYPE`
 
-*01/04/2011:* [JELTRON.zip](Media:JELTRON.zip "wikilink") - early disc image of the Jeltron demo (Acorn DFS 5.25" SSD image)
+*01/04/2011:* [JELTRON.zip](./images/JELTRON.zip "wikilink") - early disc image of the Jeltron demo (Acorn DFS 5.25" SSD image)
 
 ### Sample Screenshots
 

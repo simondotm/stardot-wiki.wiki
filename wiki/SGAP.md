@@ -71,8 +71,8 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 
 ##### Downloads
 
-[*Galaxias* BBC micro port, release B27](Media:GalaxiasB27.zip "wikilink") - DFS disc version incl. database for The Quill
-Created from: [*Galaxias* textual data output](Media:GalaxiasUnPAWSOutput.zip "wikilink") from [UnPAWS](http://www.ifarchive.org/indexes/if-archiveXprogrammingXquill.html) tool used with the [original Spectrum *Galaxias*](http://www.worldofspectrum.org/infoseekid.cgi?id=0006344) database
+[*Galaxias* BBC micro port, release B27](./images/GalaxiasB27.zip "wikilink") - DFS disc version incl. database for The Quill
+Created from: [*Galaxias* textual data output](./images/GalaxiasUnPAWSOutput.zip "wikilink") from [UnPAWS](http://www.ifarchive.org/indexes/if-archiveXprogrammingXquill.html) tool used with the [original Spectrum *Galaxias*](http://www.worldofspectrum.org/infoseekid.cgi?id=0006344) database
 
 ##### Port Details
 
@@ -121,8 +121,8 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 
 ##### Downloads
 
-[*Project-X: The Micro Man* BBC micro port, release B25](Media:ProjectXMicroManB25.zip "wikilink") - DFS disc version incl. database for The Quill
-Created from: [*Project-X: The Micro Man* textual data output](Media:ProjectXMicroManUnPAWSOutput.zip "wikilink") from [UnPAWS](http://www.ifarchive.org/indexes/if-archiveXprogrammingXquill.html) tool used with the [original Spectrum *Project-X: The Micro Man*](http://www.worldofspectrum.org/infoseekid.cgi?id=0006828) database
+[*Project-X: The Micro Man* BBC micro port, release B25](./images/ProjectXMicroManB25.zip "wikilink") - DFS disc version incl. database for The Quill
+Created from: [*Project-X: The Micro Man* textual data output](./images/ProjectXMicroManUnPAWSOutput.zip "wikilink") from [UnPAWS](http://www.ifarchive.org/indexes/if-archiveXprogrammingXquill.html) tool used with the [original Spectrum *Project-X: The Micro Man*](http://www.worldofspectrum.org/infoseekid.cgi?id=0006828) database
 
 ##### Port Details
 
@@ -167,7 +167,7 @@ A solution to the adventure is available [here](http://www.the-tipshop.co.uk/cgi
 
 ##### Downloads
 
-[*Micro Man II: The O Zone* BBC micro port, release B22](Media:Ozone_B22.zip "wikilink") - DFS disc version incl. database for The Quill
+[*Micro Man II: The O Zone* BBC micro port, release B22](./images/Ozone_B22.zip "wikilink") - DFS disc version incl. database for The Quill
 
 ##### Scenario
 

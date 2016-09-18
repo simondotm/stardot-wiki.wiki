@@ -21,10 +21,10 @@ The target platform is to run the games with the new engine on an unexpanded BBC
 
 ##### Downloads
 
-*[Lone Survivor](Media:Lone_Survivor.zip "wikilink") SAGA rework beta* - 14 Feb 2011
+*[Lone Survivor](./images/Lone_Survivor.zip "wikilink") SAGA rework beta* - 14 Feb 2011
 .ssd containing the data file ($.LS) and the reworked engine ($.ENGINE), plus the raw .dat file if you want to play it with ScottFree.
 
-*[10 Little Indians, Perseus and Andromeda and Waxworks](Media:Saga.zip "wikilink") Master 128-only SAGA rework alpha* - 08 Jun 2011
+*[10 Little Indians, Perseus and Andromeda and Waxworks](./images/Saga.zip "wikilink") Master 128-only SAGA rework alpha* - 08 Jun 2011
 .ssd containing the game data file (G.FILE) and the line drawn graphics (L.FILE). Warning: here be bugs! To run a game, do:
 
     *LOAD G.FILE

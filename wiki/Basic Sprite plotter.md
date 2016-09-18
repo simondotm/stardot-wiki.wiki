@@ -307,8 +307,8 @@ LookUpTable640 (download below if required)
 Downloads
 ---------
 
-[The enitre Swift Project](Media:Swift_CodeNameDroid.zip "wikilink") (Highly recommended, just load into Swift and run ! )
+[The enitre Swift Project](./images/Swift_CodeNameDroid.zip "wikilink") (Highly recommended, just load into Swift and run ! )
 
-[ LookUpTable640](Media:Swift_SpritePlotter_LookUpTable640.zip "wikilink") ( 640 times look up table)
+[ LookUpTable640](./images/Swift_SpritePlotter_LookUpTable640.zip "wikilink") ( 640 times look up table)
 
-[Sprite data](Media:Swift_SpritePlotter_DroidSprites.zip "wikilink") (The sample sprites)
+[Sprite data](./images/Swift_SpritePlotter_DroidSprites.zip "wikilink") (The sample sprites)

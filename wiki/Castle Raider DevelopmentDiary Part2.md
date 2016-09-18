@@ -23,7 +23,7 @@ The images below show the problem: the initial view of the level looks fine but,
 
 |                                                                                                     |                                                                                                 |
 |-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| ![Correctly drawn bank 1 screen.](2013-04-14-misdraw1.png "Correctly drawn bank 1 screen.")         | ![Incorrectly drawn bank 2 screen.](2013-04-14-misdraw2.png "Incorrectly drawn bank 2 screen.") |
+| ![Correctly drawn bank 1 screen.](./images/2013-04-14-misdraw1.png "Correctly drawn bank 1 screen.")         | ![Incorrectly drawn bank 2 screen.](./images/2013-04-14-misdraw2.png "Incorrectly drawn bank 2 screen.") |
 | **The start of a level correctly drawn on bank 1 (left), but incorrectly drawn on bank 2 (right).** |
 
 So, this is the next challenge. I aim to dig into it in the next day or so.
@@ -47,7 +47,7 @@ I'm not terribly happy with the jumping motion in the game at the moment. I mana
 
 |                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------|
-| ![Another character out for a test run.](2013-04-15-alt-character.png "Another character out for a test run.") |
+| ![Another character out for a test run.](./images/2013-04-15-alt-character.png "Another character out for a test run.") |
 | **Another character out for a test run.**                                                                      |
 
 I'm starting to think about giving the player a choice of characters, so I'm experimenting with an alternative set of character sprites. In the cassette version, at least, this choice will be made during loading, as it was in Superior Software's Citadel. Other versions, if they eventually appear may allow the player to choose before each new game.
@@ -70,7 +70,7 @@ While in the process of figuring out how to place monsters on the level, I tarte
 
 |                                                                              |
 |------------------------------------------------------------------------------|
-| ![An updated panel design.](Panel-2013-04-23.png "An updated panel design.") |
+| ![An updated panel design.](./images/Panel-2013-04-23.png "An updated panel design.") |
 | **An updated panel design.**                                                 |
 
 #### Backtracking (2013-04-29)
@@ -99,7 +99,7 @@ The monsters were appearing in unexpected places, even when the monster data was
 
 |                                                                                    |
 |------------------------------------------------------------------------------------|
-| ![Part of the updated map.](2013-05-13-map-update2.png "Part of the updated map.") |
+| ![Part of the updated map.](./images/2013-05-13-map-update2.png "Part of the updated map.") |
 | **Part of the updated map.**                                                       |
 
 #### Monster Taming Part 1 (2013-05-16)
@@ -110,7 +110,7 @@ After a detour in which the new encoding played pretty badly with the existing w
 
 |                                                                                             |
 |---------------------------------------------------------------------------------------------|
-| ![Two monsters show up for work.](2013-05-17-monsters.png "Two monsters show up for work.") |
+| ![Two monsters show up for work.](./images/2013-05-17-monsters.png "Two monsters show up for work.") |
 | **Two monsters show up for work.**                                                          |
 
 At the moment, the monsters appear fairly reliably as the player's character runs to the right, but sometimes fail to show up when returning to the left. There's probably a case that I've missed in the span traversal code. Hopefully it won't be too much work to track down.
@@ -121,7 +121,7 @@ When monsters appear on the edge of the screen, they are registered in a table t
 
 |                                                                       |
 |-----------------------------------------------------------------------|
-| ![Uh oh, what's that?](2013-05-19-monsters.png "Uh oh, what's that?") |
+| ![Uh oh, what's that?](./images/2013-05-19-monsters.png "Uh oh, what's that?") |
 | **Uh oh, what's that?**                                               |
 
 One problem we have to deal with is ensuring that monsters are created before the player encounters them so that they can be plotted partially as they enter the screen, and delete them after they have completely left the screen. This is all fairly easy to imagine in principle, but slightly more work to put into practice. The right hand side of the screen is easy to deal with - when we set up the scrolling routines, we can pretend that the screen is slightly wider than 40 columns and calculate the appropriate span index and offsets to this edge. The left hand side is slightly more difficult to handle because we can't position the initial location of the edge in a span that precedes the first monster span in the level - it doesn't exist! Following some attempts to find a complex solution to this problem, the simple solution presented itself: just insert a two column initial span into the monster span data! This caused some quirks - the indices into the on-screen monster table need to be set to appropriate values to work around the initial empty span - but seems to work as expected.
@@ -136,7 +136,7 @@ Now that monsters enter and leave the screen cleanly, it is time to make them mo
 
 Since the scrolling code relied on the Electron's ULA, it wouldn't run on the BBC Micro. I wondered how much work it would be to do the same bank switching trick on the Beeb and it turned out to be easy to swap out the Electron code for some to access the 6845 registers via the SHEILA memory-mapped addresses. The game runs faster and more smoothly on the Beeb, as you might expect, but not *that* much faster. A diligent programmer would use the facilities provided by the 6845 in a more effective way for a Beeb version, of course.
 
-To demonstrate the current state of the game, I've made a new demo for people to try out: [CastleRaider-demo3.zip](Media:CastleRaider-demo3.zip "wikilink"). It contains UEF files for both the Electron and BBC Micro versions of the game. I may merge these versions at some point in the future and do some run-time checks to see which machine the user is running the game on. We'll see.
+To demonstrate the current state of the game, I've made a new demo for people to try out: [CastleRaider-demo3.zip](./images/CastleRaider-demo3.zip "wikilink"). It contains UEF files for both the Electron and BBC Micro versions of the game. I may merge these versions at some point in the future and do some run-time checks to see which machine the user is running the game on. We'll see.
 
 #### Misbehaving Monsters (2013-05-23)
 
@@ -158,7 +158,7 @@ As if I don't have my hands full with keeping track of monsters and putting toge
 
 |                                                                                          |
 |------------------------------------------------------------------------------------------|
-| ![Be careful what you step on.](2013-09-28-breakable.png "Be careful what you step on.") |
+| ![Be careful what you step on.](./images/2013-09-28-breakable.png "Be careful what you step on.") |
 | **Be careful what you step on.**                                                         |
 
 I also wanted to implement an additional feature with the portals, so that different areas feature slightly different colour palettes, like I did for each screen in Jungle Journey. Since I've already implemented machine-specific routines for bank switching, I've now implemented a palette switching routine for the Electron version; the BBC routine will have to wait for the time being.
@@ -171,7 +171,7 @@ The latest features are good to have, as long as there's a convenient way to add
 
 |                                                                     |
 |---------------------------------------------------------------------|
-| ![Exploring a cellar.](2013-09-29-cellar.png "Exploring a cellar.") |
+| ![Exploring a cellar.](./images/2013-09-29-cellar.png "Exploring a cellar.") |
 | **Exploring a cellar.**                                             |
 
 The game now involves exploration of different levels which are accessed from the main game map. Each of these might also lead to other levels, or back to the main map, or to parts of the same level. This should result in a less linear structure to the gameplay.
@@ -188,7 +188,7 @@ After changing some sprites to make the basement level look nice, I looked at a 
 
 |                                                                                          |
 |------------------------------------------------------------------------------------------|
-| ![The dungeon under the castle.](2013-10-07-dungeon.png "The dungeon under the castle.") |
+| ![The dungeon under the castle.](./images/2013-10-07-dungeon.png "The dungeon under the castle.") |
 | **The dungeon under the castle.**                                                        |
 
 Looking at monsters again, it seemed like a good idea to get them to move towards the player's character when they appear on screen. This turned out to be fairly easy to implement, as was a change to the editor to allow the axis of motion to be set on a per-monster basis; the latter was already supported by the underlying level data structure. The monsters still have one problematic feature to resolve, involving their habit of moving through scenery when just off the left hand side of the screen. This will require a more careful look at the tile checking routine, but more memory savings will be required before that can happen.
@@ -199,7 +199,7 @@ I haven't done much about the monster movement problem; just trying to make time
 
 |                                                                        |
 |------------------------------------------------------------------------|
-| ![Interior decoration.](2013-10-27-colours.png "Interior decoration.") |
+| ![Interior decoration.](./images/2013-10-27-colours.png "Interior decoration.") |
 | **Interior decoration.**                                               |
 
 I've also played around a bit with colour schemes and the use of tiles in certain levels. Unfortunately, there aren't many colour combinations that work very well with the fixed black, red and yellow palette that the game uses, but magenta can be used with red to create a darker purple that looks fairly good, if you like that kind of colour. Further experimentation will have to occur, though I'm not too hopeful that I'll find any really good combinations.

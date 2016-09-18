@@ -37,26 +37,26 @@ Nature has reclaimed parts of the castle, its ruins crumbling in places and craw
 
 ##### Downloads
 
--   Updated release (version 1.0.4): [CastleRaider-1.0.4.zip](Media:CastleRaider-1.0.4.zip "wikilink")
+-   Updated release (version 1.0.4): [CastleRaider-1.0.4.zip](./images/CastleRaider-1.0.4.zip "wikilink")
     -   Removed support for using upward motion on the joystick to jump. The fire button should work fine.
     -   Tidied up code to prevent user input after the character's demise.
     -   Added a little secret area.
--   Updated release (version 1.0.3): [CastleRaider-1.0.3.zip](Media:CastleRaider-1.0.3.zip "wikilink")
+-   Updated release (version 1.0.3): [CastleRaider-1.0.3.zip](./images/CastleRaider-1.0.3.zip "wikilink")
     -   Added a ROM cartridge version for the Electron.
     -   Added a ROM image for the BBC Micro.
--   Updated release (version 1.0.2): [CastleRaider-1.0.2.zip](Media:CastleRaider-1.0.2.zip "wikilink")
+-   Updated release (version 1.0.2): [CastleRaider-1.0.2.zip](./images/CastleRaider-1.0.2.zip "wikilink")
     -   *Added informational chunks to the UEF files. The disk images are unchanged.*
--   Updated release (version 1.0.1): [CastleRaider-1.0.1.zip](Media:CastleRaider-1.0.1.zip "wikilink")
+-   Updated release (version 1.0.1): [CastleRaider-1.0.1.zip](./images/CastleRaider-1.0.1.zip "wikilink")
     -   *Updated the UEF files so they can be converted to WAV files that load successfully on real hardware.*
--   First release (version 1.0.0): [CastleRaider-1.0.0.zip](Media:CastleRaider-1.0.0.zip "wikilink")
+-   First release (version 1.0.0): [CastleRaider-1.0.0.zip](./images/CastleRaider-1.0.0.zip "wikilink")
 
 ##### Screenshots
 
 |                                                                                |                                                               |
 |--------------------------------------------------------------------------------|---------------------------------------------------------------|
-| ![The in-game title screen.](2014-11-30-title.png "The in-game title screen.") | ![The game itself.](2014-11-30-action.png "The game itself.") |
+| ![The in-game title screen.](./images/2014-11-30-title.png "The in-game title screen.") | ![The game itself.](./images/2014-11-30-action.png "The game itself.") |
 | **The in-game title screen.**                                                  | **The game itself.**                                          |
-| ![Exploring the basement.](2014-11-30-basement.png "Exploring the basement.")  | ![In the dungeon.](2014-11-30-dungeon.png "In the dungeon.")  |
+| ![Exploring the basement.](./images/2014-11-30-basement.png "Exploring the basement.")  | ![In the dungeon.](./images/2014-11-30-dungeon.png "In the dungeon.")  |
 | **Exploring the basement.**                                                    | **In the dungeon.**                                           |
 
 ##### Inlays
@@ -69,9 +69,9 @@ Cassette inlays for both the Acorn Electron and BBC Model B versions of the game
 
 A number of demos and pre-releases were made available. Here are some of the most recent ones:
 
--   Third pre-release: [CastleRaider-prerelease3.zip](Media:CastleRaider-prerelease3.zip "wikilink")
--   Second pre-release: [CastleRaider-prerelease2.zip](Media:CastleRaider-prerelease2.zip "wikilink")
--   First pre-release: [CastleRaider-prerelease1.zip](Media:CastleRaider-prerelease1.zip "wikilink")
+-   Third pre-release: [CastleRaider-prerelease3.zip](./images/CastleRaider-prerelease3.zip "wikilink")
+-   Second pre-release: [CastleRaider-prerelease2.zip](./images/CastleRaider-prerelease2.zip "wikilink")
+-   First pre-release: [CastleRaider-prerelease1.zip](./images/CastleRaider-prerelease1.zip "wikilink")
 
 ##### Source Code
 

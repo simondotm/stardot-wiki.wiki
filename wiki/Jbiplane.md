@@ -4,7 +4,7 @@ jBiplane
 -   jBiplane is a "new" homebrew interpretation of Bip, a popular two player public domain game on the Amiga in the early 90s.
 
 [Discuss jBiplane](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=905)
-![](NEWBPHI_sml.png "fig:NEWBPHI_sml.png")
+![](./images/NEWBPHI_sml.png "fig:NEWBPHI_sml.png")
 
 ### Download the game
 

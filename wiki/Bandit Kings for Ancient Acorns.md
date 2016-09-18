@@ -90,7 +90,7 @@ Got sidetracked again, but this time a I suppose it was a constructive distracti
 
 While checking the artwork on BKOAC I noticed it is actually built up from the same 8 color scheme as the Beeb uses. So I did some experiments how that would look.
 
-![](swift.png "swift.png")
+![](./images/swift.png "swift.png")
 
 Actually It's pretty cool, but the hexes will be squashed and way to big in my view.
 

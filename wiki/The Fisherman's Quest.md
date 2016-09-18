@@ -47,7 +47,7 @@ http://www.retrosoftware.co.uk/???
 
 This is a very early working demo of a split screen page.
 
-![](dragon4.jpg "dragon4.jpg")
+![](./images/dragon4.jpg "dragon4.jpg")
 
 ### Diary
 

@@ -43,11 +43,11 @@ http://www.retrosoftware.co.uk/???
 
 {{\#ev:youtube|Mexfyc6qZ1w}}
 *Posted: Tue Jan 01, 2008 11:46 pm*
-![](TheTwoTowers1.jpg "fig:TheTwoTowers1.jpg")
+![](./images/TheTwoTowers1.jpg "fig:TheTwoTowers1.jpg")
 *Posted: Mon Dec 31, 2007 2:08 pm*
-![](TheTwoTowers2.jpg "fig:TheTwoTowers2.jpg")
+![](./images/TheTwoTowers2.jpg "fig:TheTwoTowers2.jpg")
 *Posted: Mon Dec 31, 2007 2:08 pm*
-![](TheTwoTowers3.jpg "fig:TheTwoTowers3.jpg")
+![](./images/TheTwoTowers3.jpg "fig:TheTwoTowers3.jpg")
 *Posted: Mon Dec 31, 2007 2:08 pm*
 {{\#ev:youtube|jpHn8\_0fUbo}}
 *Posted: Thu Dec 27, 2007 1:39 pm*

@@ -1,4 +1,4 @@
-![Beginnings of the monster editor...](MonsterEditor.png "Beginnings of the monster editor...")
+![Beginnings of the monster editor...](./images/MonsterEditor.png "Beginnings of the monster editor...")
 
 3rd December 2010
 -----------------

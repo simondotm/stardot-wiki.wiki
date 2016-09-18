@@ -19,23 +19,23 @@ The BBC Micro version of the game will not be a 100% accurate remake of the orig
 ### Downloads
 
 ***The Search For The Lost Football***
-[12th March 2008: Very early developmental version for testing purposes](Media:Football_pre.zip "wikilink").
+[12th March 2008: Very early developmental version for testing purposes](./images/Football_pre.zip "wikilink").
 
-[18th March 2008: Early developmental version for testing purposes](Media:Football_pre2.zip "wikilink").
+[18th March 2008: Early developmental version for testing purposes](./images/Football_pre2.zip "wikilink").
 
-[28th March 2008: Early developmental version for testing purposes](Media:Football_pre3.zip "wikilink").
+[28th March 2008: Early developmental version for testing purposes](./images/Football_pre3.zip "wikilink").
 
-[6th July 2009: Early developmental version for testing purposes](Media:Football_pre4.zip "wikilink").
+[6th July 2009: Early developmental version for testing purposes](./images/Football_pre4.zip "wikilink").
 
-[1st February 2011: Early developmental version for testing purposes](Media:Football_pre5.zip "wikilink").
+[1st February 2011: Early developmental version for testing purposes](./images/Football_pre5.zip "wikilink").
 
 ### Sample Screenshots
 
 An early developmental screen shot:
-![](Football_screenshot1.png "fig:Football_screenshot1.png")
+![](./images/Football_screenshot1.png "fig:Football_screenshot1.png")
 
 Another early developmental screen shot:
-![](Football_screenshot2.png "fig:Football_screenshot2.png")
+![](./images/Football_screenshot2.png "fig:Football_screenshot2.png")
 
 ### Change Log
 

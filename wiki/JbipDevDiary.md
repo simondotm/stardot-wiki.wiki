@@ -1,7 +1,7 @@
 JBiplane Development Diary
 ==========================
 
-![](Jbipwipscreenshot180.png "Jbipwipscreenshot180.png")
+![](./images/Jbipwipscreenshot180.png "Jbipwipscreenshot180.png")
 
 December 2013
 -------------
@@ -15,7 +15,7 @@ I remember thinking “I’d like smooth animation”. My immediate decision at 
 
 |                                                                  |
 |------------------------------------------------------------------|
-| ![](EarlyattemptPlaneSprites.png "EarlyattemptPlaneSprites.png") |
+| ![](./images/EarlyattemptPlaneSprites.png "EarlyattemptPlaneSprites.png") |
 | **Early sprite attempts in Mode 1.**                             |
 
 Head scratching
@@ -32,7 +32,7 @@ I redrew all my sprites and changed from Mode 1 to Mode 5. This was reasonbly st
 
 |                                                        |
 |--------------------------------------------------------|
-| ![](Planesprite.png "Planesprite.png")                 |
+| ![](./images/Planesprite.png "Planesprite.png")                 |
 | **Mode 5 sprites - 1 + 3 offsets for each direction.** |
 
 The main inefficiency was needless XY ord calculations. In my previous game, I didn’t actually have any sprites. I was just drawing a line (the snake) .. a couple of pixels appended to the head of the snake. I was (ab)using a very handy example routine [example routine](http://www.retrosoftware.co.uk/wiki/index.php/Calculate_Screen_Address). The routine gave me the X Y coordinate of a byte’s worth of pixels. While using the same routine in my new game, I was calling it for every byte I was plotting or erasing. This used A LOT of CPU cycles. This is BAD for plotting sprites on old and comparatively slow computers. To get flicker free sprites, you need to have erased and plotted a sprite before the monitor/TV scanline passes where the sprite is on screen. The screen is redrawn 50 times a second.. and there aren’t many CPU cycles between refreshes of the screen (at least by modern computing standards).
@@ -40,7 +40,7 @@ The main inefficiency was needless XY ord calculations. In my previous game, I d
 Dim bulb
 --------
 
-![](Dimbulbpic.png  "Dimbulbpic.png ")
+![](./images/Dimbulbpic.png  "Dimbulbpic.png ")
 
 Christmas 2013 was approaching. I scratched my head even more (I was probably wearing out a patch of hair on my head at this point!)
 

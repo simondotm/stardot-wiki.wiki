@@ -49,7 +49,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Chuckie Egg Acorn Atom disc/tape images and 2500AD cross compiler 6502 version assembler source code](Media:Atom_Chuckie_Egg.zip "wikilink")
+[Chuckie Egg Acorn Atom disc/tape images and 2500AD cross compiler 6502 version assembler source code](./images/Atom_Chuckie_Egg.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game, in colour and monochrome. Read the included Readme.txt file for more info.
 

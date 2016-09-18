@@ -76,15 +76,15 @@ in BBC interpreter?</p></th>
 ***BBC Micro Z-Machine Interpreter alpha - BASIC program on disk image***
 *(BBC BASIC, requires ARM co-processor to run)*
 Latest "unofficial" release.
-<http://www.g7jjf.com/progs/zmach.zip> ([local mirror](Media:Zmach.zip "wikilink"))
+<http://www.g7jjf.com/progs/zmach.zip> ([local mirror](./images/Zmach.zip "wikilink"))
 
 ***BBC Micro Z-Machine Interpreter beta - prototype combined ROM image on disk image***
 *(6502 assembled machine code, all V3 opcodes implemented)*
-<http://www.g7jjf.com/progs/zcode.zip> ([local mirror](Media:Zcode.zip "wikilink"))
+<http://www.g7jjf.com/progs/zcode.zip> ([local mirror](./images/Zcode.zip "wikilink"))
 
 ***BBC Micro Z-Machine Interpreter - v1.0 GPL source code and binary executables for v3 and v5 ROMs***
 Latest release.
-([v1.0 release zip archive](Media:Bbcmicroz-machineinterpreter-1.0.zip "wikilink"))
+([v1.0 release zip archive](./images/Bbcmicroz-machineinterpreter-1.0.zip "wikilink"))
 
 ### Sample Screenshots
 

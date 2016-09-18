@@ -23,7 +23,7 @@ Progress has been fairly sporadic up until now but I'm hoping to finish it event
 
 ##### Downloads
 
-[*Beeb Jack* early WIP demo of game engine: .ssd disc image](Media:Beebjackj20130810.zip "wikilink")
+[*Beeb Jack* early WIP demo of game engine: .ssd disc image](./images/Beebjackj20130810.zip "wikilink")
 
 A quick tech demo for the BBC Micro - lots of rough edges, but includes all the levels and platform collision detection.
 

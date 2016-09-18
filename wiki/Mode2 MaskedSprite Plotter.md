@@ -25,7 +25,7 @@ The code and data has been written in vanilla P65 with only the includes being S
 Demo screen shot
 ----------------
 
-![](SpritePlotDemo.png "SpritePlotDemo.png")
+![](./images/SpritePlotDemo.png "SpritePlotDemo.png")
 
 Code
 ----
@@ -726,4 +726,4 @@ The Boot File
 Downloads
 ---------
 
-[The enitre Swift Project](Media:Mode2SpritePlotter.zip "wikilink") (Highly recommended, just load into Swift and run !, contains all files you need even if not running in Swift )
+[The enitre Swift Project](./images/Mode2SpritePlotter.zip "wikilink") (Highly recommended, just load into Swift and run !, contains all files you need even if not running in Swift )

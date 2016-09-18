@@ -50,7 +50,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Repton Acorn Atom disc/tape images](Media:repton.zip "wikilink")
+[Repton Acorn Atom disc/tape images](./images/repton.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game. Read the included Readme.txt file for more info.
 

@@ -10,14 +10,14 @@ Legendary text adventure developer, *Infocom*, designed their games to run as a 
 This project aims to port the Z-Machine Interpreter to the BBC Micro, allowing you to run most of the non-graphical Infocom back-catalogue of games, as well as many modern adventures created with Inform. Inform 6 can also be used to write your own v3 games which can then be played on the BBC Micro.
 
 [Discuss BBC Micro Z-Machine Interpreter or Inform / Z-Machine v1.1 (Infocom v3) Development Environment](http://www.retrosoftware.co.uk/forum/viewforum.php?f=30)
-![](BBCModelBZMachineInterpreter-zorkIz3.png "fig:BBCModelBZMachineInterpreter-zorkIz3.png") <img src="z-machineinterpreterv3logo.png" title="fig:BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" alt="BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" width="400" height="94" />
+![](./images/BBCModelBZMachineInterpreter-zorkIz3.png "fig:BBCModelBZMachineInterpreter-zorkIz3.png") <img src="z-machineinterpreterv3logo.png" title="fig:BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" alt="BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter" width="400" height="94" />
 === [BBC Micro Z-Machine v1.1 (Infocom v3) Interpreter](BBC_Micro_Z-Machine_Interpreter_v3 "wikilink") === *Target Systems:* **BBC Microcomputer**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)
 *Developed in:* BBC BASIC (prototype), 6502 assembler
 Interactive fiction / text adventure interpreter for running Infocom v3-only Z-Code / Inform games
 including 24 from *Infocom* such as *Zork I* and *Hitchhiker's Guide to the Galaxy* as well as home-brew
 fan creations.
-![](BBCMasterZMachineInterpreter-Adventz5.png "fig:BBCMasterZMachineInterpreter-Adventz5.png") <img src="z-machineinterpreterv35logo.png" title="fig:BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter" alt="BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter" width="400" height="93" />
+![](./images/BBCMasterZMachineInterpreter-Adventz5.png "fig:BBCMasterZMachineInterpreter-Adventz5.png") <img src="z-machineinterpreterv35logo.png" title="fig:BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter" alt="BBC Micro Z-Machine v1.1 (Infocom v3-5) Interpreter" width="400" height="93" />
 **PROJECT STATUS: *On Hold***
 *Target Systems:* **BBC Microcomputer B+ / Master 128 only**
 *Licence:* [GNU GPLv3 license](http://en.wikipedia.org/wiki/GNU_General_Public_License)

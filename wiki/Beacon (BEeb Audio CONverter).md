@@ -17,7 +17,7 @@ This program is still a work in progress so you should use entirely at your own 
 
 ### Screenshots
 
-![](beacon.png "beacon.png")
+![](./images/beacon.png "beacon.png")
 
 ### Downloads
 

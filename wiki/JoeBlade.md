@@ -16,7 +16,7 @@ Retro Software is therefore proud to reveal a brand new Atom port by the Dutch c
 
 [Discuss *Joe Blade*](http://www.retrosoftware.co.uk/forum/viewtopic.php?f=19&t=889)
 
-![ZX Spectrum cassette tape cover](Joeblade_cover.PNG "ZX Spectrum cassette tape cover")
+![ZX Spectrum cassette tape cover](./images/Joeblade_cover.PNG "ZX Spectrum cassette tape cover")
 
 ===Platforms===
 ====Atom==== ***Port by Kees van Oss***
@@ -47,7 +47,7 @@ An optional joystick can be connected to PORTB of the AtoMMC interface with soft
 
 ##### Downloads
 
-[Joe Blade Acorn Atom disc/tape images](Media:JOEBLADE.zip "wikilink")
+[Joe Blade Acorn Atom disc/tape images](./images/JOEBLADE.zip "wikilink")
 
 This image archive includes both tape and disc versions of the game. Read the included Readme.txt file for more info.
 

@@ -192,10 +192,10 @@ The first difference is the graphic resolution. MODE2/5 have a resolution of 160
 <i>Colours:</i>
 The second difference is the max nr of colours which can be displayed simultaniously on the screen. A BBC/Electron can display 8 colours in MODE2 and 4 colours in MODe5 while the Atom can display 4 colours in CLEAR4a.
 Also the interpretation of bits vs colour is different between the BBC/Electron and the Atom, see table below:
-![](colours.PNG "fig:colours.PNG")
+![](./images/colours.PNG "fig:colours.PNG")
 <i>Colour pallette:</i>
 The third big difference is the colour pallete. On a BBC/Electron, you can redefine the colours by changing the colour pallete. The Atom has 2 sets of 4 colours which can not be changed. That's why all coloured games on an Atom always have the same colours
-![](coloursets.PNG "fig:coloursets.PNG")
+![](./images/coloursets.PNG "fig:coloursets.PNG")
 
 #### Sound
 
@@ -342,14 +342,14 @@ The Galaforce font has 39 characters consisting of digits, letters and symbols a
 -   Letters A-Z , character code 10-35
 -   Symbols '.', '\_' and SPACE, character code 36-38
 
-![](font.PNG "fig:font.PNG")
+![](./images/font.PNG "fig:font.PNG")
 You can print single-or double size characters.
 To print double size characters, every pixel is scaled to 2 x 2 pixels.
 Every pixel is shifted out of the Storage byte and put on screen as a coloured pixel.
 A character (5 x 8) is stored 90 degrees rotated (5 bytes).
 A character on the screen is 5 x 8 pixels and there's 1 pixel space between 2 characters.
 The letter G is stored like this:
-![](Letter.PNG "fig:Letter.PNG")
+![](./images/Letter.PNG "fig:Letter.PNG")
 
 #### Sprites
 
@@ -361,7 +361,7 @@ The sprite will be erased at the old screenaddress and plotted at the new screen
 -   new screenaddress, this is the address where the sprite has to be positioned on the screen
 
 You can see an image off all game sprites in the picture below:
-![](Atomsprites.PNG "fig:Atomsprites.PNG")
+![](./images/Atomsprites.PNG "fig:Atomsprites.PNG")
 
 #### Alien waves
 
@@ -451,7 +451,7 @@ patdat0 Rep Step Dir
 `   .db 12      ; Action 12,    dat_next`
 `   .db 6           ; Action 6,     dat-die`
 
-![](Move.PNG "fig:Move.PNG")
+![](./images/Move.PNG "fig:Move.PNG")
 <i>Movement off patdat0</i>
 <i>Stepsize table:</i>
 The stapsize table is a matrix where you can determine how the alien has to move. If you find the cell pointed by the Direction and Stepsize numbers, you'll know the relative movement an Alien has to make. E.g. S3 and D5 determines that the movement stepsize has to be 4x,4y, where x and y stand for stepsizes which are defined as constants.
@@ -783,15 +783,15 @@ S6
 </table>
 <i>Direction table:</i>
 If you visualize the directions from the stepsize matrix, you'll get this diagram:
-![](dir.PNG "fig:dir.PNG")
+![](./images/dir.PNG "fig:dir.PNG")
 
 ### Screenshots
 
-{| align=left |- |![Galaforce Intro screenshot](Galaforce_Intro.PNG "fig:Galaforce Intro screenshot")
+{| align=left |- |![Galaforce Intro screenshot](./images/Galaforce_Intro.PNG "fig:Galaforce Intro screenshot")
 ***Galaforce* Intro screenshot**
-*Posted: 16:22, 17 Aug 2011* |![Galaforce Highscore screenshot](Galaforce_Score.PNG "fig:Galaforce Highscore screenshot")
+*Posted: 16:22, 17 Aug 2011* |![Galaforce Highscore screenshot](./images/Galaforce_Score.PNG "fig:Galaforce Highscore screenshot")
 ***Galaforce* High Score screenshot**
-*Posted: 16:22, 17 Aug 2011* |![Galaforce Gamestart screenshot](Galaforce_Gamestart.PNG "fig:Galaforce Gamestart screenshot")
+*Posted: 16:22, 17 Aug 2011* |![Galaforce Gamestart screenshot](./images/Galaforce_Gamestart.PNG "fig:Galaforce Gamestart screenshot")
 ***Galaforce* Gamestart screenshot**
 *Posted: 15:51, 03 Sep 2011* | |}
 

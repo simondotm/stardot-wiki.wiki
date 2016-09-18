@@ -44,8 +44,8 @@ The game was originally being developed in assembler (BBC Basic), however I had 
 
 ### Downloads
 
-[DDFS Uropa Demo](Media:Uropademo.zip "wikilink") (Watford Electronics DDFS 5.25" SSD image)
-[DFS Uropa Demo](Media:UropaDemoDFS.zip "wikilink") (Acorn DFS 5.25" SSD images)
+[DDFS Uropa Demo](./images/Uropademo.zip "wikilink") (Watford Electronics DDFS 5.25" SSD image)
+[DFS Uropa Demo](./images/UropaDemoDFS.zip "wikilink") (Acorn DFS 5.25" SSD images)
 
 To run the DDFS SSD, you need to use the Watford Electronics DDFS since there are more than 31 files on the disc. At the demo boot menu it will ask for "City or Surface" where you can enter "C" or "S", however if you enter "T" it will show the original starting title (unfortunately it crashes if you press space to start).
 

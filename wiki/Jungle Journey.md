@@ -3,7 +3,7 @@ Jungle Journey by David Boddie
 
 |                                                          |
 |----------------------------------------------------------|
-| ![](Jungle-Journey-Cover.png "Jungle-Journey-Cover.png") |
+| ![](./images/Jungle-Journey-Cover.png "Jungle-Journey-Cover.png") |
 
 ### Licence
 
@@ -54,7 +54,7 @@ A [Development Diary](JungleJourneyBBCMicroElectronDiary "wikilink") recording t
 
 ##### Downloads
 
-The release version of the game is now available: [JungleJourney-1.1.5.zip](Media:JungleJourney-1.1.5.zip "wikilink"). This includes tape, DFS, ADFS and ROM cartridge versions of the game. Note that the tape, DFS and ADFS versions are unchanged from version 1.1.4 of the game.
+The release version of the game is now available: [JungleJourney-1.1.5.zip](./images/JungleJourney-1.1.5.zip "wikilink"). This includes tape, DFS, ADFS and ROM cartridge versions of the game. Note that the tape, DFS and ADFS versions are unchanged from version 1.1.4 of the game.
 
 The latest source code for *Jungle Journey* is available from the RS Mercurial repository. You can download it with a Mercurial client from the read-only repository:
 
@@ -92,7 +92,7 @@ A cassette inlay has been created. Click the image below to download zipped PDF 
 
 It appeared [on the Retro Software stand](http://twitpic.com/913qi2) at the event celebrating the 30th anniversary of the BBC Micro.
 
-I produced a poster for a seminar at work about non-work things: ![](Jungle-Journey-Poster.zip "fig:Jungle-Journey-Poster.zip") (archive contains a large PDF file).
+I produced a poster for a seminar at work about non-work things: ![](./images/Jungle-Journey-Poster.zip "fig:Jungle-Journey-Poster.zip") (archive contains a large PDF file).
 
 #### Atom
 
@@ -117,7 +117,7 @@ The game is now fully converted with nice new Atom sprites/tiles and sound. In t
 
 ##### Downloads
 
-[`Jungle` `Journey` `Acorn` `Atom` `disc/tape` `images` `and` `CC65` `C` `compiler` `source` `code`](Media:Atom_Jungle_Journey.zip "wikilink")
+[`Jungle` `Journey` `Acorn` `Atom` `disc/tape` `images` `and` `CC65` `C` `compiler` `source` `code`](./images/Atom_Jungle_Journey.zip "wikilink")
 
 This includes tape and disk versions of the game in colour.
 

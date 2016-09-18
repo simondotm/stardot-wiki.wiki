@@ -23,11 +23,11 @@ It is hoped that as the user-base grows, Arcade Adventurers across the globe wil
 
 ### Downloads
 
-[The Arcade Adventure Design Kit](Media:AADKrel.zip "wikilink"), for either the 8-bit Acorn machines - BBC Micro B, Electron, BBC Master 128 and Compact or the 32-bit machines running RISC OS and BBC BASIC V (Archimedes, A series, RiscPC, Iyonix etc).
+[The Arcade Adventure Design Kit](./images/AADKrel.zip "wikilink"), for either the 8-bit Acorn machines - BBC Micro B, Electron, BBC Master 128 and Compact or the 32-bit machines running RISC OS and BBC BASIC V (Archimedes, A series, RiscPC, Iyonix etc).
 
 ### Screenshots
 
-![](AADKscreenshots.png "AADKscreenshots.png")
+![](./images/AADKscreenshots.png "AADKscreenshots.png")
 
 ### Complete Example Adventure: Castle Blacknight
 

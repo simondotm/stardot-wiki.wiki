@@ -21,7 +21,7 @@ Expected Features:
 {{\#ev:youtube|ttpGeDIjfeU}}
 **Early video preview re-using *Onslaught* (now *[Blurp](Blurp "wikilink")*) gfx which will eventually be replaced with something new & original**
 *Posted: Thurs Jul 24, 2008 15:40*
-or download a 'raw' video of *Rich Tech 2* running at the *true* frame rate: [Rich Tech 2 AVI Video](Media:Richtech2_video.zip "wikilink") (449.1 KB zipped, expands to 15.9 MB).
+or download a 'raw' video of *Rich Tech 2* running at the *true* frame rate: [Rich Tech 2 AVI Video](./images/Richtech2_video.zip "wikilink") (449.1 KB zipped, expands to 15.9 MB).
 <img src="RichTech2.png" title="fig:Rich Tech 2 (early developmental screen shot) Posted: Weds Jul 23, 2008 20:22" alt="Rich Tech 2 (early developmental screen shot) Posted: Weds Jul 23, 2008 20:22" width="320" />
 **(early developmental screen shot)**
 *Posted: Weds Jul 23, 2008 20:22*

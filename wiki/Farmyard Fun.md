@@ -25,7 +25,7 @@ There is money in the game, but not implemented in a sophisticated way.
 ### Downloads
 
 ***Farmyard Fun***
-[Farmyard Fun 2008 v1.1](Media:FarmyardFun2008v1-1.zip "wikilink") - 03 May 2008
+[Farmyard Fun 2008 v1.1](./images/FarmyardFun2008v1-1.zip "wikilink") - 03 May 2008
 
 ### Sample Screenshots
 

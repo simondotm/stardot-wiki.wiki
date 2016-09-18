@@ -23,7 +23,7 @@ The solution I decided to use was to use two screen banks: one to show scenery a
 
 |                                                                                                             |                                                                                                             |
 |-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| ![Close up of sprites plotted on bank 1.](Castle-Raider-Bank1.png "Close up of sprites plotted on bank 1.") | ![Close up of sprites plotted on bank 2.](Castle-Raider-Bank2.png "Close up of sprites plotted on bank 2.") |
+| ![Close up of sprites plotted on bank 1.](./images/Castle-Raider-Bank1.png "Close up of sprites plotted on bank 1.") | ![Close up of sprites plotted on bank 2.](./images/Castle-Raider-Bank2.png "Close up of sprites plotted on bank 2.") |
 | **Spot the difference: Close ups of sprites plotted on bank 1 (left) and on bank 2 (right).**               |
 
 #### Background on Foreground (2012-01-15)
@@ -36,7 +36,7 @@ The next question was that of how the level might change while the game is playe
 
 |                                                                                                                             |
 |-----------------------------------------------------------------------------------------------------------------------------|
-| ![Close up of level scenery.](Different-tiles.png "Close up of level scenery.")                                             |
+| ![Close up of level scenery.](./images/Different-tiles.png "Close up of level scenery.")                                             |
 | **Some of the different tiles in use at the moment. The player is about to step on a visible trigger tile to open a door.** |
 
 #### Taking a Detour (2012-02-16)
@@ -77,7 +77,7 @@ I've been experimenting with jumping motion again, trying to make it a bit smoot
 
 |                                                                                              |                                                                                                                                                |
 |----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Desktop version of a level editor.](Editor1-half.png "Desktop version of a level editor.") | ![Screenshot of a level produced in the desktop level editor.](Edited1-half.png "Screenshot of a level produced in the desktop level editor.") |
+| ![Desktop version of a level editor.](./images/Editor1-half.png "Desktop version of a level editor.") | ![Screenshot of a level produced in the desktop level editor.](./images/Edited1-half.png "Screenshot of a level produced in the desktop level editor.") |
 
 As usual, messing with level design exposes problems in the code with level painting, this time related to initial rendering of the level. That's been on my mental to-do list for a while, so I suppose that will be the next thing to tackle.
 
@@ -111,7 +111,7 @@ Collectable objects are treated specially in the routine that checks whether a p
 
 |                                                                                                                 |
 |-----------------------------------------------------------------------------------------------------------------|
-| ![Picking up keys.](CastleRaider-Keys.png "Picking up keys.")                                                   |
+| ![Picking up keys.](./images/CastleRaider-Keys.png "Picking up keys.")                                                   |
 | **Adding collectable items to the map involved some changes to the level data and some "register" management.** |
 
 The above image shows some key objects added to the level. These are collectable but do nothing except cause their image to be added to the panel at the top of the screen. Of course, the images have to be plotted on both screen banks - we don't want to see flickering keys at the top of the screen!
@@ -126,7 +126,7 @@ Treasure is made up of pairs of collectable special tiles that are also visible 
 
 |                                                                                                                       |                                                                        |
 |-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| ![Approaching a door with the appropriate key.](CastleRaider-Door.png "Approaching a door with the appropriate key.") | ![Collecting treasure.](CastleRaider-Crown.png "Collecting treasure.") |
+| ![Approaching a door with the appropriate key.](./images/CastleRaider-Door.png "Approaching a door with the appropriate key.") | ![Collecting treasure.](./images/CastleRaider-Crown.png "Collecting treasure.") |
 | **Doors can be opened with the right keys.**                                                                          | **Treasure is made up of pairs of collectable items.**                 |
 
 Looking at the defined special tiles so far, it seems that we might encounter some problems with partitioning the scenery tiles and the collectable tiles equally, especially since I'm considering using 4 tiles for treasure and 6 tiles for keys. This leaves 6 remaining tiles for objects that could have some effect or another, but the use of 4 treasure tiles effectively leaves 4 scenery tiles without a way to be modified by the player.
@@ -143,10 +143,10 @@ Where the visibility flag is the most significant bit. This makes it as easy (an
 
 |                                                                 |
 |-----------------------------------------------------------------|
-| ![Exploring a cave.](CastleRaider-Cave.png "Exploring a cave.") |
+| ![Exploring a cave.](./images/CastleRaider-Cave.png "Exploring a cave.") |
 | **The player's quest currently involves cave exploration.**     |
 
-For those of you who are interested to see how the game plays so far, the first demo of Castle Raider is now available: [CastleRaider-demo1.zip](Media:CastleRaider-demo1.zip "wikilink"). It is known to work in Elkulator, but may not work properly in BeebEm.
+For those of you who are interested to see how the game plays so far, the first demo of Castle Raider is now available: [CastleRaider-demo1.zip](./images/CastleRaider-demo1.zip "wikilink"). It is known to work in Elkulator, but may not work properly in BeebEm.
 
 #### Thinking about Monsters (2012-05-07)
 
@@ -162,7 +162,7 @@ I started to look into how monsters should be plotted and moved when the player 
 
 |                                                                                    |
 |------------------------------------------------------------------------------------|
-| ![Testing monster plotting.](CastleRaider-Monster.png "Testing monster plotting.") |
+| ![Testing monster plotting.](./images/CastleRaider-Monster.png "Testing monster plotting.") |
 | **Testing monster plotting and movement.**                                         |
 
 There will also need to be some cleaning up of the checks around scrolling to make it easier to decide when to redraw monsters, especially if the player doesn't scroll the screen.
@@ -179,7 +179,7 @@ I did a bit more work on plotting monsters and started to add logic to them, but
 
 |                                                                                             |
 |---------------------------------------------------------------------------------------------|
-| ![Work in progress title screen.](CastleRaider-Title1.png "Work in progress title screen.") |
+| ![Work in progress title screen.](./images/CastleRaider-Title1.png "Work in progress title screen.") |
 | **Work in progress title screen.**                                                          |
 
 The title screen is basically a waving flag - not all that exciting, but quite a nice effect. As with the scrolling, we're only plotting the changes to each column in the flag, so there isn't all that much to plot at any given time. The aim is to minimise all calculations and plotting so, no doubt, there is still much to be improved.
@@ -190,11 +190,11 @@ Broke the animation code into pieces to help fit it into the program flow of the
 
 |                                                                                       |
 |---------------------------------------------------------------------------------------|
-| ![Now with wavy flag loading.](CastleRaider-Title2.png "Now with wavy flag loading.") |
+| ![Now with wavy flag loading.](./images/CastleRaider-Title2.png "Now with wavy flag loading.") |
 | **Now with wavy flag loading.**                                                       |
 
 Before loading starts, the routine runs without this overhead, so it's almost as quick as the unadulterated version. The speed of the animation during loading is nothing to write home about, but that's not really important, given that it was only done to show that it is possible.
 
 #### Second Demo (2012-07-29)
 
-In preparation for the upcoming Homebrew Gaming Weekend, I've created a second demo of Castle Raider: [CastleRaider-demo2.zip](Media:CastleRaider-demo2.zip "wikilink"). Hopefully someone will be able to transfer the files onto cassette/disk in time for next weekend. In the meantime, those of you who are interested to see the title screen in action can download it and try it out. Have fun!
+In preparation for the upcoming Homebrew Gaming Weekend, I've created a second demo of Castle Raider: [CastleRaider-demo2.zip](./images/CastleRaider-demo2.zip "wikilink"). Hopefully someone will be able to transfer the files onto cassette/disk in time for next weekend. In the meantime, those of you who are interested to see the title screen in action can download it and try it out. Have fun!
