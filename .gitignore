@@ -1,2 +1,3 @@
 *.mediawiki
 wiki/*.mediawiki
+*.desc
